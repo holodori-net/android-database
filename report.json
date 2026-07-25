@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "success": true,
+  "state": "completed",
+  "masterVersion": "9b56ac099ae2b4274c3b052e3360fec2311e06108d0523ca1803f5d4d0f179ab",
+  "app": {
+    "versionName": "1.0.0",
+    "versionCode": 1783590150
+  },
+  "languages": [
+    "jpn",
+    "eng",
+    "ind",
+    "kor",
+    "cht",
+    "chs"
+  ],
+  "inputs": {
+    "contractRevision": "f80acf77355c1974763b53166a181f711c1580bd"
+  },
+  "outputs": {
+    "packs": 991,
+    "tables": 991,
+    "rows": 418174
+  }
+}

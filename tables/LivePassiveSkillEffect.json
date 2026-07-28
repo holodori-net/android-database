@@ -143,6 +143,17 @@
     "description_lang_id": "la-generated-live_leader_skill_effect-performance_up_permil_up-1300-live_skill_effect_target-all.1-description"
   },
   {
+    "group_id": "live_leader_skill_effect-performance_up_permil_up-1350-live_skill_effect_target-all",
+    "number": 1,
+    "type": {
+      "name": "LIVE_PASSIVE_SKILL_EFFECT_TYPE_PERFORMANCE_UP_PERMIL_UP",
+      "number": 4
+    },
+    "value": "1350",
+    "live_skill_effect_target_id": "live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill_effect-performance_up_permil_up-1350-live_skill_effect_target-all.1-description"
+  },
+  {
     "group_id": "live_leader_skill_effect-sense_up_permil_up-1000-live_skill_effect_target-all",
     "number": 1,
     "type": {
@@ -176,6 +187,17 @@
     "description_lang_id": "la-generated-live_leader_skill_effect-sense_up_permil_up-1300-live_skill_effect_target-all.1-description"
   },
   {
+    "group_id": "live_leader_skill_effect-sense_up_permil_up-800-live_skill_effect_target-all",
+    "number": 1,
+    "type": {
+      "name": "LIVE_PASSIVE_SKILL_EFFECT_TYPE_SENSE_UP_PERMIL_UP",
+      "number": 6
+    },
+    "value": "800",
+    "live_skill_effect_target_id": "live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill_effect-sense_up_permil_up-800-live_skill_effect_target-all.1-description"
+  },
+  {
     "group_id": "live_leader_skill_effect-technique_up_permil_up-1000-live_skill_effect_target-all",
     "number": 1,
     "type": {
@@ -207,6 +229,39 @@
     "value": "1300",
     "live_skill_effect_target_id": "live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill_effect-technique_up_permil_up-1300-live_skill_effect_target-all.1-description"
+  },
+  {
+    "group_id": "live_leader_skill_effect-technique_up_permil_up-800-live_skill_effect_target-all",
+    "number": 1,
+    "type": {
+      "name": "LIVE_PASSIVE_SKILL_EFFECT_TYPE_TECHNIQUE_UP_PERMIL_UP",
+      "number": 5
+    },
+    "value": "800",
+    "live_skill_effect_target_id": "live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill_effect-technique_up_permil_up-800-live_skill_effect_target-all.1-description"
+  },
+  {
+    "group_id": "live_passive_skill_effect-all_parameter_up_permil_up-110-live_skill_effect_target-attribute-attribute_2-2",
+    "number": 1,
+    "type": {
+      "name": "LIVE_PASSIVE_SKILL_EFFECT_TYPE_ALL_PARAMETER_UP_PERMIL_UP",
+      "number": 8
+    },
+    "value": "110",
+    "live_skill_effect_target_id": "live_skill_effect_target-attribute-attribute_2-2",
+    "description_lang_id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-110-live_skill_effect_target-attribute-attribute_2-2.1-description"
+  },
+  {
+    "group_id": "live_passive_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-attribute-attribute_2-2",
+    "number": 1,
+    "type": {
+      "name": "LIVE_PASSIVE_SKILL_EFFECT_TYPE_ALL_PARAMETER_UP_PERMIL_UP",
+      "number": 8
+    },
+    "value": "150",
+    "live_skill_effect_target_id": "live_skill_effect_target-attribute-attribute_2-2",
+    "description_lang_id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-attribute-attribute_2-2.1-description"
   },
   {
     "group_id": "live_passive_skill_effect-all_parameter_up_permil_up-160-live_skill_effect_target-self",

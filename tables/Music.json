@@ -3506,6 +3506,7 @@
     },
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=injd7gHrIGU",
+    "mv_thumbnail_asset_id": "m0112-mv-01",
     "copyright": "Ⓒ2021 by Sony Music Publishing(Japan) Inc.",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
@@ -3964,6 +3965,7 @@
     },
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=Akn_Gdi05Ys",
+    "mv_thumbnail_asset_id": "m0128-mv-01",
     "copyright": "Ⓒ 2017 Toho Music Corporation",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
@@ -4006,6 +4008,7 @@
     },
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=SPWsptIhKkM",
+    "mv_thumbnail_asset_id": "m0129-mv-01",
     "copyright": "Ⓒ2003 by Sony Music Publishing(Japan) Inc.",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
@@ -6262,6 +6265,7 @@
     },
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=93FgkYhAQmI",
+    "mv_thumbnail_asset_id": "m0193-mv-01",
     "copyright": "(C) 2002  by  NICHION,INC.\n                &  VICTOR MUSIC PUBLISHING CO.,LTD.",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
@@ -6350,6 +6354,7 @@
     "required_release_item_quantity": 1,
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=MQ-QnXZR4mc",
+    "mv_thumbnail_asset_id": "m0197-mv-01",
     "copyright": "Ⓒ2013 by Sony Music Publishing(Japan) Inc.",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_GROUP",
@@ -6454,6 +6459,49 @@
     "order": 40000201
   },
   {
+    "id": "m0206",
+    "title_lang_id": "la-music_title-m0206",
+    "title_ruby_lang_id": "la-music_title_ruby-m0206",
+    "lyricist_lang_id": "la-music_lyricist-m0206",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0206",
+    "composer_lang_id": "la-music_composer-m0206",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0206",
+    "arranger_lang_id": "la-music_arranger-m0206",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0206",
+    "jacket_asset_id": "m0206",
+    "start_time": "1785207600000",
+    "playing_seconds": 90,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_COVER",
+      "number": 2
+    },
+    "live_score_coefficient_permil": 6,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=L7MvA9i7byQ",
+    "mv_thumbnail_asset_id": "m0206-mv-01",
+    "copyright": "Ⓒ2009 by Sony Music Publishing(Japan) Inc.",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00026"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0206",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0206",
+    "chorus_start_millisecond": 57800,
+    "chorus_end_millisecond": 89790,
+    "asset_id": "m0206",
+    "order": 20220206
+  },
+  {
     "id": "m0300",
     "title_lang_id": "la-music_title-m0300",
     "title_ruby_lang_id": "la-music_title_ruby-m0300",
@@ -6530,6 +6578,48 @@
     "order": 10000301
   },
   {
+    "id": "m0302",
+    "title_lang_id": "la-music_title-m0302",
+    "title_ruby_lang_id": "la-music_title_ruby-m0302",
+    "lyricist_lang_id": "la-music_lyricist-m0302",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0302",
+    "composer_lang_id": "la-music_composer-m0302",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0302",
+    "arranger_lang_id": "la-music_arranger-m0302",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0302",
+    "jacket_asset_id": "m0302",
+    "start_time": "1785337200000",
+    "playing_seconds": 132,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 3,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=QfGuQELt1Tk",
+    "mv_thumbnail_asset_id": "m0302-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00023"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0302",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0302",
+    "chorus_start_millisecond": 80685,
+    "chorus_end_millisecond": 113685,
+    "asset_id": "m0302",
+    "order": 20200302
+  },
+  {
     "id": "m0303",
     "title_lang_id": "la-music_title-m0303",
     "title_ruby_lang_id": "la-music_title_ruby-m0303",
@@ -6557,6 +6647,7 @@
     "required_release_item_quantity": 1,
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=FPBmQaq4IeU",
+    "mv_thumbnail_asset_id": "m0303-mv-01",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_GROUP",
       "number": 2
@@ -6571,6 +6662,92 @@
     "chorus_end_millisecond": 77113,
     "asset_id": "m0303",
     "order": 40000303
+  },
+  {
+    "id": "m0304",
+    "title_lang_id": "la-music_title-m0304",
+    "title_ruby_lang_id": "la-music_title_ruby-m0304",
+    "lyricist_lang_id": "la-music_lyricist-m0304",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0304",
+    "composer_lang_id": "la-music_composer-m0304",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0304",
+    "arranger_lang_id": "la-music_arranger-m0304",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0304",
+    "jacket_asset_id": "m0304",
+    "start_time": "1785898800000",
+    "playing_seconds": 112,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 5,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=do8EmK-XoAg",
+    "copyright": "Licensed by EMI Records, A UNIVERSAL MUSIC COMPANY",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-04001"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0304",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0304",
+    "chorus_start_millisecond": 52764,
+    "chorus_end_millisecond": 90385,
+    "asset_id": "m0304",
+    "order": 20430304
+  },
+  {
+    "id": "m0306",
+    "title_lang_id": "la-music_title-m0306",
+    "title_ruby_lang_id": "la-music_title_ruby-m0306",
+    "lyricist_lang_id": "la-music_lyricist-m0306",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0306",
+    "composer_lang_id": "la-music_composer-m0306",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0306",
+    "arranger_lang_id": "la-music_arranger-m0306",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0306",
+    "jacket_asset_id": "m0306",
+    "start_time": "1785553200000",
+    "playing_seconds": 147,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 7,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=lvDNdCBcKJE",
+    "mv_thumbnail_asset_id": "m0306-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-03001"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0306",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0306",
+    "chorus_start_millisecond": 65432,
+    "chorus_end_millisecond": 121011,
+    "asset_id": "m0306",
+    "order": 20340306
   },
   {
     "id": "m0307",
@@ -6616,6 +6793,268 @@
     "order": 40000307
   },
   {
+    "id": "m0308",
+    "title_lang_id": "la-music_title-m0308",
+    "title_ruby_lang_id": "la-music_title_ruby-m0308",
+    "lyricist_lang_id": "la-music_lyricist-m0308",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0308",
+    "composer_lang_id": "la-music_composer-m0308",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0308",
+    "arranger_lang_id": "la-music_arranger-m0308",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0308",
+    "jacket_asset_id": "m0308",
+    "start_time": "1785466800000",
+    "playing_seconds": 104,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_COVER",
+      "number": 2
+    },
+    "live_score_coefficient_permil": 8,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=ywKsX9cXcUg",
+    "mv_thumbnail_asset_id": "m0308-mv-01",
+    "copyright": "(C)1977 by Nippon Television Music Corporation\n　　　　　& NICHION, INC.",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_GROUP",
+      "number": 2
+    },
+    "character_ids": [
+      "chr-06004",
+      "chr-06005"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0308",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0308",
+    "chorus_start_millisecond": 70163,
+    "chorus_end_millisecond": 93504,
+    "asset_id": "m0308",
+    "order": 40000308
+  },
+  {
+    "id": "m0309",
+    "title_lang_id": "la-music_title-m0309",
+    "title_ruby_lang_id": "la-music_title_ruby-m0309",
+    "lyricist_lang_id": "la-music_lyricist-m0309",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0309",
+    "composer_lang_id": "la-music_composer-m0309",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0309",
+    "arranger_lang_id": "la-music_arranger-m0309",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0309",
+    "jacket_asset_id": "m0309",
+    "start_time": "1785207600000",
+    "playing_seconds": 136,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 7,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_thumbnail_asset_id": "m0309-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_GROUP",
+      "number": 2
+    },
+    "character_ids": [
+      "chr-00012",
+      "chr-00021",
+      "chr-00022",
+      "chr-00026",
+      "chr-06002"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0309",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0309",
+    "chorus_start_millisecond": 42970,
+    "chorus_end_millisecond": 75400,
+    "asset_id": "m0309",
+    "order": 40000309
+  },
+  {
+    "id": "m0310",
+    "title_lang_id": "la-music_title-m0310",
+    "title_ruby_lang_id": "la-music_title_ruby-m0310",
+    "lyricist_lang_id": "la-music_lyricist-m0310",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0310",
+    "composer_lang_id": "la-music_composer-m0310",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0310",
+    "arranger_lang_id": "la-music_arranger-m0310",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0310",
+    "jacket_asset_id": "m0310",
+    "start_time": "1785207600000",
+    "playing_seconds": 136,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 5,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=K_IsIE1TS8U",
+    "mv_thumbnail_asset_id": "m0310-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00012"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0310",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0310",
+    "chorus_start_millisecond": 47207,
+    "chorus_end_millisecond": 65207,
+    "asset_id": "m0310",
+    "order": 20130310
+  },
+  {
+    "id": "m0311",
+    "title_lang_id": "la-music_title-m0311",
+    "title_ruby_lang_id": "la-music_title_ruby-m0311",
+    "lyricist_lang_id": "la-music_lyricist-m0311",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0311",
+    "composer_lang_id": "la-music_composer-m0311",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0311",
+    "arranger_lang_id": "la-music_arranger-m0311",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0311",
+    "jacket_asset_id": "m0311",
+    "start_time": "1785207600000",
+    "playing_seconds": 146,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 8,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=LMYIam2RFkg",
+    "mv_thumbnail_asset_id": "m0311-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00022"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0311",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0311",
+    "chorus_start_millisecond": 51754,
+    "chorus_end_millisecond": 71040,
+    "asset_id": "m0311",
+    "order": 20190311
+  },
+  {
+    "id": "m0312",
+    "title_lang_id": "la-music_title-m0312",
+    "title_ruby_lang_id": "la-music_title_ruby-m0312",
+    "lyricist_lang_id": "la-music_lyricist-m0312",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0312",
+    "composer_lang_id": "la-music_composer-m0312",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0312",
+    "arranger_lang_id": "la-music_arranger-m0312",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0312",
+    "jacket_asset_id": "m0312",
+    "start_time": "1785207600000",
+    "playing_seconds": 104,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_COVER",
+      "number": 2
+    },
+    "live_score_coefficient_permil": 6,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=6Eeb15-SjEU",
+    "copyright": "Ⓒ2024 by Sony Music Publishing(Japan) Inc.",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00021"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0312",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0312",
+    "chorus_start_millisecond": 60006,
+    "chorus_end_millisecond": 95006,
+    "asset_id": "m0312",
+    "order": 20180312
+  },
+  {
+    "id": "m0317",
+    "title_lang_id": "la-music_title-m0317",
+    "title_ruby_lang_id": "la-music_title_ruby-m0317",
+    "lyricist_lang_id": "la-music_lyricist-m0317",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0317",
+    "composer_lang_id": "la-music_composer-m0317",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0317",
+    "arranger_lang_id": "la-music_arranger-m0317",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0317",
+    "jacket_asset_id": "m0317",
+    "start_time": "1785639600000",
+    "playing_seconds": 138,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_COVER",
+      "number": 2
+    },
+    "live_score_coefficient_permil": 8,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=s_HsEltY_O0",
+    "mv_thumbnail_asset_id": "m0317-mv-01",
+    "copyright": "Ⓒ　2006  by    TV TOKYO Music, Inc.\n                 　　YOSHIMOTO MUSIC PUBLISHING CO., LTD.\n                        SDR Inc.\n                   &   Avex Music Publishing Inc.",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_GROUP",
+      "number": 2
+    },
+    "character_ids": [
+      "chr-03004",
+      "chr-03005",
+      "chr-03006"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0317",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0317",
+    "chorus_start_millisecond": 54532,
+    "chorus_end_millisecond": 73743,
+    "asset_id": "m0317",
+    "order": 30000317
+  },
+  {
     "id": "m0318",
     "title_lang_id": "la-music_title-m0318",
     "title_ruby_lang_id": "la-music_title_ruby-m0318",
@@ -6643,6 +7082,7 @@
     "required_release_item_quantity": 1,
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=pKpWdttxPQk",
+    "mv_thumbnail_asset_id": "m0318-mv-01",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
       "number": 1
@@ -6702,6 +7142,49 @@
     "order": 40000319
   },
   {
+    "id": "m0321",
+    "title_lang_id": "la-music_title-m0321",
+    "title_ruby_lang_id": "la-music_title_ruby-m0321",
+    "lyricist_lang_id": "la-music_lyricist-m0321",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0321",
+    "composer_lang_id": "la-music_composer-m0321",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0321",
+    "arranger_lang_id": "la-music_arranger-m0321",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0321",
+    "jacket_asset_id": "m0321",
+    "start_time": "1785985200000",
+    "playing_seconds": 128,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 6,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=yVaQpUUAzik",
+    "mv_thumbnail_asset_id": "m0321-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00006"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0321",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0321",
+    "chorus_start_millisecond": 50668,
+    "chorus_end_millisecond": 69168,
+    "asset_id": "m0321",
+    "order": 20080321
+  },
+  {
     "id": "m0326",
     "title_lang_id": "la-music_title-m0326",
     "title_ruby_lang_id": "la-music_title_ruby-m0326",
@@ -6729,6 +7212,7 @@
     "required_release_item_quantity": 1,
     "is_highest_score_rating_target": true,
     "mv_url": "https://www.youtube.com/watch?v=dFZ1oTSFuIE",
+    "mv_thumbnail_asset_id": "m0326-mv-01",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_SOLO",
       "number": 1
@@ -6742,6 +7226,91 @@
     "chorus_end_millisecond": 62007,
     "asset_id": "m0326",
     "order": 20480326
+  },
+  {
+    "id": "m0327",
+    "title_lang_id": "la-music_title-m0327",
+    "title_ruby_lang_id": "la-music_title_ruby-m0327",
+    "lyricist_lang_id": "la-music_lyricist-m0327",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0327",
+    "composer_lang_id": "la-music_composer-m0327",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0327",
+    "arranger_lang_id": "la-music_arranger-m0327",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0327",
+    "jacket_asset_id": "m0327",
+    "start_time": "1785812400000",
+    "playing_seconds": 141,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_COVER",
+      "number": 2
+    },
+    "live_score_coefficient_permil": 8,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=Y6RkFM3G9V4",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00035"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0327",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0327",
+    "chorus_start_millisecond": 46367,
+    "chorus_end_millisecond": 70365,
+    "asset_id": "m0327",
+    "order": 20290327
+  },
+  {
+    "id": "m0329",
+    "title_lang_id": "la-music_title-m0329",
+    "title_ruby_lang_id": "la-music_title_ruby-m0329",
+    "lyricist_lang_id": "la-music_lyricist-m0329",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0329",
+    "composer_lang_id": "la-music_composer-m0329",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0329",
+    "arranger_lang_id": "la-music_arranger-m0329",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0329",
+    "jacket_asset_id": "m0329",
+    "start_time": "1785294000000",
+    "playing_seconds": 146,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 9,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=M8UmWCeIKyQ",
+    "mv_thumbnail_asset_id": "m0329-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00016"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0329",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0329",
+    "chorus_start_millisecond": 51172,
+    "chorus_end_millisecond": 72041,
+    "asset_id": "m0329",
+    "order": 20150329
   },
   {
     "id": "m0330",
@@ -6787,6 +7356,49 @@
     "order": 20420330
   },
   {
+    "id": "m0331",
+    "title_lang_id": "la-music_title-m0331",
+    "title_ruby_lang_id": "la-music_title_ruby-m0331",
+    "lyricist_lang_id": "la-music_lyricist-m0331",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0331",
+    "composer_lang_id": "la-music_composer-m0331",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0331",
+    "arranger_lang_id": "la-music_arranger-m0331",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0331",
+    "jacket_asset_id": "m0331",
+    "start_time": "1785726000000",
+    "playing_seconds": 148,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 5,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_SHOP",
+      "number": 2
+    },
+    "required_release_item_quantity": 1,
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=EVKGLK4NPXU",
+    "mv_thumbnail_asset_id": "m0331-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-03003"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0331",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0331",
+    "chorus_start_millisecond": 99800,
+    "chorus_end_millisecond": 135920,
+    "asset_id": "m0331",
+    "order": 20360331
+  },
+  {
     "id": "m0337",
     "title_lang_id": "la-music_title-m0337",
     "title_ruby_lang_id": "la-music_title_ruby-m0337",
@@ -6826,6 +7438,48 @@
     "chorus_end_millisecond": 88198,
     "asset_id": "m0337",
     "order": 20090337
+  },
+  {
+    "id": "m0524",
+    "title_lang_id": "la-music_title-m0524",
+    "title_ruby_lang_id": "la-music_title_ruby-m0524",
+    "lyricist_lang_id": "la-music_lyricist-m0524",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0524",
+    "composer_lang_id": "la-music_composer-m0524",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0524",
+    "arranger_lang_id": "la-music_arranger-m0524",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0524",
+    "jacket_asset_id": "m0524",
+    "start_time": "1785207600000",
+    "playing_seconds": 157,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 8,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=_xwOiIMM2a4",
+    "mv_thumbnail_asset_id": "m0524-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-06002"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0524",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0524",
+    "chorus_start_millisecond": 32130,
+    "chorus_end_millisecond": 51460,
+    "asset_id": "m0524",
+    "order": 20590524
   },
   {
     "id": "m9999",

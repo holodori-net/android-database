@@ -167805,6 +167805,465 @@
     "threshold": "1"
   },
   {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-daily-live_play_count",
+    "threshold": "1",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "300"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-daily-live_stamina_consumption",
+    "threshold": "10",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "300"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_clear_count",
+    "threshold": "5",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_clear_count",
+    "threshold": "10",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "750"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_play_count",
+    "threshold": "5",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_play_count",
+    "threshold": "10",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "700"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_play_count",
+    "threshold": "25",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "700"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-live_play_count",
+    "threshold": "50",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "1000"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-music_release",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "10000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "25000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "50000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "100000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "500"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "200000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "750"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "300000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "750"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "400000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "750"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "500000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "1000"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "750000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "1000"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "threshold": "1000000",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-event_badge-marathon_event-normal-001-chapter-01",
+        "quantity": "1000"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-live_reward_up_stamina_recover",
+        "quantity": "1"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_STONE_TOTAL",
+          "number": 1001
+        },
+        "quantity": "20"
+      }
+    ]
+  },
+  {
     "mission_id": "mission-mission_pass-0001-daily-increment_card_level_up_count",
     "threshold": "1",
     "reward_mission_pass_point_quantity": "20"

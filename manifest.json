@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "masterVersion": "07376175234987759c1b3fa0806a4fd2f218c044806d2a01bd51df5c23276cf0",
+  "masterVersion": "e848c91dd6117617a3bbdf8f83ea1c6630b26ef3a26d51bf3c8d941ca506b8ce",
   "languages": [
     "jpn",
     "eng",
@@ -12,7 +12,7 @@
   "databases": {
     "packs": 991,
     "tables": 991,
-    "rows": 418174
+    "rows": 422800
   },
   "files": [
     {
@@ -103,7 +103,7 @@
       "packType": "Card",
       "table": "Card",
       "path": "tables/Card.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "CardLevel",
@@ -163,7 +163,7 @@
       "packType": "CharacterLiveDialogueVoice",
       "table": "CharacterLiveDialogueVoice",
       "path": "tables/CharacterLiveDialogueVoice.json",
-      "rows": 6032
+      "rows": 6112
     },
     {
       "packType": "CharacterMotion",
@@ -187,7 +187,7 @@
       "packType": "CharacterVoice",
       "table": "CharacterVoice",
       "path": "tables/CharacterVoice.json",
-      "rows": 15616
+      "rows": 15746
     },
     {
       "packType": "CharacterVoiceCategory",
@@ -217,7 +217,7 @@
       "packType": "Cheat",
       "table": "Cheat",
       "path": "tables/Cheat.json",
-      "rows": 44
+      "rows": 43
     },
     {
       "packType": "Circuit",
@@ -301,7 +301,7 @@
       "packType": "Condition",
       "table": "Condition",
       "path": "tables/Condition.json",
-      "rows": 1924
+      "rows": 1962
     },
     {
       "packType": "CookingPuzzle",
@@ -355,7 +355,7 @@
       "packType": "Costume",
       "table": "Costume",
       "path": "tables/Costume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "Country",
@@ -379,37 +379,37 @@
       "packType": "Emblem",
       "table": "Emblem",
       "path": "tables/Emblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "EventStory",
       "table": "EventStory",
       "path": "tables/EventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "EventStoryChapter",
       "table": "EventStoryChapter",
       "path": "tables/EventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "ExchangeBooth",
       "table": "ExchangeBooth",
       "path": "tables/ExchangeBooth.json",
-      "rows": 271
+      "rows": 273
     },
     {
       "packType": "ExchangeBoothFixedItem",
       "table": "ExchangeBoothFixedItem",
       "path": "tables/ExchangeBoothFixedItem.json",
-      "rows": 685
+      "rows": 713
     },
     {
       "packType": "ExchangeBoothGroup",
       "table": "ExchangeBoothGroup",
       "path": "tables/ExchangeBoothGroup.json",
-      "rows": 58
+      "rows": 60
     },
     {
       "packType": "Facility",
@@ -451,7 +451,7 @@
       "packType": "Gacha",
       "table": "Gacha",
       "path": "tables/Gacha.json",
-      "rows": 5
+      "rows": 7
     },
     {
       "packType": "GachaAnimationFake",
@@ -463,7 +463,7 @@
       "packType": "GachaAnimationGrouping",
       "table": "GachaAnimationGrouping",
       "path": "tables/GachaAnimationGrouping.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "GachaAnimationMovie",
@@ -475,19 +475,19 @@
       "packType": "GachaAnimationTransition",
       "table": "GachaAnimationTransition",
       "path": "tables/GachaAnimationTransition.json",
-      "rows": 282
+      "rows": 423
     },
     {
       "packType": "GachaButton",
       "table": "GachaButton",
       "path": "tables/GachaButton.json",
-      "rows": 9
+      "rows": 14
     },
     {
       "packType": "GachaPoint",
       "table": "GachaPoint",
       "path": "tables/GachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "GameTitle",
@@ -523,7 +523,7 @@
       "packType": "Item",
       "table": "Item",
       "path": "tables/Item.json",
-      "rows": 110
+      "rows": 111
     },
     {
       "packType": "ItemLimit",
@@ -871,37 +871,37 @@
       "packType": "LangCard_Chs",
       "table": "Lang",
       "path": "languages/chs/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCard_Cht",
       "table": "Lang",
       "path": "languages/cht/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCard_Eng",
       "table": "Lang",
       "path": "languages/eng/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCard_Ind",
       "table": "Lang",
       "path": "languages/ind/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCard_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCard_Kor",
       "table": "Lang",
       "path": "languages/kor/LangCard.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangCharacter_Chs",
@@ -1087,37 +1087,37 @@
       "packType": "LangCharacterVoice_Chs",
       "table": "Lang",
       "path": "languages/chs/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoice_Cht",
       "table": "Lang",
       "path": "languages/cht/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoice_Eng",
       "table": "Lang",
       "path": "languages/eng/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoice_Ind",
       "table": "Lang",
       "path": "languages/ind/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoice_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoice_Kor",
       "table": "Lang",
       "path": "languages/kor/LangCharacterVoice.json",
-      "rows": 24975
+      "rows": 25235
     },
     {
       "packType": "LangCharacterVoiceCategory_Chs",
@@ -1375,37 +1375,37 @@
       "packType": "LangCondition_Chs",
       "table": "Lang",
       "path": "languages/chs/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCondition_Cht",
       "table": "Lang",
       "path": "languages/cht/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCondition_Eng",
       "table": "Lang",
       "path": "languages/eng/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCondition_Ind",
       "table": "Lang",
       "path": "languages/ind/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCondition_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCondition_Kor",
       "table": "Lang",
       "path": "languages/kor/LangCondition.json",
-      "rows": 76
+      "rows": 77
     },
     {
       "packType": "LangCookingPuzzle_Chs",
@@ -1519,37 +1519,37 @@
       "packType": "LangCostume_Chs",
       "table": "Lang",
       "path": "languages/chs/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCostume_Cht",
       "table": "Lang",
       "path": "languages/cht/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCostume_Eng",
       "table": "Lang",
       "path": "languages/eng/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCostume_Ind",
       "table": "Lang",
       "path": "languages/ind/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCostume_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCostume_Kor",
       "table": "Lang",
       "path": "languages/kor/LangCostume.json",
-      "rows": 170
+      "rows": 175
     },
     {
       "packType": "LangCountry_Chs",
@@ -1663,109 +1663,109 @@
       "packType": "LangEmblem_Chs",
       "table": "Lang",
       "path": "languages/chs/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEmblem_Cht",
       "table": "Lang",
       "path": "languages/cht/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEmblem_Eng",
       "table": "Lang",
       "path": "languages/eng/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEmblem_Ind",
       "table": "Lang",
       "path": "languages/ind/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEmblem_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEmblem_Kor",
       "table": "Lang",
       "path": "languages/kor/LangEmblem.json",
-      "rows": 704
+      "rows": 748
     },
     {
       "packType": "LangEventStory_Chs",
       "table": "Lang",
       "path": "languages/chs/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStory_Cht",
       "table": "Lang",
       "path": "languages/cht/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStory_Eng",
       "table": "Lang",
       "path": "languages/eng/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStory_Ind",
       "table": "Lang",
       "path": "languages/ind/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStory_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStory_Kor",
       "table": "Lang",
       "path": "languages/kor/LangEventStory.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangEventStoryChapter_Chs",
       "table": "Lang",
       "path": "languages/chs/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangEventStoryChapter_Cht",
       "table": "Lang",
       "path": "languages/cht/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangEventStoryChapter_Eng",
       "table": "Lang",
       "path": "languages/eng/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangEventStoryChapter_Ind",
       "table": "Lang",
       "path": "languages/ind/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangEventStoryChapter_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangEventStoryChapter_Kor",
       "table": "Lang",
       "path": "languages/kor/LangEventStoryChapter.json",
-      "rows": 0
+      "rows": 1
     },
     {
       "packType": "LangFacility_Chs",
@@ -1951,37 +1951,37 @@
       "packType": "LangGachaPoint_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGachaPoint_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGachaPoint_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGachaPoint_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGachaPoint_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGachaPoint_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGachaPoint.json",
-      "rows": 2
+      "rows": 3
     },
     {
       "packType": "LangGeneratedLiveActiveSkillEffect_Chs",
@@ -2023,145 +2023,145 @@
       "packType": "LangGeneratedLiveActiveSkillLevel_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveActiveSkillLevel_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveActiveSkillLevel_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveActiveSkillLevel_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveActiveSkillLevel_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveActiveSkillLevel_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedLiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLiveLeaderSkill_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedLiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillEffect_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedLivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLivePassiveSkillLevel_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedLivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSkillEffectTarget_Chs",
@@ -2239,73 +2239,73 @@
       "packType": "LangGeneratedLiveSpecialSkillLevel_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSpecialSkillLevel_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSpecialSkillLevel_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSpecialSkillLevel_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSpecialSkillLevel_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedLiveSpecialSkillLevel_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedLiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Chs",
       "table": "Lang",
       "path": "languages/chs/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Cht",
       "table": "Lang",
       "path": "languages/cht/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Eng",
       "table": "Lang",
       "path": "languages/eng/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Ind",
       "table": "Lang",
       "path": "languages/ind/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeConnectEffect_Kor",
       "table": "Lang",
       "path": "languages/kor/LangGeneratedSkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "LangGeneratedSkillTreeEffect_Chs",
@@ -2563,37 +2563,37 @@
       "packType": "LangItem_Chs",
       "table": "Lang",
       "path": "languages/chs/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItem_Cht",
       "table": "Lang",
       "path": "languages/cht/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItem_Eng",
       "table": "Lang",
       "path": "languages/eng/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItem_Ind",
       "table": "Lang",
       "path": "languages/ind/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItem_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItem_Kor",
       "table": "Lang",
       "path": "languages/kor/LangItem.json",
-      "rows": 220
+      "rows": 222
     },
     {
       "packType": "LangItemTypeDetail_Chs",
@@ -2779,37 +2779,37 @@
       "packType": "LangLiveDialogueVoice_Chs",
       "table": "Lang",
       "path": "languages/chs/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveDialogueVoice_Cht",
       "table": "Lang",
       "path": "languages/cht/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveDialogueVoice_Eng",
       "table": "Lang",
       "path": "languages/eng/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveDialogueVoice_Ind",
       "table": "Lang",
       "path": "languages/ind/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveDialogueVoice_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveDialogueVoice_Kor",
       "table": "Lang",
       "path": "languages/kor/LangLiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LangLiveLeaderSkill_Chs",
@@ -3319,37 +3319,37 @@
       "packType": "LangMarathonRankingGrade_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMarathonRankingGrade_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMarathonRankingGrade_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMarathonRankingGrade_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMarathonRankingGrade_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMarathonRankingGrade_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "LangMembership_Chs",
@@ -3427,109 +3427,109 @@
       "packType": "LangMission_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMission_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMission_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMission_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMission_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMission_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMission.json",
-      "rows": 1595
+      "rows": 1599
     },
     {
       "packType": "LangMissionGroup_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMissionGroup_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMissionGroup_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMissionGroup_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMissionGroup_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMissionGroup_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "LangMusic_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusic_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusic_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusic_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusic_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusic_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMusic.json",
-      "rows": 1676
+      "rows": 1826
     },
     {
       "packType": "LangMusicCreativeChartTag_Chs",
@@ -3571,37 +3571,37 @@
       "packType": "LangMusicMv_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMv_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMv_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMv_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMv_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMv_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMusicMv.json",
-      "rows": 112
+      "rows": 133
     },
     {
       "packType": "LangMusicMvCategory_Chs",
@@ -4255,37 +4255,37 @@
       "packType": "LangPoster_Chs",
       "table": "Lang",
       "path": "languages/chs/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPoster_Cht",
       "table": "Lang",
       "path": "languages/cht/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPoster_Eng",
       "table": "Lang",
       "path": "languages/eng/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPoster_Ind",
       "table": "Lang",
       "path": "languages/ind/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPoster_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPoster_Kor",
       "table": "Lang",
       "path": "languages/kor/LangPoster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "LangPreferenceCapacityLimit_Chs",
@@ -4327,37 +4327,37 @@
       "packType": "LangResourceObtainmentRoute_Chs",
       "table": "Lang",
       "path": "languages/chs/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceObtainmentRoute_Cht",
       "table": "Lang",
       "path": "languages/cht/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceObtainmentRoute_Eng",
       "table": "Lang",
       "path": "languages/eng/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceObtainmentRoute_Ind",
       "table": "Lang",
       "path": "languages/ind/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceObtainmentRoute_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceObtainmentRoute_Kor",
       "table": "Lang",
       "path": "languages/kor/LangResourceObtainmentRoute.json",
-      "rows": 26
+      "rows": 27
     },
     {
       "packType": "LangResourceTypeDetail_Chs",
@@ -4435,37 +4435,37 @@
       "packType": "LangSdCostume_Chs",
       "table": "Lang",
       "path": "languages/chs/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostume_Cht",
       "table": "Lang",
       "path": "languages/cht/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostume_Eng",
       "table": "Lang",
       "path": "languages/eng/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostume_Ind",
       "table": "Lang",
       "path": "languages/ind/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostume_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostume_Kor",
       "table": "Lang",
       "path": "languages/kor/LangSdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "LangSdCostumeHairAccessory_Chs",
@@ -4831,73 +4831,73 @@
       "packType": "LangTips_Chs",
       "table": "Lang",
       "path": "languages/chs/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTips_Cht",
       "table": "Lang",
       "path": "languages/cht/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTips_Eng",
       "table": "Lang",
       "path": "languages/eng/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTips_Ind",
       "table": "Lang",
       "path": "languages/ind/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTips_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTips_Kor",
       "table": "Lang",
       "path": "languages/kor/LangTips.json",
-      "rows": 130
+      "rows": 131
     },
     {
       "packType": "LangTipsDetail_Chs",
       "table": "Lang",
       "path": "languages/chs/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTipsDetail_Cht",
       "table": "Lang",
       "path": "languages/cht/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTipsDetail_Eng",
       "table": "Lang",
       "path": "languages/eng/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTipsDetail_Ind",
       "table": "Lang",
       "path": "languages/ind/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTipsDetail_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTipsDetail_Kor",
       "table": "Lang",
       "path": "languages/kor/LangTipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "LangTutorial_Chs",
@@ -5047,7 +5047,7 @@
       "packType": "LiveActiveSkill",
       "table": "LiveActiveSkill",
       "path": "tables/LiveActiveSkill.json",
-      "rows": 164
+      "rows": 169
     },
     {
       "packType": "LiveActiveSkillEffect",
@@ -5059,7 +5059,7 @@
       "packType": "LiveActiveSkillLevel",
       "table": "LiveActiveSkillLevel",
       "path": "tables/LiveActiveSkillLevel.json",
-      "rows": 327
+      "rows": 337
     },
     {
       "packType": "LiveCombo",
@@ -5095,19 +5095,19 @@
       "packType": "LiveDialogueVoice",
       "table": "LiveDialogueVoice",
       "path": "tables/LiveDialogueVoice.json",
-      "rows": 3178
+      "rows": 3223
     },
     {
       "packType": "LiveDialogueVoiceCharacter",
       "table": "LiveDialogueVoiceCharacter",
       "path": "tables/LiveDialogueVoiceCharacter.json",
-      "rows": 6194
+      "rows": 6279
     },
     {
       "packType": "LiveLeaderSkill",
       "table": "LiveLeaderSkill",
       "path": "tables/LiveLeaderSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LiveMultiFever",
@@ -5155,19 +5155,19 @@
       "packType": "LivePassiveSkill",
       "table": "LivePassiveSkill",
       "path": "tables/LivePassiveSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LivePassiveSkillEffect",
       "table": "LivePassiveSkillEffect",
       "path": "tables/LivePassiveSkillEffect.json",
-      "rows": 158
+      "rows": 163
     },
     {
       "packType": "LivePassiveSkillLevel",
       "table": "LivePassiveSkillLevel",
       "path": "tables/LivePassiveSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LiveRewardUpStaminaEffect",
@@ -5227,25 +5227,25 @@
       "packType": "LiveSpecialCardDialogue",
       "table": "LiveSpecialCardDialogue",
       "path": "tables/LiveSpecialCardDialogue.json",
-      "rows": 208
+      "rows": 233
     },
     {
       "packType": "LiveSpecialCostumeDialogue",
       "table": "LiveSpecialCostumeDialogue",
       "path": "tables/LiveSpecialCostumeDialogue.json",
-      "rows": 208
+      "rows": 233
     },
     {
       "packType": "LiveSpecialSkill",
       "table": "LiveSpecialSkill",
       "path": "tables/LiveSpecialSkill.json",
-      "rows": 162
+      "rows": 167
     },
     {
       "packType": "LiveSpecialSkillLevel",
       "table": "LiveSpecialSkillLevel",
       "path": "tables/LiveSpecialSkillLevel.json",
-      "rows": 324
+      "rows": 334
     },
     {
       "packType": "LoadingDisplay",
@@ -5269,19 +5269,19 @@
       "packType": "MarathonLiveRewardUpStaminaEffect",
       "table": "MarathonLiveRewardUpStaminaEffect",
       "path": "tables/MarathonLiveRewardUpStaminaEffect.json",
-      "rows": 0
+      "rows": 10
     },
     {
       "packType": "MarathonMiniGameRewardUpStaminaEffect",
       "table": "MarathonMiniGameRewardUpStaminaEffect",
       "path": "tables/MarathonMiniGameRewardUpStaminaEffect.json",
-      "rows": 0
+      "rows": 9
     },
     {
       "packType": "MarathonRankingGrade",
       "table": "MarathonRankingGrade",
       "path": "tables/MarathonRankingGrade.json",
-      "rows": 0
+      "rows": 6
     },
     {
       "packType": "Membership",
@@ -5335,13 +5335,13 @@
       "packType": "Mission",
       "table": "Mission",
       "path": "tables/Mission.json",
-      "rows": 1540
+      "rows": 1545
     },
     {
       "packType": "MissionGroup",
       "table": "MissionGroup",
       "path": "tables/MissionGroup.json",
-      "rows": 4
+      "rows": 5
     },
     {
       "packType": "MissionPass",
@@ -5365,7 +5365,7 @@
       "packType": "MissionProgress",
       "table": "MissionProgress",
       "path": "tables/MissionProgress.json",
-      "rows": 11053
+      "rows": 11071
     },
     {
       "packType": "MissionTypeDefaultNavigation",
@@ -5377,7 +5377,7 @@
       "packType": "Music",
       "table": "Music",
       "path": "tables/Music.json",
-      "rows": 162
+      "rows": 177
     },
     {
       "packType": "MusicCreativeChartTag",
@@ -5389,13 +5389,13 @@
       "packType": "MusicDifficulty",
       "table": "MusicDifficulty",
       "path": "tables/MusicDifficulty.json",
-      "rows": 648
+      "rows": 708
     },
     {
       "packType": "MusicDifficultyChart",
       "table": "MusicDifficultyChart",
       "path": "tables/MusicDifficultyChart.json",
-      "rows": 648
+      "rows": 708
     },
     {
       "packType": "MusicDifficultyConfiguration",
@@ -5413,7 +5413,7 @@
       "packType": "MusicMv",
       "table": "MusicMv",
       "path": "tables/MusicMv.json",
-      "rows": 205
+      "rows": 246
     },
     {
       "packType": "MusicMvCategory",
@@ -5731,7 +5731,7 @@
       "packType": "Poster",
       "table": "Poster",
       "path": "tables/Poster.json",
-      "rows": 21
+      "rows": 22
     },
     {
       "packType": "PosterCollectEffect",
@@ -5749,7 +5749,7 @@
       "packType": "ResourceObtainmentRoute",
       "table": "ResourceObtainmentRoute",
       "path": "tables/ResourceObtainmentRoute.json",
-      "rows": 120
+      "rows": 121
     },
     {
       "packType": "ResourceTypeDetail",
@@ -5767,7 +5767,7 @@
       "packType": "SdCostume",
       "table": "SdCostume",
       "path": "tables/SdCostume.json",
-      "rows": 278
+      "rows": 283
     },
     {
       "packType": "SdCostumeHairAccessory",
@@ -5797,13 +5797,13 @@
       "packType": "SkillTreeConnectEffect",
       "table": "SkillTreeConnectEffect",
       "path": "tables/SkillTreeConnectEffect.json",
-      "rows": 38
+      "rows": 40
     },
     {
       "packType": "SkillTreeConnectEffectExtent",
       "table": "SkillTreeConnectEffectExtent",
       "path": "tables/SkillTreeConnectEffectExtent.json",
-      "rows": 84
+      "rows": 89
     },
     {
       "packType": "SkillTreeEffect",
@@ -5893,7 +5893,7 @@
       "packType": "Story",
       "table": "Story",
       "path": "tables/Story.json",
-      "rows": 113
+      "rows": 119
     },
     {
       "packType": "SystemSound",
@@ -5911,13 +5911,13 @@
       "packType": "Tips",
       "table": "Tips",
       "path": "tables/Tips.json",
-      "rows": 134
+      "rows": 135
     },
     {
       "packType": "TipsDetail",
       "table": "TipsDetail",
       "path": "tables/TipsDetail.json",
-      "rows": 254
+      "rows": 260
     },
     {
       "packType": "Tutorial",

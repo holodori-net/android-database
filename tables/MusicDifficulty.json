@@ -5472,6 +5472,42 @@
     "chart_asset_id": "chart_m0201_expert"
   },
   {
+    "music_id": "m0206",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 4,
+    "chart_asset_id": "chart_m0206_easy"
+  },
+  {
+    "music_id": "m0206",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 11,
+    "chart_asset_id": "chart_m0206_normal"
+  },
+  {
+    "music_id": "m0206",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 18,
+    "chart_asset_id": "chart_m0206_hard"
+  },
+  {
+    "music_id": "m0206",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 24,
+    "chart_asset_id": "chart_m0206_expert"
+  },
+  {
     "music_id": "m0300",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -5544,6 +5580,42 @@
     "chart_asset_id": "chart_m0301_expert"
   },
   {
+    "music_id": "m0302",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 6,
+    "chart_asset_id": "chart_m0302_easy"
+  },
+  {
+    "music_id": "m0302",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 13,
+    "chart_asset_id": "chart_m0302_normal"
+  },
+  {
+    "music_id": "m0302",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 23,
+    "chart_asset_id": "chart_m0302_hard"
+  },
+  {
+    "music_id": "m0302",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 29,
+    "chart_asset_id": "chart_m0302_expert"
+  },
+  {
     "music_id": "m0303",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -5580,6 +5652,78 @@
     "chart_asset_id": "chart_m0303_expert"
   },
   {
+    "music_id": "m0304",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 5,
+    "chart_asset_id": "chart_m0304_easy"
+  },
+  {
+    "music_id": "m0304",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0304_normal"
+  },
+  {
+    "music_id": "m0304",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 20,
+    "chart_asset_id": "chart_m0304_hard"
+  },
+  {
+    "music_id": "m0304",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 27,
+    "chart_asset_id": "chart_m0304_expert"
+  },
+  {
+    "music_id": "m0306",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 3,
+    "chart_asset_id": "chart_m0306_easy"
+  },
+  {
+    "music_id": "m0306",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 8,
+    "chart_asset_id": "chart_m0306_normal"
+  },
+  {
+    "music_id": "m0306",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 16,
+    "chart_asset_id": "chart_m0306_hard"
+  },
+  {
+    "music_id": "m0306",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 23,
+    "chart_asset_id": "chart_m0306_expert"
+  },
+  {
     "music_id": "m0307",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -5614,6 +5758,222 @@
     },
     "difficulty_level": 24,
     "chart_asset_id": "chart_m0307_expert"
+  },
+  {
+    "music_id": "m0308",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 4,
+    "chart_asset_id": "chart_m0308_easy"
+  },
+  {
+    "music_id": "m0308",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 11,
+    "chart_asset_id": "chart_m0308_normal"
+  },
+  {
+    "music_id": "m0308",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 16,
+    "chart_asset_id": "chart_m0308_hard"
+  },
+  {
+    "music_id": "m0308",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 23,
+    "chart_asset_id": "chart_m0308_expert"
+  },
+  {
+    "music_id": "m0309",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 3,
+    "chart_asset_id": "chart_m0309_easy"
+  },
+  {
+    "music_id": "m0309",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0309_normal"
+  },
+  {
+    "music_id": "m0309",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 19,
+    "chart_asset_id": "chart_m0309_hard"
+  },
+  {
+    "music_id": "m0309",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 27,
+    "chart_asset_id": "chart_m0309_expert"
+  },
+  {
+    "music_id": "m0310",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 4,
+    "chart_asset_id": "chart_m0310_easy"
+  },
+  {
+    "music_id": "m0310",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 14,
+    "chart_asset_id": "chart_m0310_normal"
+  },
+  {
+    "music_id": "m0310",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 20,
+    "chart_asset_id": "chart_m0310_hard"
+  },
+  {
+    "music_id": "m0310",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 28,
+    "chart_asset_id": "chart_m0310_expert"
+  },
+  {
+    "music_id": "m0311",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 3,
+    "chart_asset_id": "chart_m0311_easy"
+  },
+  {
+    "music_id": "m0311",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 10,
+    "chart_asset_id": "chart_m0311_normal"
+  },
+  {
+    "music_id": "m0311",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 17,
+    "chart_asset_id": "chart_m0311_hard"
+  },
+  {
+    "music_id": "m0311",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 23,
+    "chart_asset_id": "chart_m0311_expert"
+  },
+  {
+    "music_id": "m0312",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 6,
+    "chart_asset_id": "chart_m0312_easy"
+  },
+  {
+    "music_id": "m0312",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0312_normal"
+  },
+  {
+    "music_id": "m0312",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 19,
+    "chart_asset_id": "chart_m0312_hard"
+  },
+  {
+    "music_id": "m0312",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0312_expert"
+  },
+  {
+    "music_id": "m0317",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 4,
+    "chart_asset_id": "chart_m0317_easy"
+  },
+  {
+    "music_id": "m0317",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0317_normal"
+  },
+  {
+    "music_id": "m0317",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 17,
+    "chart_asset_id": "chart_m0317_hard"
+  },
+  {
+    "music_id": "m0317",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0317_expert"
   },
   {
     "music_id": "m0318",
@@ -5688,6 +6048,42 @@
     "chart_asset_id": "chart_m0319_expert"
   },
   {
+    "music_id": "m0321",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0321_easy"
+  },
+  {
+    "music_id": "m0321",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 18,
+    "chart_asset_id": "chart_m0321_normal"
+  },
+  {
+    "music_id": "m0321",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0321_hard"
+  },
+  {
+    "music_id": "m0321",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 30,
+    "chart_asset_id": "chart_m0321_expert"
+  },
+  {
     "music_id": "m0326",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -5722,6 +6118,78 @@
     },
     "difficulty_level": 24,
     "chart_asset_id": "chart_m0326_expert"
+  },
+  {
+    "music_id": "m0327",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 6,
+    "chart_asset_id": "chart_m0327_easy"
+  },
+  {
+    "music_id": "m0327",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 13,
+    "chart_asset_id": "chart_m0327_normal"
+  },
+  {
+    "music_id": "m0327",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 20,
+    "chart_asset_id": "chart_m0327_hard"
+  },
+  {
+    "music_id": "m0327",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0327_expert"
+  },
+  {
+    "music_id": "m0329",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 3,
+    "chart_asset_id": "chart_m0329_easy"
+  },
+  {
+    "music_id": "m0329",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 9,
+    "chart_asset_id": "chart_m0329_normal"
+  },
+  {
+    "music_id": "m0329",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 16,
+    "chart_asset_id": "chart_m0329_hard"
+  },
+  {
+    "music_id": "m0329",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0329_expert"
   },
   {
     "music_id": "m0330",
@@ -5760,6 +6228,42 @@
     "chart_asset_id": "chart_m0330_expert"
   },
   {
+    "music_id": "m0331",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 1,
+    "chart_asset_id": "chart_m0331_easy"
+  },
+  {
+    "music_id": "m0331",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 9,
+    "chart_asset_id": "chart_m0331_normal"
+  },
+  {
+    "music_id": "m0331",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 15,
+    "chart_asset_id": "chart_m0331_hard"
+  },
+  {
+    "music_id": "m0331",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 22,
+    "chart_asset_id": "chart_m0331_expert"
+  },
+  {
     "music_id": "m0337",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -5794,6 +6298,42 @@
     },
     "difficulty_level": 26,
     "chart_asset_id": "chart_m0337_expert"
+  },
+  {
+    "music_id": "m0524",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 3,
+    "chart_asset_id": "chart_m0524_easy"
+  },
+  {
+    "music_id": "m0524",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 10,
+    "chart_asset_id": "chart_m0524_normal"
+  },
+  {
+    "music_id": "m0524",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 17,
+    "chart_asset_id": "chart_m0524_hard"
+  },
+  {
+    "music_id": "m0524",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 25,
+    "chart_asset_id": "chart_m0524_expert"
   },
   {
     "music_id": "m9999",

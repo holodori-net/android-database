@@ -356,6 +356,18 @@
     "description_lang_id": "la-generated-live_passive_skill-card-00012-5-uniq-0012-00.2-description"
   },
   {
+    "live_passive_skill_id": "live_passive_skill-card-00012-5-uniq-0062-00",
+    "level": 1,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-all_parameter_up_permil_up-110-live_skill_effect_target-attribute-attribute_2-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00012-5-uniq-0062-00.1-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00012-5-uniq-0062-00",
+    "level": 2,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-attribute-attribute_2-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00012-5-uniq-0062-00.2-description"
+  },
+  {
     "live_passive_skill_id": "live_passive_skill-card-00013-3-nrml-0002-00",
     "level": 1,
     "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
@@ -670,6 +682,18 @@
     "description_lang_id": "la-generated-live_passive_skill-card-00021-5-uniq-0017-00.2-description"
   },
   {
+    "live_passive_skill_id": "live_passive_skill-card-00021-5-uniq-0064-00",
+    "level": 1,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-80-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00021-5-uniq-0064-00.1-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00021-5-uniq-0064-00",
+    "level": 2,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-110-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00021-5-uniq-0064-00.2-description"
+  },
+  {
     "live_passive_skill_id": "live_passive_skill-card-00022-3-nrml-0018-00",
     "level": 1,
     "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_1-2",
@@ -710,6 +734,20 @@
     "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
     "live_passive_skill_effect_group_id": "live_passive_skill_effect-all_parameter_up_permil_up-320-live_skill_effect_target-self",
     "description_lang_id": "la-generated-live_passive_skill-card-00022-5-uniq-0018-00.2-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00022-5-uniq-0063-00",
+    "level": 1,
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_character_grouping-grp-gen_3-2",
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00022-5-uniq-0063-00.1-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00022-5-uniq-0063-00",
+    "level": 2,
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_character_grouping-grp-gen_3-2",
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00022-5-uniq-0063-00.2-description"
   },
   {
     "live_passive_skill_id": "live_passive_skill-card-00023-3-nrml-0019-00",
@@ -788,6 +826,18 @@
     "level": 2,
     "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-110-live_skill_effect_target-attribute-attribute_1-2",
     "description_lang_id": "la-generated-live_passive_skill-card-00026-5-uniq-0021-00.2-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00026-5-uniq-0065-00",
+    "level": 1,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-80-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00026-5-uniq-0065-00.1-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-00026-5-uniq-0065-00",
+    "level": 2,
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-live_active_skill_effect_up_permil_up-110-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-00026-5-uniq-0065-00.2-description"
   },
   {
     "live_passive_skill_id": "live_passive_skill-card-00027-3-nrml-0022-00",
@@ -2020,6 +2070,20 @@
     "level": 2,
     "live_passive_skill_effect_group_id": "live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-regloss-2",
     "description_lang_id": "la-generated-live_passive_skill-card-06002-5-uniq-0058-00.2-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-06002-5-uniq-0066-00",
+    "level": 1,
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-performance_up_permil_up-320-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-06002-5-uniq-0066-00.1-description"
+  },
+  {
+    "live_passive_skill_id": "live_passive_skill-card-06002-5-uniq-0066-00",
+    "level": 2,
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
+    "live_passive_skill_effect_group_id": "live_passive_skill_effect-performance_up_permil_up-430-live_skill_effect_target-attribute-attribute_3-2",
+    "description_lang_id": "la-generated-live_passive_skill-card-06002-5-uniq-0066-00.2-description"
   },
   {
     "live_passive_skill_id": "live_passive_skill-card-06003-3-nrml-0059-00",

@@ -25126,6 +25126,87 @@
     "order": 1517
   },
   {
+    "id": "mission-marathon_event-normal-001-chapter-01-daily-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-001-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 5
+  },
+  {
+    "id": "mission-marathon_event-normal-001-chapter-01-daily-live_stamina_consumption",
+    "mission_group_id": "mission_grp-marathon_event-normal-001-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_stamina_consumption",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+      "number": 26
+    },
+    "order": 4
+  },
+  {
+    "id": "mission-marathon_event-normal-001-chapter-01-live_clear_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-001-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_clear_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_CLEAR_COUNT",
+      "number": 6
+    },
+    "target_ids3": [
+      "m0309",
+      "m0310",
+      "m0312",
+      "m0311",
+      "m0206",
+      "m0524"
+    ],
+    "order": 1
+  },
+  {
+    "id": "mission-marathon_event-normal-001-chapter-01-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-001-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 2
+  },
+  {
+    "id": "mission-marathon_event-normal-001-chapter-01-marathon_score_quantity",
+    "mission_group_id": "mission_grp-marathon_event-normal-001-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-marathon_score_quantity",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+      "number": 1047
+    },
+    "target_ids1": [
+      "marathon_event-normal-001-chapter-01"
+    ],
+    "order": 3
+  },
+  {
     "id": "mission-mission_pass-0001-daily-increment_card_level_up_count",
     "mission_group_id": "mission_grp-mission_pass-0001-daily",
     "name_lang_id": "la-mission-mission_pass-0001-daily-increment_card_level_up_count-name",

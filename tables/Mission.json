@@ -25003,6 +25003,30 @@
     "order": 40
   },
   {
+    "id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "mission_group_id": "mission_grp-beginner_mission",
+    "name_lang_id": "la-mission-event-beginner_mission-increment_mini_game_play_count-circuit-name",
+    "progress_condition_group_id": "cd-always-open",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-24",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "target_ids1": [
+      "CIRCUIT"
+    ],
+    "navigation_transition_type": {
+      "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
+      "number": 703
+    },
+    "navigation_transition_id": "CIRCUIT",
+    "order": 170
+  },
+  {
     "id": "mission-event-beginner_mission-increment_mini_game_stamina_consumption",
     "mission_group_id": "mission_grp-beginner_mission",
     "name_lang_id": "la-mission-event-beginner_mission-increment_mini_game_stamina_consumption-name",

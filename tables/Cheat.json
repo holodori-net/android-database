@@ -297,7 +297,7 @@
       "name": "CHEAT_PARAMETER_TYPE_MULTI_LIVE_SCORE_TAMPERING_SCORE",
       "number": 1010
     },
-    "threshold": "4500000"
+    "threshold": "1000000"
   },
   {
     "type": {
@@ -312,7 +312,7 @@
       "name": "CHEAT_PARAMETER_TYPE_MULTI_LIVE_SCORE_TAMPERING_LIVE_DECK_EVALUATION_VALUE_COEFFICIENT_PERMIL_MULTIPLY",
       "number": 1011
     },
-    "threshold": "2300"
+    "threshold": "5000"
   },
   {
     "type": {
@@ -327,7 +327,7 @@
       "name": "CHEAT_PARAMETER_TYPE_MULTI_LIVE_SCORE_TAMPERING_SCORE",
       "number": 1010
     },
-    "threshold": "6000000"
+    "threshold": "2000000"
   },
   {
     "type": {
@@ -342,7 +342,7 @@
       "name": "CHEAT_PARAMETER_TYPE_MULTI_LIVE_SCORE_TAMPERING_LIVE_DECK_EVALUATION_VALUE_COEFFICIENT_PERMIL_MULTIPLY",
       "number": 1011
     },
-    "threshold": "2500"
+    "threshold": "10000"
   },
   {
     "type": {
@@ -537,7 +537,7 @@
       "name": "CHEAT_PARAMETER_TYPE_CIRCUIT_PER_AREA_PASS_TIME_MILLISECONDS",
       "number": 102000
     },
-    "threshold": "3000"
+    "threshold": "4000"
   },
   {
     "type": {

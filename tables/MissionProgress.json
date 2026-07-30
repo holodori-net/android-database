@@ -167515,6 +167515,76 @@
     ]
   },
   {
+    "mission_id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "threshold": "1",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_bet_coin",
+        "quantity": "2000"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "threshold": "2",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_bet_coin",
+        "quantity": "2000"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "threshold": "3",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_bet_coin",
+        "quantity": "2000"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "threshold": "4",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_bet_coin",
+        "quantity": "2000"
+      }
+    ]
+  },
+  {
+    "mission_id": "mission-event-beginner_mission-increment_mini_game_play_count-circuit",
+    "threshold": "5",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_bet_coin",
+        "quantity": "2000"
+      }
+    ]
+  },
+  {
     "mission_id": "mission-event-beginner_mission-increment_mini_game_stamina_consumption",
     "threshold": "15",
     "rewards": [

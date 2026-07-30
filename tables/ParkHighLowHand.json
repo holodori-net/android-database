@@ -14,7 +14,7 @@
       "number": 2
     },
     "name_lang_id": "la-park_high_low_hand-001-two_pair",
-    "reward_quantity_up_permil_multiply": "2000"
+    "reward_quantity_up_permil_multiply": "4000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -23,7 +23,7 @@
       "number": 3
     },
     "name_lang_id": "la-park_high_low_hand-001-three_card",
-    "reward_quantity_up_permil_multiply": "2000"
+    "reward_quantity_up_permil_multiply": "4000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -32,7 +32,7 @@
       "number": 4
     },
     "name_lang_id": "la-park_high_low_hand-001-straight",
-    "reward_quantity_up_permil_multiply": "4000"
+    "reward_quantity_up_permil_multiply": "8000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -41,7 +41,7 @@
       "number": 5
     },
     "name_lang_id": "la-park_high_low_hand-001-flush",
-    "reward_quantity_up_permil_multiply": "7000"
+    "reward_quantity_up_permil_multiply": "14000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -50,7 +50,7 @@
       "number": 6
     },
     "name_lang_id": "la-park_high_low_hand-001-full_house",
-    "reward_quantity_up_permil_multiply": "8000"
+    "reward_quantity_up_permil_multiply": "16000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -59,7 +59,7 @@
       "number": 7
     },
     "name_lang_id": "la-park_high_low_hand-001-four_card",
-    "reward_quantity_up_permil_multiply": "15000"
+    "reward_quantity_up_permil_multiply": "30000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -68,7 +68,7 @@
       "number": 8
     },
     "name_lang_id": "la-park_high_low_hand-001-straight_flush",
-    "reward_quantity_up_permil_multiply": "30000"
+    "reward_quantity_up_permil_multiply": "60000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -77,7 +77,7 @@
       "number": 9
     },
     "name_lang_id": "la-park_high_low_hand-001-royal_straight_flush",
-    "reward_quantity_up_permil_multiply": "100000"
+    "reward_quantity_up_permil_multiply": "200000"
   },
   {
     "group_id": "park_high_low_hand-001",
@@ -86,6 +86,6 @@
       "number": 10
     },
     "name_lang_id": "la-park_high_low_hand-001-five_card",
-    "reward_quantity_up_permil_multiply": "70000"
+    "reward_quantity_up_permil_multiply": "140000"
   }
 ]

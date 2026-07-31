@@ -15120,6 +15120,19 @@
   {
     "group_id": "cd-event_mission-beginner_mission-close-not",
     "number": 16,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_MISSION_ALL_REWARD_RECEIVED",
+      "number": 1203
+    },
+    "resource_id1": "mission-event-beginner_mission-increment_mini_game_play_count-circuit"
+  },
+  {
+    "group_id": "cd-event_mission-beginner_mission-close-not",
+    "number": 17,
     "type": {
       "name": "CONDITION_TYPE_TERM_DATETIME",
       "number": 1

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "masterVersion": "24afa2c641f4a831c024ac2e912972b2accb695ad0dd3a63fc47a2ffaa69e121",
+  "masterVersion": "0b8b02c061dd6900cac86860443e3dfea22b8efe5ccc424b3b99a67821acc3be",
   "languages": [
     "jpn",
     "eng",
@@ -12,7 +12,7 @@
   "databases": {
     "packs": 992,
     "tables": 992,
-    "rows": 422911
+    "rows": 422912
   },
   "files": [
     {
@@ -307,7 +307,7 @@
       "packType": "Condition",
       "table": "Condition",
       "path": "tables/Condition.json",
-      "rows": 1962
+      "rows": 1963
     },
     {
       "packType": "CookingPuzzle",

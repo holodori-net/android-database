@@ -355,6 +355,33 @@
     "text": "【樱花Bloom 巫女】 绽放5"
   },
   {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "【沙滩激战，光彩四射！ 巫女】聊天"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "【沙滩激战，光彩四射！ 巫女】绽放1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "【沙滩激战，光彩四射！ 巫女】绽放2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "【沙滩激战，光彩四射！ 巫女】绽放3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "【沙滩激战，光彩四射！ 巫女】绽放4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "【沙滩激战，光彩四射！ 巫女】绽放5"
+  },
+  {
     "id": "la-name_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "【宴席结束时的秘密嬉闹 小粥】 聊天"
   },
@@ -434,6 +461,33 @@
   {
     "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0004-00_card-potential-05",
     "text": "【夺走人心的Comet Tune 彗星】 绽放5"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】聊天"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】绽放1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】绽放2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】绽放3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】绽放4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】绽放5"
   },
   {
     "id": "la-name_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
@@ -1789,6 +1843,14 @@
     "text": "【樱花Bloom 巫女】 演出开始"
   },
   {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "【沙滩激战，光彩四射！ 巫女】技能"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "【沙滩激战，光彩四射！ 巫女】演出开始"
+  },
+  {
     "id": "la-name_cv-live_cmn_chr-00015_myself-001",
     "text": "SP技能1"
   },
@@ -1835,6 +1897,14 @@
   {
     "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "【夺走人心的Comet Tune 彗星】 演出开始"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】技能"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】演出开始"
   },
   {
     "id": "la-name_cv-live_cmn_chr-00018_myself-001",
@@ -7641,6 +7711,18 @@
     "text": "【樱花Bloom 巫女】 SP技能"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【沙滩激战，光彩四射！ 巫女】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【沙滩激战，光彩四射！ 巫女】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "【沙滩激战，光彩四射！ 巫女】SP技能"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00015_00015-to-00001",
     "text": "巫女&空"
   },
@@ -7863,6 +7945,14 @@
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0004-00_00018-to-00015",
     "text": "【夺走人心的Comet Tune 彗星】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】彗星&巫女"
   },
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-to-00015",
@@ -8989,6 +9079,14 @@
     "text": "【樱花Bloom 巫女】巫女&彗星"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【沙滩激战，光彩四射！ 巫女】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【沙滩激战，光彩四射！ 巫女】彗星&巫女"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00018_00015-to-00018",
     "text": "巫女&彗星"
   },
@@ -9019,6 +9117,18 @@
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "【夺走人心的Comet Tune 彗星】 SP技能"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "【夏日一闪！水枪奏响的琶音 彗星】SP技能"
   },
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-to-00001",
@@ -50853,6 +50963,34 @@
     "text": "下次出去玩的时候，让巫女领你到处逛吧。说定啦～♪"
   },
   {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "巫女，发————射！！！好耶好耶好耶～♪　打中啦～～～！\n哼、哼、哼～就这样让彗酱的队伍全灭吧——！\n……啊、哎？不知道什么时候被敌方包围了耶。\n喂，别拿水枪对着我啊～！你们这么多人打巫女一个，都不觉得害臊的吗？！\n……啊，没有没有，巫女乱说的。可不可以拜托大家先把水枪放下来呢～……？\n啊……啊……啊……哇呀啊啊啊啊啊啊啊啊啊～～～～？？？！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get",
+    "text": "大家都要浑身湿透，和巫女一起享受夏日的舞台哦～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "怎么样，怎么样，巫女的泳衣很可爱吧～～～？哎嘿、哎嘿哎嘿……♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "哼哼～♪　墨镜果然是成熟大人必备的啦～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "Nice nice nice！势头不错嘛～♪　就这样毁灭敌人吧～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "糟了糟了，要被干掉了！有没有人来给巫女当肉盾呀～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "呜、呜、呜……刚刚谢谢你保护我～下次就换巫女来保护你了，说好了哦！"
+  },
+  {
     "id": "la-text_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "今天也辛苦啦～啊哈哈，肩膀很酸痛吗？\n这样啊，毕竟你平时总去各家店里帮忙呢～\n那～就用我的治愈当作回礼吧♪\n你想要什么服务呢～？揉揉肩膀～？还是全身按摩呢～？\n想让我做什么都可以哦～你想怎样～？……啊哈哈，你看你，脸通红通红的！\n小脑袋瓜里都在想什么呀～？嘻嘻……好，我们是不是该收拾了？\n啊，不过……在我们收拾完之前，你要好好想一下让我做什么哦♪"
   },
@@ -50935,6 +51073,34 @@
   {
     "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0004-00_card-potential-05",
     "text": "谢谢大家今天来看我的演出～～～～！以后会继续把我的歌声传递给大家的！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "好，集合！接下来我们就要对抗樱巫女率领的队伍了。\n我们的目标是大获全胜！！不需要退缩，勇往直前，水枪全往敌人身上喷就好！\n听懂了就大声喊出来——！耶————☆\n哈～浑身兴奋得抖到停不下来。被彗酱拿水枪指着，吓得满脸抽搐的巫女亲的表情……我绝对要看到！\n快点让我听到那家伙的惨叫声啊～！\n欸？已经开始了吗？？好啊好啊好啊～！突击——☆　哇呀呀呀呀——♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get",
+    "text": "好热啊——！但是又好开心～～～♪　\n跟彗酱一起疯玩整个夏天吧～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "这副墨镜是不是很帅啊？别站在我身后哦……开玩笑啦☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "我一步都不会后退！看着胸口这行“HOSHIMACHI”颤抖吧！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "谢谢你帮我打掩护～！这份恩情我之后肯定还你。你的背后就交给彗酱来保护吧☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "彗酱队距离胜利只差一步了！把巫女亲打趴下——！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "来，给你果汁。今天你可大展身手啦。谢谢☆　下次再一起玩吧♪"
   },
   {
     "id": "la-text_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
@@ -52333,6 +52499,14 @@
     "text": "要疯狂为巫女心动哦～"
   },
   {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "这就是阳光灿烂巫女的微笑！"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "来跟巫女一起享受夏天吧～～～♪"
+  },
+  {
     "id": "la-text_cv-live_cmn_chr-00015_myself-001",
     "text": "大家～对我们的应援～是不是还不太够呀～？"
   },
@@ -52379,6 +52553,14 @@
   {
     "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "让一路走来的星轨绽放异彩！"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "我是闪耀夏日光芒的星街彗星☆"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "水枪都给我高高举起来～！发射～！"
   },
   {
     "id": "la-text_cv-live_cmn_chr-00018_myself-001",
@@ -58185,6 +58367,18 @@
     "text": "今后巫女也会让大家笑容满面的！各位，跟我一起来吧——!"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "好热啊～彗酱，这舞台好热～……"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "唔喔喔喔！看巫女把场子弄得比夏天的太阳还要火爆吧～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "大家都要浑身湿透，和巫女一起享受夏日的舞台哦～～～！"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00015_00015-to-00001",
     "text": "看这边，空酱～！"
   },
@@ -58407,6 +58601,14 @@
   {
     "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0004-00_00018-to-00015",
     "text": "是miComet组合哦～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "我们承诺，就算在夏天，miComet也会～～～？"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "喂————！别拿水枪对着巫女啊～！"
   },
   {
     "id": "la-text_cv-live_dial_chr-00015_00018-to-00015",
@@ -59533,6 +59735,14 @@
     "text": "好哇——该商业拍档上阵啦！"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "OK～♪　那我往你脑袋上泼点水吧☆"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "噢啦～樱巫女，能做到吗今天～？！"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00018_00015-to-00018",
     "text": "不不不，你才别学我呢～！"
   },
@@ -59563,6 +59773,18 @@
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "如果大家愿意支持不断前进的彗酱，我会很开心的！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "也会是商业好朋友！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "目标是巫女亲！噢啦～我要把你浇得湿淋淋的～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "好热啊——！但是又好开心～～～♪　跟彗酱一起疯玩整个夏天吧～～～！"
   },
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-to-00001",
@@ -64318,7 +64540,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00032_00032-to-00006",
-    "text": "吹酱，LaLion！"
+    "text": "吹酱，La-Lion！"
   },
   {
     "id": "la-text_cv-live_dial_chr-00032_00032-to-00007",
@@ -71682,7 +71904,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-04002_04002-to-04012",
-    "text": "Bae酱，你能模仿Kiara的舞蹈吗——？"
+    "text": "Bae，你能模仿Kiara的舞蹈吗——？"
   },
   {
     "id": "la-text_cv-live_dial_chr-04002_04002-to-04013",
@@ -77774,7 +77996,7 @@
   },
   {
     "id": "la-text_cv-park_call_chr-00013_area-01",
-    "text": "叮咚铛～咚♪\nKONAZKI～！右手话筒，左手地图，与你的心零距离——！\n这里是hololive 0期生，AZKi！\n欢迎大家今天来到协律花园！\n其实啊，AZKi专门为今天的活动制作了导游手册♪\n就从里面摘录一段内容，介绍0期生的设施吧！\n协律花园到处都是很好玩的设施，而我最推荐的，是我们0期生制作的颜岩山。\n风度翩翩的外型！加上精心雕琢的细节！\n不管截取哪个部分，都做得很完美！\n呵呵……写得有点夸张，但那的确是0期生的自信之作，请一定要来参观哦♪\n在这里看到的景色，真的超漂亮的～♪\n那么！以上就是AZKi为各位带来的介绍！"
+    "text": "叮咚铛～咚♪\nKONAZKi～！右手话筒，左手地图，与你的心零距离——！\n这里是hololive 0期生，AZKi！\n欢迎大家今天来到协律花园！\n其实啊，AZKi专门为今天的活动制作了导游手册♪\n就从里面摘录一段内容，介绍0期生的设施吧！\n协律花园到处都是很好玩的设施，而我最推荐的，是我们0期生制作的颜岩山。\n风度翩翩的外型！加上精心雕琢的细节！\n不管截取哪个部分，都做得很完美！\n呵呵……写得有点夸张，但那的确是0期生的自信之作，请一定要来参观哦♪\n在这里看到的景色，真的超漂亮的～♪\n那么！以上就是AZKi为各位带来的介绍！"
   },
   {
     "id": "la-text_cv-park_call_chr-00014_area-01",
@@ -81842,7 +82064,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00013_character-profile",
-    "text": "KONAZKI～！右手话筒，左手地图，与你的心零距离——！我是AZKi！"
+    "text": "KONAZKi～！右手话筒，左手地图，与你的心零距离——！我是AZKi！"
   },
   {
     "id": "la-text_cv-sys_chr-00013_common-free-01",

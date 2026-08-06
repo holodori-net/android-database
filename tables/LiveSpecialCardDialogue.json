@@ -285,6 +285,16 @@
     "live_dialogue_voice_id": "live_dial_voice_card_00018-5-uniq-0004-00_00018-to-00015"
   },
   {
+    "card_id": "card-00015-5-uniq-0067-00",
+    "leader_character_id": "chr-00015",
+    "live_dialogue_voice_id": "live_dial_voice_card_00015-5-uniq-0067-00_myself"
+  },
+  {
+    "card_id": "card-00015-5-uniq-0067-00",
+    "leader_character_id": "chr-00018",
+    "live_dialogue_voice_id": "live_dial_voice_card_00015-5-uniq-0067-00_00018-to-00015"
+  },
+  {
     "card_id": "card-00016-5-uniq-0014-00",
     "leader_character_id": "chr-00006",
     "live_dialogue_voice_id": "live_dial_voice_card_00006-5-uniq-0007-00_00006-to-00016"
@@ -348,6 +358,16 @@
     "card_id": "card-00018-5-uniq-0004-00",
     "leader_character_id": "chr-00018",
     "live_dialogue_voice_id": "live_dial_voice_card_00018-5-uniq-0004-00_myself"
+  },
+  {
+    "card_id": "card-00018-5-uniq-0068-00",
+    "leader_character_id": "chr-00015",
+    "live_dialogue_voice_id": "live_dial_voice_card_00018-5-uniq-0068-00_00015-to-00018"
+  },
+  {
+    "card_id": "card-00018-5-uniq-0068-00",
+    "leader_character_id": "chr-00018",
+    "live_dialogue_voice_id": "live_dial_voice_card_00018-5-uniq-0068-00_myself"
   },
   {
     "card_id": "card-00019-5-uniq-0016-00",

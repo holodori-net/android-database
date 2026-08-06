@@ -355,6 +355,33 @@
     "text": "【櫻花Bloom 巫女】 綻放5"
   },
   {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】對話"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】綻放1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】綻放2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】綻放3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】綻放4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】綻放5"
+  },
+  {
     "id": "la-name_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "【宴會結束後的祕密嬉戲 小粥】 對話"
   },
@@ -434,6 +461,33 @@
   {
     "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0004-00_card-potential-05",
     "text": "【擄獲人心的Comet Tune 彗星】 綻放5"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】對話"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】綻放1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】綻放2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】綻放3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】綻放4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】綻放5"
   },
   {
     "id": "la-name_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
@@ -1789,6 +1843,14 @@
     "text": "【櫻花Bloom 巫女】 Live開始"
   },
   {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】技能"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】Live開始"
+  },
+  {
     "id": "la-name_cv-live_cmn_chr-00015_myself-001",
     "text": "SP技能1"
   },
@@ -1835,6 +1897,14 @@
   {
     "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "【擄獲人心的Comet Tune 彗星】 Live開始"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】技能"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】Live開始"
   },
   {
     "id": "la-name_cv-live_cmn_chr-00018_myself-001",
@@ -7641,6 +7711,18 @@
     "text": "【櫻花Bloom 巫女】 SP技能"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】SP技能"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00015_00015-to-00001",
     "text": "巫女&空"
   },
@@ -7863,6 +7945,14 @@
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0004-00_00018-to-00015",
     "text": "【擄獲人心的Comet Tune 彗星】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】彗星&巫女"
   },
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-to-00015",
@@ -8989,6 +9079,14 @@
     "text": "【櫻花Bloom 巫女】巫女&彗星"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【在海灘上炸裂的閃耀射擊！ 巫女】彗星&巫女"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00018_00015-to-00018",
     "text": "巫女&彗星"
   },
@@ -9019,6 +9117,18 @@
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "【擄獲人心的Comet Tune 彗星】 SP技能"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】巫女&彗星"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】彗星&巫女"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "【劃過夏天的閃光！水槍演奏的琶音 彗星】SP技能"
   },
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-to-00001",
@@ -50853,6 +50963,34 @@
     "text": "下次出去玩時，就交給我帶路吧，約好囉～♪"
   },
   {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "巫女射擊——————！！！好耶好耶好耶～♪射中了～～～！\n呵呵呵，就照這個步調，把小彗的隊伍一舉殲滅吧——！\n……奇、奇怪？怎麼不知不覺就被敵軍團團包圍了。\n喂，別把水槍對著我啊～！以多欺少，不覺得丟臉嗎？！\n……啊，對不起，我錯了。求求各位放下手中的水槍……\n啊……啊……啊……嗚呀啊啊啊啊啊啊啊啊～～～～？！！！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get",
+    "text": "讓我們一起溼個徹底，盡情享受夏天的舞台吧～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "如何如何，我的泳裝很可愛吧～～～？嘿嘿、嘿嘿嘿嘿……♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "哼哼～♪身為大人，果然不能少了太陽眼鏡呢！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "很好很好很好！動作很流暢喔～♪就照這股氣勢把敵人殲滅～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "糟了糟了！要被幹掉了！誰快來當我的盾牌保護我～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "嗚、嗚、嗚……謝謝你剛才保護我～下次換我保護你了，約好囉！"
+  },
+  {
     "id": "la-text_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "今天也辛苦了～啊哈哈，肩膀痠痛了嗎？\n這樣啊這樣啊，畢竟你總是很努力在幫店裡的忙～\n那麼～作為謝禮，就由我來療癒你吧♪\n你想要我為你做什麼～？揉肩膀～？還是按摩全身～？\n要我做什麼都可以喔～怎麼樣啊～？啊哈哈，你臉都紅了～！\n你到底想到哪裡去了～？呵呵……好了，差不多該來收拾一下了吧？\n啊，不過……在收拾完前，記得想好想要什麼獎勵喔♪"
   },
@@ -50935,6 +51073,34 @@
   {
     "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0004-00_card-potential-05",
     "text": "謝謝大家今天特地前來捧場～～～～！今後我也會繼續將歌聲傳遞給大家！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "好，集合！接下來，我們要和櫻巫女率領的隊伍比賽。\n我們隊伍的目標是獲得壓倒性的勝利！！不要退縮，拿起水槍往敵人身上招呼吧！\n聽懂了就跟著我一起喊————！耶～～～～～☆\n哈啊～興奮到顫抖不已。巫女仔被我用水槍抵住，因恐懼而扭曲的表情……我一定要看到！\n快讓我聽到那傢伙的慘叫吧～！\n咦？已經開始了？？來了來了來了——！突擊——☆喝啊啊啊啊啊————♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get",
+    "text": "好熱——！但是好開心～～～♪\n和我一起盡情享受這個夏天吧～～～！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "這副太陽眼鏡很帥氣吧？不准站在我身後……開玩笑的☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "我是絕對不會退縮的！對我胸前的「HOSHIMACHI」感到顫慄吧！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "謝謝你的幫助～！這份恩情我一定會還。放心把背後交給我吧☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "我們隊伍的勝利已經近在眼前了！狠狠地把巫女仔打趴在地上吧！"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "接好，飲料給你。你今天的表現很亮眼喔。謝謝☆下次再一起玩吧♪"
   },
   {
     "id": "la-text_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
@@ -52333,6 +52499,14 @@
     "text": "大家可以盡情地臉紅心跳喔～"
   },
   {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "陽光巫女微笑！"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "讓我們一起盡情享受夏日時光吧～～～♪"
+  },
+  {
     "id": "la-text_cv-live_cmn_chr-00015_myself-001",
     "text": "我說你們呀～是不是加油得太小力了啊～？"
   },
@@ -52379,6 +52553,14 @@
   {
     "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "讓一路走來的星軌綻放耀眼光芒！"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "我是夏日的閃耀之星，夏街彗星☆"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "把水槍高舉向天～！發射～！"
   },
   {
     "id": "la-text_cv-live_cmn_chr-00018_myself-001",
@@ -58185,6 +58367,18 @@
     "text": "今後我也會繼續讓笑容如花朵般到處盛開！大家，跟上來吧——！"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "好熱～小彗，這個舞台好熱……"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "唔喔喔喔，我會把氣氛變得像夏天的太陽般炙熱～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "讓我們一起溼個徹底，盡情享受夏天的舞台吧～～～！"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00015_00015-to-00001",
     "text": "小空，看我這邊～！"
   },
@@ -58407,6 +58601,14 @@
   {
     "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0004-00_00018-to-00015",
     "text": "miComet～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "我們在此發誓，即便到了夏天，miComet也～～～？"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "喂～～～！別把水槍對著我啦～！"
   },
   {
     "id": "la-text_cv-live_dial_chr-00015_00018-to-00015",
@@ -59533,6 +59735,14 @@
     "text": "好～商業夥伴出征啦！"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "OK～♪我馬上拿水幫妳從頭頂降溫☆"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "喂～櫻巫女，妳辦得到嗎～？！"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00018_00015-to-00018",
     "text": "不不不，妳才別學我～！"
   },
@@ -59563,6 +59773,18 @@
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "希望大家能支持我持續向前邁進！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "依舊是商業夥伴！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "目標是巫女仔！喝啊，看我把妳變成落湯雞～！"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "好熱——！但是好開心～～～♪和我一起盡情享受這個夏天吧～～～！"
   },
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-to-00001",
@@ -71682,7 +71904,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-04002_04002-to-04012",
-    "text": "Bae醬，妳可以學我跳舞嗎～？"
+    "text": "Bae，妳可以學我跳舞嗎～？"
   },
   {
     "id": "la-text_cv-live_dial_chr-04002_04002-to-04013",

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "success": true,
   "state": "completed",
-  "masterVersion": "0b8b02c061dd6900cac86860443e3dfea22b8efe5ccc424b3b99a67821acc3be",
+  "masterVersion": "92c039be2279afe3d39fb63ed55be9f167dde4cda6049df759c39c28d0decae9",
   "app": {
-    "versionName": "1.0.100",
-    "versionCode": 1785215849
+    "versionName": "1.0.101",
+    "versionCode": 1785726883
   },
   "languages": [
     "jpn",
@@ -16,11 +16,11 @@
     "chs"
   ],
   "inputs": {
-    "contractRevision": "6563ff2b2baf390ea218b020677e95d98dcf6886"
+    "contractRevision": "660980ceb362912f2219f5b8763e7ad01507d525"
   },
   "outputs": {
     "packs": 992,
     "tables": 992,
-    "rows": 422912
+    "rows": 424549
   }
 }

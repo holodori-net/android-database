@@ -730,6 +730,24 @@
     "description_lang_id": "la-generated-live_active_skill-card-00015-5-uniq-0003-00.2-description"
   },
   {
+    "live_active_skill_id": "live_active_skill-card-00015-5-uniq-0067-00",
+    "level": 1,
+    "live_active_skill_effect_group_id": "live_active_skill_effect-score_up_permil_up-950",
+    "cool_time_millisecond": 27000,
+    "activation_probability_permil_multiply": 460,
+    "effect_duration_millisecond": 10000,
+    "description_lang_id": "la-generated-live_active_skill-card-00015-5-uniq-0067-00.1-description"
+  },
+  {
+    "live_active_skill_id": "live_active_skill-card-00015-5-uniq-0067-00",
+    "level": 2,
+    "live_active_skill_effect_group_id": "live_active_skill_effect-score_up_permil_up-1150",
+    "cool_time_millisecond": 27000,
+    "activation_probability_permil_multiply": 460,
+    "effect_duration_millisecond": 10000,
+    "description_lang_id": "la-generated-live_active_skill-card-00015-5-uniq-0067-00.2-description"
+  },
+  {
     "live_active_skill_id": "live_active_skill-card-00016-3-nrml-0014-00",
     "level": 1,
     "live_active_skill_effect_group_id": "live_active_skill_effect-score_up_permil_up-400",
@@ -906,6 +924,24 @@
     "activation_probability_permil_multiply": 550,
     "effect_duration_millisecond": 10000,
     "description_lang_id": "la-generated-live_active_skill-card-00018-5-uniq-0004-00.2-description"
+  },
+  {
+    "live_active_skill_id": "live_active_skill-card-00018-5-uniq-0068-00",
+    "level": 1,
+    "live_active_skill_effect_group_id": "live_active_skill_effect-score_up_permil_up-1000",
+    "cool_time_millisecond": 23000,
+    "activation_probability_permil_multiply": 460,
+    "effect_duration_millisecond": 8000,
+    "description_lang_id": "la-generated-live_active_skill-card-00018-5-uniq-0068-00.1-description"
+  },
+  {
+    "live_active_skill_id": "live_active_skill-card-00018-5-uniq-0068-00",
+    "level": 2,
+    "live_active_skill_effect_group_id": "live_active_skill_effect-score_up_permil_up-1200",
+    "cool_time_millisecond": 23000,
+    "activation_probability_permil_multiply": 460,
+    "effect_duration_millisecond": 8000,
+    "description_lang_id": "la-generated-live_active_skill-card-00018-5-uniq-0068-00.2-description"
   },
   {
     "live_active_skill_id": "live_active_skill-card-00019-3-nrml-0016-00",

@@ -355,6 +355,33 @@
     "text": "【Sakura Bloom Miko】 Bloom 5"
   },
   {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "【Radiant Beach Shot Miko】Convo"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "【Radiant Beach Shot Miko】Bloom 1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "【Radiant Beach Shot Miko】Bloom 2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "【Radiant Beach Shot Miko】Bloom 3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "【Radiant Beach Shot Miko】Bloom 4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "【Radiant Beach Shot Miko】Bloom 5"
+  },
+  {
     "id": "la-name_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "【Secret Post-Feast Okayu】 Convo"
   },
@@ -434,6 +461,33 @@
   {
     "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0004-00_card-potential-05",
     "text": "【Comet Heart Stealer Suisei】 Bloom 5"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "【Water Gun Arpeggio Suisei】Convo"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "【Water Gun Arpeggio Suisei】Bloom 1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "【Water Gun Arpeggio Suisei】Bloom 2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "【Water Gun Arpeggio Suisei】Bloom 3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "【Water Gun Arpeggio Suisei】Bloom 4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "【Water Gun Arpeggio Suisei】Bloom 5"
   },
   {
     "id": "la-name_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
@@ -1789,6 +1843,14 @@
     "text": "【Sakura Bloom Miko】 Live Start "
   },
   {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "【Radiant Beach Shot Miko】Skill"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "【Radiant Beach Shot Miko】Live Start "
+  },
+  {
     "id": "la-name_cv-live_cmn_chr-00015_myself-001",
     "text": "SP Skill 1"
   },
@@ -1835,6 +1897,14 @@
   {
     "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "【Comet Heart Stealer Suisei】 Live Start "
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "【Water Gun Arpeggio Suisei】Skill"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "【Water Gun Arpeggio Suisei】Live Start "
   },
   {
     "id": "la-name_cv-live_cmn_chr-00018_myself-001",
@@ -7641,6 +7711,18 @@
     "text": "【Sakura Bloom Miko】 SP Skill"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【Radiant Beach Shot Miko】Miko&Suisei"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【Radiant Beach Shot Miko】Suisei&Miko"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "【Radiant Beach Shot Miko】SP Skill"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00015_00015-to-00001",
     "text": "Miko&Sora"
   },
@@ -7863,6 +7945,14 @@
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0004-00_00018-to-00015",
     "text": "【Comet Heart Stealer Suisei】Suisei&Miko"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【Water Gun Arpeggio Suisei】Miko&Suisei"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【Water Gun Arpeggio Suisei】Suisei&Miko"
   },
   {
     "id": "la-name_cv-live_dial_chr-00015_00018-to-00015",
@@ -8989,6 +9079,14 @@
     "text": "【Sakura Bloom Miko】Miko&Suisei"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "【Radiant Beach Shot Miko】Miko&Suisei"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "【Radiant Beach Shot Miko】Suisei&Miko"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00018_00015-to-00018",
     "text": "Miko&Suisei"
   },
@@ -9019,6 +9117,18 @@
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "【Comet Heart Stealer Suisei】 SP Skill"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "【Water Gun Arpeggio Suisei】Miko&Suisei"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "【Water Gun Arpeggio Suisei】Suisei&Miko"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "【Water Gun Arpeggio Suisei】SP Skill"
   },
   {
     "id": "la-name_cv-live_dial_chr-00018_00018-to-00001",
@@ -50853,6 +50963,34 @@
     "text": "I've got a place for us next time we go out. It's a date!"
   },
   {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-detail",
+    "text": "Miko-chan peeeeeew!!! Yes, yes, yes! I hit it! Yes!\nHehehe! I will keep going and decimate Sui-chan’s team!\nOh, what? I am all of a sudden surrounded by the enemy team...\nDon’t you point those water guns at me! Are you not ashamed of ganging up on me like this?\n...Ah. I was just joking... I would very much appreciate it if you'd lower your water guns...\nAh...ah.. Aaaaaaaaaargh!!!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-get",
+    "text": "Let’s get wet head to toe \nand enjoy this summer show together!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-01",
+    "text": "Hey, I look good in this swimsuit, no? Hehehe!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-02",
+    "text": "Like, sunglasses are part of any grown-up’s essentials, obviously."
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-03",
+    "text": "Nice, nice, nice! Good moves!♪ Destroy all enemies!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-04",
+    "text": "Oh no! They’re gonna get me! Someone please be my shield!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00015_00015-5-uniq-0067-00_card-potential-05",
+    "text": "Oooh, oh... Thank you for covering up for me back there! I will protect you now, promise!"
+  },
+  {
     "id": "la-text_cv-cmn_chr-00016_00016-5-uniq-0014-00_card-detail",
     "text": "Been working hard today? Ahaha, do you need a shoulder rub?\nI mean, you are always helping out so much with the store.\nAs thanks, let me make the stresses of the day fade away...\nWhat would you like? A massage? Shoulders? Or a full-body massage?\nI'll rub anything you want. Ahaha, your face has gone bright red!\nWere you thinking naughty thoughts? Hehe... Come on. This place won't clean itself up.\nOh, but I wanna hear what sort of massage you want before we're done, okay?"
   },
@@ -50937,8 +51075,36 @@
     "text": "Thank you for coming today! I'll keep singing my heart out for you!"
   },
   {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-detail",
+    "text": "Everyone, gather! We’re gonna have a battle with a team led by Sakura Miko.\nOur team’s objective is absolute victory! Do not fret and strike the enemy with your water guns!\nIf you got it, yell! Yaaaaay!\nI am shaking with excitement! I want to see Mikochi’s face fill with terror when I take her down with my water gun!\nI want to hear her screams already!\nOh, we're about start! Here we go! Charge! YEAAAAAAH!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-get",
+    "text": "It’s so hot! But I’m having so much fun!♪ \nLet’s make the most out of this summer!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-01",
+    "text": "These sunglasses are cool, huh? Don’t you dare stand behind me! Just kidding~☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-02",
+    "text": "I will not stand back! Tremble before HOSHIMACHI!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-03",
+    "text": "Thank you for backing me up! I will not forget this! I will always have your back!☆"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-04",
+    "text": "The victory for our team is near! Make Mikochi kneel before us!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00018_00018-5-uniq-0068-00_card-potential-05",
+    "text": "Here, a soft drink. You did a great job today. Thank you!☆ Let’s hang out again!"
+  },
+  {
     "id": "la-text_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-detail",
-    "text": "Mwa ha ha ha... Complete at last, peko!\nBehold! The Pekorization is complete! As of this moment, this place shall now be known as... Pekoland 2!\nNow to pekorize the next place, and the next, and soon the entire world will belong to Pekora! Peeeko peko peko!\nHuh...? I'm being invoiced? You mean I gotta foot the bill?\nLet's see... HAAAHH?!?! Isn't that too many zeroes?! Waah, I'm gonna go broke!\nWhat a rip off! I've been totally screwed!"
+    "text": "Mwa ha ha ha... Complete at last, peko!\nBehold! The Pekorization is complete! As of this moment, this place shall now be known as... Pekoland 2!\nNow to pekorize the next place, and the next, and soon the entire world will belong to Peko-ra! Peeeko peko peko!\nHuh...? I'm being invoiced? You mean I gotta foot the bill?\nLet's see... HAAAHH?!?! Isn't that too many zeroes?! Waah, I'm gonna go broke!\nWhat a rip off! I've been totally screwed!"
   },
   {
     "id": "la-text_cv-cmn_chr-00019_00019-5-uniq-0016-00_card-get",
@@ -52333,6 +52499,14 @@
     "text": "Do all the kyun kyuns!"
   },
   {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_skill-card",
+    "text": "Sunshine Miko-chan Smile!"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00015_00015-5-uniq-0067-00_start-card",
+    "text": "Let’s enjoy the summer time together!♪"
+  },
+  {
     "id": "la-text_cv-live_cmn_chr-00015_myself-001",
     "text": "We could do with a little more cheering, what do you say?"
   },
@@ -52379,6 +52553,14 @@
   {
     "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0004-00_start-card",
     "text": "All of this is leading me to that one special place!"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_skill-card",
+    "text": "I am the sparkling summer star, Hoshimachi Suisei!"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00018_00018-5-uniq-0068-00_start-card",
+    "text": "Raise your water guns towards the sky and shoot!"
   },
   {
     "id": "la-text_cv-live_cmn_chr-00018_myself-001",
@@ -53466,7 +53648,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00001_04012-to-00001",
-    "text": "Go, go! You won't stop Hakos chan♪"
+    "text": "Go, go! You won't stop Hakos-chan!♪"
   },
   {
     "id": "la-text_cv-live_dial_chr-00001_04013-to-00001",
@@ -56854,7 +57036,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00012_00012-to-00028",
-    "text": "All right, now Subaluna will dance for you!"
+    "text": "All right, now SubaLuna will dance for you!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00012_00012-to-00030",
@@ -57058,7 +57240,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00012_00028-to-00012",
-    "text": "Subaluna! Yaaay!!!"
+    "text": "SubaLuna! Yaaay!!!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00012_00030-to-00012",
@@ -58082,7 +58264,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00014_04015-to-00014",
-    "text": "You're doing my monomane? Then let's do it together~ Mio~n!"
+    "text": "You're doing my monomane? Then let's do it together~ Mion!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00014_04016-to-00014",
@@ -58183,6 +58365,18 @@
   {
     "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0003-00_myself",
     "text": "From here on out, I'll keep making countless smiles bloom! Everyone, follow my lead!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "It’s so hot! Sui-chan! This stage is on fire!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "Whoooa! I will pump up this place with the energy of the summer sun!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "text": "Let’s get wet head to toe and enjoy this summer show together!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00015_00015-to-00001",
@@ -58409,6 +58603,14 @@
     "text": "We’re miComet~!"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "miComet, this summer..."
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "Whaaat! Don’t you dare point your water gun at me!"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00015_00018-to-00015",
     "text": "Full-on business mode, let’s go!"
   },
@@ -58530,7 +58732,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00015_04012-to-00015",
-    "text": "Oh! You really get it, Bae-chan♪"
+    "text": "Oh! You really get it, Hakos!♪"
   },
   {
     "id": "la-text_cv-live_dial_chr-00015_04013-to-00015",
@@ -59533,6 +59735,14 @@
     "text": "Yeah! The business partners are here!"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018",
+    "text": "Okay! I will then pour some water over your head then."
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+    "text": "Can you keep up with this, Sakura Miko?!"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00018_00015-to-00018",
     "text": "What, YOU don’t imitate me!"
   },
@@ -59563,6 +59773,18 @@
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself",
     "text": "I'll keep going, and if you'll keep giving me your support, that's all I need!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018",
+    "text": "...hereby swear that we are business friends!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+    "text": "My target is Miko-chi! I'm gonna get you soaking wet!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "text": "It’s so hot! But I’m having so much fun!♪ Let’s make the most out of this summer!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00018_00018-to-00001",
@@ -59974,7 +60196,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00019_00014-to-00019",
-    "text": "Oh, the god-like Mio-sensei will do some divination!"
+    "text": "Oh, the god-like Mion-sensei will do some divination!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00019_00015-to-00019",
@@ -60366,7 +60588,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00019_04017-to-00019",
-    "text": "But Pekora never did anything bad!"
+    "text": "But Peko-ra never did anything bad!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00019_06002-to-00019",
@@ -63242,7 +63464,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00028_04013-to-00028",
-    "text": "Wrong~ Luna is a princess, you know?"
+    "text": "Wrong~ Nnatan is a princess, you know?"
   },
   {
     "id": "la-text_cv-live_dial_chr-00028_04014-to-00028",
@@ -63250,7 +63472,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00028_04015-to-00028",
-    "text": "Ah! It's Luna, Himemori Luna~!"
+    "text": "Ah! It's Nnatan, Himemori Luna~!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00028_04016-to-00028",
@@ -64318,7 +64540,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00032_00032-to-00006",
-    "text": "Fubu-chan, la-lion!"
+    "text": "Fubu-chan, La-Lion!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00032_00032-to-00007",
@@ -66114,7 +66336,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0030-00_00037-to-00036",
-    "text": "Lui Lui, can I get a hug? *squeeze*♪"
+    "text": "LuiLui, can I get a hug? *squeeze*♪"
   },
   {
     "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0030-00_00037-to-00039",
@@ -69386,7 +69608,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-03006_03006-to-00037",
-    "text": "Who here wants to be studied by Koyo-chan? Hands up!"
+    "text": "Who here wants to be studied by Koyori-chan? Hands up!"
   },
   {
     "id": "la-text_cv-live_dial_chr-03006_03006-to-00039",
@@ -75218,7 +75440,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-04016_04016-to-00019",
-    "text": "Please introduce yourself, Pekora-senpai!"
+    "text": "Please introduce yourself, Peko-ra-senpai!"
   },
   {
     "id": "la-text_cv-live_dial_chr-04016_04016-to-00021",
@@ -77590,7 +77812,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-06005_06005-to-00023",
-    "text": "Mid-live Hajime's in the houshe!"
+    "text": "Mid-live Todoroki Hajime's in the houshe!"
   },
   {
     "id": "la-text_cv-live_dial_chr-06005_06005-to-00026",
@@ -77674,7 +77896,7 @@
   },
   {
     "id": "la-text_cv-live_dial_chr-06005_06005-to-04001",
-    "text": "Calli-senpai's beat is the best!"
+    "text": "Calliope-senpai's beat is the best!"
   },
   {
     "id": "la-text_cv-live_dial_chr-06005_06005-to-04002",
@@ -77806,7 +78028,7 @@
   },
   {
     "id": "la-text_cv-park_call_chr-00019_area-01",
-    "text": "Ding-dong-dan-dooong~♪\nKonpeko, Konpeko, Konpeko! I'm Usada Pekora from hololive 3rd Gen, peko!\nAre you having the best time ever at Harmony Garden, peko?\nOf course you've already been to our Dotabata Ground, right?\nAt the Dotabata Ground, you can play with a huuuge jump rope, peko!\nThere are all sorts of traps designed to challenge you, so come and show us what you're made of!\nMake sure to blast out the super fun Dotabata Ground promo everywhere with everything you've got, peko!\nOh! And this is mandatory for The Nousagi Alliance. You each gotta promote this place to 100 other people! That's an order!\nAlright! See you, peko! Baaaiii!"
+    "text": "Ding-dong-dan-dooong~♪\nKonpeko, Konpeko, Konpeko! I'm Usada Peko-ra from hololive 3rd Gen, peko!\nAre you having the best time ever at Harmony Garden, peko?\nOf course you've already been to our Dotabata Ground, right?\nAt the Dotabata Ground, you can play with a huuuge jump rope, peko!\nThere are all sorts of traps designed to challenge you, so come and show us what you're made of!\nMake sure to blast out the super fun Dotabata Ground promo everywhere with everything you've got, peko!\nOh! And this is mandatory for The Nousagi Alliance. You each gotta promote this place to 100 other people! That's an order!\nAlright! See you, peko! Baaaiii!"
   },
   {
     "id": "la-text_cv-park_call_chr-00019_area-02",
@@ -77846,7 +78068,7 @@
   },
   {
     "id": "la-text_cv-park_call_chr-00032_area-01",
-    "text": "Ding-dong-dan-dooong~♪\nLa-lion! ♪ Shishiro Botan from hololive 5th Gen here!\nWelcome! To! Harmony Garden!\nHave you checked out the NePoLaBo store already?\nIf you haven't, you should stop by! It's really easy to find. You won't get lost or anything!\nFor real though, SSRB are gobbling up all the best goods!\nSo please come if you have time, okay?\nWe've got tons of cool stuff and an amazing selection, so trust me, you don't wanna miss out! ♪\nWe don't have ramen though, just so you know...\nI wanted to make it myself but...we don't have a kitchen so...\nAnyways, I'll be waiting for you at the NePoLaBo store! Cya there!"
+    "text": "Ding-dong-dan-dooong~♪\nLa-Lion! ♪ Shishiro Botan from hololive 5th Gen here!\nWelcome! To! Harmony Garden!\nHave you checked out the NePoLaBo store already?\nIf you haven't, you should stop by! It's really easy to find. You won't get lost or anything!\nFor real though, SSRB are gobbling up all the best goods!\nSo please come if you have time, okay?\nWe've got tons of cool stuff and an amazing selection, so trust me, you don't wanna miss out! ♪\nWe don't have ramen though, just so you know...\nI wanted to make it myself but...we don't have a kitchen so...\nAnyways, I'll be waiting for you at the NePoLaBo store! Cya there!"
   },
   {
     "id": "la-text_cv-park_call_chr-00034_area-01",
@@ -79690,7 +79912,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00006_card-limit-break",
-    "text": "A wild Fubu-King emerges!"
+    "text": "A wild Fubuking emerges!"
   },
   {
     "id": "la-text_cv-sys_chr-00006_card-potential-01",
@@ -81842,7 +82064,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00013_character-profile",
-    "text": "KonAZKi! Mic in my right hand! Map in my left! I'll zero-guess my way to your heart! I’m AZki!"
+    "text": "KonAZKi! Mic in my right hand! Map in my left! I'll zero-guess my way to your heart! I’m AZKi!"
   },
   {
     "id": "la-text_cv-sys_chr-00013_common-free-01",
@@ -84362,7 +84584,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00019_card-potential-02",
-    "text": "Clearly this means we are now entering the Pekora era, am I right~?!"
+    "text": "Clearly this means we are now entering the Peko-ra era, am I right~?!"
   },
   {
     "id": "la-text_cv-sys_chr-00019_card-potential-03",
@@ -84386,7 +84608,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00019_character-profile",
-    "text": "Hiya-peko! Hiya-peko! Hiya-pekooo! I'm Usada Pekora from hololive 3rd Generation, peko!"
+    "text": "Hiya-peko! Hiya-peko! Hiya-pekooo! I'm Usada Peko-ra from hololive 3rd Generation, peko!"
   },
   {
     "id": "la-text_cv-sys_chr-00019_common-free-01",
@@ -84406,7 +84628,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00019_common-free-05",
-    "text": "Can I not just build Pekora Castle? Let's do it!"
+    "text": "Can I not just build Peko-ra Castle? Let's do it!"
   },
   {
     "id": "la-text_cv-sys_chr-00019_common-free-06",
@@ -84470,7 +84692,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00019_live-result-all-perfect",
-    "text": "That's perfect! I mean, of course it would be... You've got Pekora on your side!"
+    "text": "That's perfect! I mean, of course it would be... You've got Peko-ra on your side!"
   },
   {
     "id": "la-text_cv-sys_chr-00019_live-result-clear",
@@ -86958,7 +87180,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00028_common-free-07",
-    "text": "Nnaa~♪ Mmhm, Luna's looking gweat today too~♪"
+    "text": "Nnaa~♪ Mmhm, Nnatan's looking gweat today too~♪"
   },
   {
     "id": "la-text_cv-sys_chr-00028_common-free-08",
@@ -86998,7 +87220,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-finish-fail",
-    "text": "Urk... Luna can do better than this!"
+    "text": "Urk... Nnatan can do better than this!"
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-finish-great",
@@ -87010,11 +87232,11 @@
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-finish-success",
-    "text": "When it's showtime, Luna shines!"
+    "text": "When it's showtime, Nnatan shines!"
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-result-all-perfect",
-    "text": "I knew it! Luna is perfection!"
+    "text": "I knew it! Nnatan is perfection!"
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-result-clear",
@@ -87022,7 +87244,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-result-full-combo",
-    "text": "Full Combo? For Luna? Piece of cake!"
+    "text": "Full Combo? For Nnatan? Piece of cake!"
   },
   {
     "id": "la-text_cv-sys_chr-00028_live-skill-001",
@@ -88202,7 +88424,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00032_character-profile",
-    "text": "La-lion! ♪ Shishiro Botan here!"
+    "text": "La-Lion! ♪ Shishiro Botan here!"
   },
   {
     "id": "la-text_cv-sys_chr-00032_common-free-01",
@@ -88318,7 +88540,7 @@
   },
   {
     "id": "la-text_cv-sys_chr-00032_live-start-003",
-    "text": "Roar! I'll eat you up! La Lion!"
+    "text": "Roar! I'll eat you up! La-Lion!"
   },
   {
     "id": "la-text_cv-sys_chr-00032_login-bonus-01",

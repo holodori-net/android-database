@@ -1237,6 +1237,19 @@
     "order": 1
   },
   {
+    "id": "tips-hint-marathon_mission",
+    "type": {
+      "name": "TIPS_TYPE_HINT",
+      "number": 3
+    },
+    "title_lang_id": "la-tips-hint-marathon_mission-title",
+    "hint_type": {
+      "name": "TIPS_HINT_TYPE_EVENT_MARATHON_NORMAL_PART2",
+      "number": 2101
+    },
+    "order": 1
+  },
+  {
     "id": "tips-hint-marathon_nomal",
     "type": {
       "name": "TIPS_TYPE_HINT",

@@ -32,6 +32,10 @@
     "gacha_id": "gacha-common-ticket_r4-001"
   },
   {
+    "id": "gacha_button-gacha-fixed-260807-btn_10-paid_stone",
+    "gacha_id": "gacha-fixed-260807"
+  },
+  {
     "id": "gacha_button-gacha-pickup-normal-260728-btn_01-paid_stone-daily",
     "gacha_id": "gacha-pickup-normal-260728",
     "reset_interval_type": {
@@ -46,6 +50,22 @@
   {
     "id": "gacha_button-gacha-pickup-normal-260728-btn_10-stone",
     "gacha_id": "gacha-pickup-normal-260728"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-260807-btn_01-paid_stone-daily",
+    "gacha_id": "gacha-pickup-normal-260807",
+    "reset_interval_type": {
+      "name": "RESET_INTERVAL_TYPE_DAILY",
+      "number": 1
+    }
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-260807-btn_01-stone",
+    "gacha_id": "gacha-pickup-normal-260807"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-260807-btn_10-stone",
+    "gacha_id": "gacha-pickup-normal-260807"
   },
   {
     "id": "gacha_button-gacha-pickup-select-260728-btn_01-stone",

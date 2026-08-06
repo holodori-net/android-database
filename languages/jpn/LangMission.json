@@ -6088,6 +6088,46 @@
     "text": "みんなでライブを{0}回プレイしよう"
   },
   {
+    "id": "la-mission-event_mission-training_support-260816-absolute_character_get_count",
+    "text": "ホロメンを{0}人解放しよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-absolute_live_clear_music_count",
+    "text": "{0}種類のライブをクリアしよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_cooking_puzzle_completion_count",
+    "text": "そろえてクッキングで{0}品の料理を作ろう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_jump_rope_success_jump_count",
+    "text": "ホッピン・ロープでジャンプを{0}回成功しよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_live_play_count",
+    "text": "ライブを{0}回プレイしよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_mini_game_stamina_consumption",
+    "text": "ミニゲームでミニゲームブーストを合計{0}消費しよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_mission_clear_count-mission_grp-training_support-260816",
+    "text": "全てのミッションを完了しよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_multi_live_play_count",
+    "text": "みんなでライブを{0}回プレイしよう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_park_present_receive_count",
+    "text": "ホロメンからプレゼントを{0}回受け取ろう"
+  },
+  {
+    "id": "la-mission-event_mission-training_support-260816-increment_work_finish_count",
+    "text": "ホロワークを{0}回完了しよう"
+  },
+  {
     "id": "la-mission-hidden-gacha-beginner-select-001",
     "text": "-"
   },
@@ -6110,6 +6150,10 @@
   {
     "id": "la-mission-marathon_event-live_clear_count",
     "text": "イベント課題曲を{0}回クリアしよう"
+  },
+  {
+    "id": "la-mission-marathon_event-live_highest_score",
+    "text": "イベント課題曲でスコア{0}を目指そう"
   },
   {
     "id": "la-mission-marathon_event-live_play_count",

@@ -536,6 +536,32 @@
     "order": 400004
   },
   {
+    "id": "live_dial_voice_card_00015-5-uniq-0067-00_00015-to-00018",
+    "name_lang_id": "la-name_live_dial_voice_card_00015-5-uniq-0067-00_00015-to-00018",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00015_00015-5-uniq-0067-00_00015-to-00018",
+      "cv-live_dial_chr-00018_00015-5-uniq-0067-00_00015-to-00018"
+    ],
+    "order": 6016801
+  },
+  {
+    "id": "live_dial_voice_card_00015-5-uniq-0067-00_00018-to-00015",
+    "name_lang_id": "la-name_live_dial_voice_card_00015-5-uniq-0067-00_00018-to-00015",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00018_00015-5-uniq-0067-00_00018-to-00015",
+      "cv-live_dial_chr-00015_00015-5-uniq-0067-00_00018-to-00015"
+    ],
+    "order": 6016801
+  },
+  {
+    "id": "live_dial_voice_card_00015-5-uniq-0067-00_myself",
+    "name_lang_id": "la-name_cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00015_00015-5-uniq-0067-00_myself"
+    ],
+    "order": 6016803
+  },
+  {
     "id": "live_dial_voice_card_00016-5-uniq-0014-00_00016-to-00006",
     "name_lang_id": "la-name_live_dial_voice_card_00016-5-uniq-0014-00_00016-to-00006",
     "character_voice_ids": [
@@ -648,6 +674,32 @@
       "cv-live_dial_chr-00018_00018-5-uniq-0004-00_myself"
     ],
     "order": 400005
+  },
+  {
+    "id": "live_dial_voice_card_00018-5-uniq-0068-00_00015-to-00018",
+    "name_lang_id": "la-name_live_dial_voice_card_00018-5-uniq-0068-00_00015-to-00018",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00015_00018-5-uniq-0068-00_00015-to-00018",
+      "cv-live_dial_chr-00018_00018-5-uniq-0068-00_00015-to-00018"
+    ],
+    "order": 6016901
+  },
+  {
+    "id": "live_dial_voice_card_00018-5-uniq-0068-00_00018-to-00015",
+    "name_lang_id": "la-name_live_dial_voice_card_00018-5-uniq-0068-00_00018-to-00015",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00018_00018-5-uniq-0068-00_00018-to-00015",
+      "cv-live_dial_chr-00015_00018-5-uniq-0068-00_00018-to-00015"
+    ],
+    "order": 6016901
+  },
+  {
+    "id": "live_dial_voice_card_00018-5-uniq-0068-00_myself",
+    "name_lang_id": "la-name_cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself",
+    "character_voice_ids": [
+      "cv-live_dial_chr-00018_00018-5-uniq-0068-00_myself"
+    ],
+    "order": 6016903
   },
   {
     "id": "live_dial_voice_card_00019-5-uniq-0016-00_00019-to-00021",

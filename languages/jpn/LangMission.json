@@ -6164,8 +6164,16 @@
     "text": "ライブブーストを合計{0}消費しよう"
   },
   {
+    "id": "la-mission-marathon_event-marathon_live_play_count",
+    "text": "本チャプターのイベント課題曲を{0}回プレイしよう"
+  },
+  {
     "id": "la-mission-marathon_event-marathon_score_quantity",
     "text": "イベントPtを{0}獲得しよう"
+  },
+  {
+    "id": "la-mission-marathon_event-marathon_score_quantity_chapter",
+    "text": "本チャプターのイベントPtを{0}獲得しよう"
   },
   {
     "id": "la-mission-mission_pass-0001-daily-increment_card_level_up_count-name",

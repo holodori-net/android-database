@@ -110,6 +110,12 @@
     "description_lang_id": "la-generated-live_leader_skill-card-00010-5-uniq-0010-00-description"
   },
   {
+    "id": "live_leader_skill-card-00010-5-uniq-0069-00",
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_character_grouping-grp-gen_2-2",
+    "live_passive_skill_effect_group_id": "live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill-card-00010-5-uniq-0069-00-description"
+  },
+  {
     "id": "live_leader_skill-card-00011-3-nrml-0011-00",
     "live_passive_skill_effect_group_id": "live_leader_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill-card-00011-3-nrml-0011-00-description"
@@ -394,6 +400,12 @@
     "description_lang_id": "la-generated-live_leader_skill-card-00028-5-uniq-0023-00-description"
   },
   {
+    "id": "live_leader_skill-card-00028-5-uniq-0070-00",
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_character_grouping-grp-gen_4-2",
+    "live_passive_skill_effect_group_id": "live_leader_skill_effect-performance_up_permil_up-1350-live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill-card-00028-5-uniq-0070-00-description"
+  },
+  {
     "id": "live_leader_skill-card-00030-3-nrml-0024-00",
     "live_passive_skill_effect_group_id": "live_leader_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill-card-00030-3-nrml-0024-00-description"
@@ -586,6 +598,14 @@
     "description_lang_id": "la-generated-live_leader_skill-card-03004-5-uniq-0036-00-description"
   },
   {
+    "id": "live_leader_skill-card-03004-5-uniq-0073-00",
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
+    "live_passive_skill_effect_group_id": "live_leader_skill_effect-sense_up_permil_up-800-live_skill_effect_target-all",
+    "additional_live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_3-2",
+    "additional_live_passive_skill_effect_group_id": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill-card-03004-5-uniq-0073-00-description"
+  },
+  {
     "id": "live_leader_skill-card-03005-3-nrml-0037-00",
     "live_passive_skill_effect_group_id": "live_leader_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill-card-03005-3-nrml-0037-00-description"
@@ -681,6 +701,14 @@
     "description_lang_id": "la-generated-live_leader_skill-card-04001-5-uniq-0042-00-description"
   },
   {
+    "id": "live_leader_skill-card-04001-5-uniq-0071-00",
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+    "live_passive_skill_effect_group_id": "live_leader_skill_effect-sense_up_permil_up-800-live_skill_effect_target-all",
+    "additional_live_skill_trigger_group_id": "live_skill_trigger-deck_card_attribute-attribute_1-2",
+    "additional_live_passive_skill_effect_group_id": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill-card-04001-5-uniq-0071-00-description"
+  },
+  {
     "id": "live_leader_skill-card-04002-3-nrml-0043-00",
     "live_passive_skill_effect_group_id": "live_leader_skill_effect-all_parameter_up_permil_up-150-live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill-card-04002-3-nrml-0043-00-description"
@@ -711,6 +739,12 @@
     "id": "live_leader_skill-card-04003-5-uniq-0044-00",
     "live_passive_skill_effect_group_id": "live_leader_skill_effect-live_active_skill_effect_up_permil_up-600-live_skill_effect_target-all",
     "description_lang_id": "la-generated-live_leader_skill-card-04003-5-uniq-0044-00-description"
+  },
+  {
+    "id": "live_leader_skill-card-04003-5-uniq-0072-00",
+    "live_skill_trigger_group_id": "live_skill_trigger-deck_card_character_grouping-grp-myth-2",
+    "live_passive_skill_effect_group_id": "live_leader_skill_effect-sense_up_permil_up-1350-live_skill_effect_target-all",
+    "description_lang_id": "la-generated-live_leader_skill-card-04003-5-uniq-0072-00-description"
   },
   {
     "id": "live_leader_skill-card-04007-3-nrml-0047-00",

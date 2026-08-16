@@ -1263,6 +1263,19 @@
     "order": 1
   },
   {
+    "id": "tips-hint-marathon_relay",
+    "type": {
+      "name": "TIPS_TYPE_HINT",
+      "number": 3
+    },
+    "title_lang_id": "la-tips-hint-marathon_relay-title",
+    "hint_type": {
+      "name": "TIPS_HINT_TYPE_EVENT_MARATHON_RELAY",
+      "number": 2102
+    },
+    "order": 1
+  },
+  {
     "id": "tips-hint-mini_game_reward_up_stamina",
     "type": {
       "name": "TIPS_TYPE_HINT",

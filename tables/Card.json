@@ -1078,6 +1078,69 @@
     }
   },
   {
+    "id": "card-00010-5-uniq-0069-00",
+    "character_id": "chr-00010",
+    "name_lang_id": "la-card_flavor-00010-5-uniq-0069-00",
+    "rarity": {
+      "name": "CARD_RARITY_RARITY_5",
+      "number": 5
+    },
+    "attribute_type": {
+      "name": "CARD_ATTRIBUTE_TYPE_ATTRIBUTE_3",
+      "number": 3
+    },
+    "card_level_group_id": "grp-card-level-rarity_5-05",
+    "performance_permil_multiply": 302,
+    "technique_permil_multiply": 430,
+    "sense_permil_multiply": 268,
+    "card_level_limit_group_id": "rarity_5-attribute_3",
+    "live_passive_skill_id": "live_passive_skill-card-00010-5-uniq-0069-00",
+    "live_active_skill_id": "live_active_skill-card-00010-5-uniq-0069-00",
+    "live_special_skill_id": "live_special_skill-card-00010-5-uniq-0069-00",
+    "card_potential_group_id": "card_potential_grp-rarity_5",
+    "asset_id": "00010-5-uniq-0069-00",
+    "live_skill_character_voice_id": "cv-live_cmn_chr-00010_00010-5-uniq-0069-00_skill-card",
+    "skill_tree_connect_effect_id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-card_area-001-rare_5",
+    "reward_costume_id": "cos-00010-uniq-0069-00",
+    "reward_sd_costume_id": "sdcos-00010-uniq-0069-00",
+    "asset_type": {
+      "name": "CARD_ASSET_TYPE_IMAGE_AND_MOVIE",
+      "number": 2
+    },
+    "vertical_anchor_type": {
+      "name": "CARD_VERTICAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "horizontal_anchor_type": {
+      "name": "CARD_HORIZONTAL_ANCHOR_TYPE_LEFT",
+      "number": 1
+    },
+    "gacha_animation_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-get",
+    "card_detail_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-detail",
+    "potential_upgrade1_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-potential-01",
+    "potential_upgrade2_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-potential-02",
+    "potential_upgrade3_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-potential-03",
+    "potential_upgrade4_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-potential-04",
+    "potential_upgrade5_character_voice_id": "cv-cmn_chr-00010_00010-5-uniq-0069-00_card-potential-05",
+    "order": 170,
+    "potential_alternative_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "100"
+    },
+    "acquire_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "30"
+    }
+  },
+  {
     "id": "card-00011-3-nrml-0011-00",
     "character_id": "chr-00011",
     "name_lang_id": "la-card_name-00011-3-nrml-0011-00",
@@ -3766,6 +3829,69 @@
     }
   },
   {
+    "id": "card-00028-5-uniq-0070-00",
+    "character_id": "chr-00028",
+    "name_lang_id": "la-card_flavor-00028-5-uniq-0070-00",
+    "rarity": {
+      "name": "CARD_RARITY_RARITY_5",
+      "number": 5
+    },
+    "attribute_type": {
+      "name": "CARD_ATTRIBUTE_TYPE_ATTRIBUTE_2",
+      "number": 2
+    },
+    "card_level_group_id": "grp-card-level-rarity_5-05",
+    "performance_permil_multiply": 430,
+    "technique_permil_multiply": 268,
+    "sense_permil_multiply": 302,
+    "card_level_limit_group_id": "rarity_5-attribute_2",
+    "live_passive_skill_id": "live_passive_skill-card-00028-5-uniq-0070-00",
+    "live_active_skill_id": "live_active_skill-card-00028-5-uniq-0070-00",
+    "live_special_skill_id": "live_special_skill-card-00028-5-uniq-0070-00",
+    "card_potential_group_id": "card_potential_grp-rarity_5",
+    "asset_id": "00028-5-uniq-0070-00",
+    "live_skill_character_voice_id": "cv-live_cmn_chr-00028_00028-5-uniq-0070-00_skill-card",
+    "skill_tree_connect_effect_id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-center_area-005-rare_5",
+    "reward_costume_id": "cos-00028-uniq-0070-00",
+    "reward_sd_costume_id": "sdcos-00028-uniq-0070-00",
+    "asset_type": {
+      "name": "CARD_ASSET_TYPE_IMAGE_AND_MOVIE",
+      "number": 2
+    },
+    "vertical_anchor_type": {
+      "name": "CARD_VERTICAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "horizontal_anchor_type": {
+      "name": "CARD_HORIZONTAL_ANCHOR_TYPE_RIGHT",
+      "number": 3
+    },
+    "gacha_animation_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-get",
+    "card_detail_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-detail",
+    "potential_upgrade1_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-potential-01",
+    "potential_upgrade2_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-potential-02",
+    "potential_upgrade3_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-potential-03",
+    "potential_upgrade4_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-potential-04",
+    "potential_upgrade5_character_voice_id": "cv-cmn_chr-00028_00028-5-uniq-0070-00_card-potential-05",
+    "order": 171,
+    "potential_alternative_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "100"
+    },
+    "acquire_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "30"
+    }
+  },
+  {
     "id": "card-00030-3-nrml-0024-00",
     "character_id": "chr-00030",
     "name_lang_id": "la-card_name-00030-3-nrml-0024-00",
@@ -5614,6 +5740,69 @@
     }
   },
   {
+    "id": "card-03004-5-uniq-0073-00",
+    "character_id": "chr-03004",
+    "name_lang_id": "la-card_flavor-03004-5-uniq-0073-00",
+    "rarity": {
+      "name": "CARD_RARITY_RARITY_5",
+      "number": 5
+    },
+    "attribute_type": {
+      "name": "CARD_ATTRIBUTE_TYPE_ATTRIBUTE_3",
+      "number": 3
+    },
+    "card_level_group_id": "grp-card-level-rarity_5-05",
+    "performance_permil_multiply": 268,
+    "technique_permil_multiply": 302,
+    "sense_permil_multiply": 430,
+    "card_level_limit_group_id": "rarity_5-attribute_3",
+    "live_passive_skill_id": "live_passive_skill-card-03004-5-uniq-0073-00",
+    "live_active_skill_id": "live_active_skill-card-03004-5-uniq-0073-00",
+    "live_special_skill_id": "live_special_skill-card-03004-5-uniq-0073-00",
+    "card_potential_group_id": "card_potential_grp-rarity_5",
+    "asset_id": "03004-5-uniq-0073-00",
+    "live_skill_character_voice_id": "cv-live_cmn_chr-03004_03004-5-uniq-0073-00_skill-card",
+    "skill_tree_connect_effect_id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-card_area-004-rare_5",
+    "reward_costume_id": "cos-03004-uniq-0073-00",
+    "reward_sd_costume_id": "sdcos-03004-uniq-0073-00",
+    "asset_type": {
+      "name": "CARD_ASSET_TYPE_IMAGE_AND_MOVIE",
+      "number": 2
+    },
+    "vertical_anchor_type": {
+      "name": "CARD_VERTICAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "horizontal_anchor_type": {
+      "name": "CARD_HORIZONTAL_ANCHOR_TYPE_RIGHT",
+      "number": 3
+    },
+    "gacha_animation_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-get",
+    "card_detail_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-detail",
+    "potential_upgrade1_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-potential-01",
+    "potential_upgrade2_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-potential-02",
+    "potential_upgrade3_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-potential-03",
+    "potential_upgrade4_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-potential-04",
+    "potential_upgrade5_character_voice_id": "cv-cmn_chr-03004_03004-5-uniq-0073-00_card-potential-05",
+    "order": 172,
+    "potential_alternative_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "100"
+    },
+    "acquire_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "30"
+    }
+  },
+  {
     "id": "card-03005-3-nrml-0037-00",
     "character_id": "chr-03005",
     "name_lang_id": "la-card_name-03005-3-nrml-0037-00",
@@ -6538,6 +6727,69 @@
     }
   },
   {
+    "id": "card-04001-5-uniq-0071-00",
+    "character_id": "chr-04001",
+    "name_lang_id": "la-card_flavor-04001-5-uniq-0071-00",
+    "rarity": {
+      "name": "CARD_RARITY_RARITY_5",
+      "number": 5
+    },
+    "attribute_type": {
+      "name": "CARD_ATTRIBUTE_TYPE_ATTRIBUTE_1",
+      "number": 1
+    },
+    "card_level_group_id": "grp-card-level-rarity_5-05",
+    "performance_permil_multiply": 268,
+    "technique_permil_multiply": 302,
+    "sense_permil_multiply": 430,
+    "card_level_limit_group_id": "rarity_5-attribute_1",
+    "live_passive_skill_id": "live_passive_skill-card-04001-5-uniq-0071-00",
+    "live_active_skill_id": "live_active_skill-card-04001-5-uniq-0071-00",
+    "live_special_skill_id": "live_special_skill-card-04001-5-uniq-0071-00",
+    "card_potential_group_id": "card_potential_grp-rarity_5",
+    "asset_id": "04001-5-uniq-0071-00",
+    "live_skill_character_voice_id": "cv-live_cmn_chr-04001_04001-5-uniq-0071-00_skill-card",
+    "skill_tree_connect_effect_id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-content_area-001-rare_5",
+    "reward_costume_id": "cos-04001-uniq-0071-00",
+    "reward_sd_costume_id": "sdcos-04001-uniq-0071-00",
+    "asset_type": {
+      "name": "CARD_ASSET_TYPE_IMAGE_AND_MOVIE",
+      "number": 2
+    },
+    "vertical_anchor_type": {
+      "name": "CARD_VERTICAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "horizontal_anchor_type": {
+      "name": "CARD_HORIZONTAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "gacha_animation_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-get",
+    "card_detail_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-detail",
+    "potential_upgrade1_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-potential-01",
+    "potential_upgrade2_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-potential-02",
+    "potential_upgrade3_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-potential-03",
+    "potential_upgrade4_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-potential-04",
+    "potential_upgrade5_character_voice_id": "cv-cmn_chr-04001_04001-5-uniq-0071-00_card-potential-05",
+    "order": 173,
+    "potential_alternative_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "100"
+    },
+    "acquire_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "30"
+    }
+  },
+  {
     "id": "card-04002-3-nrml-0043-00",
     "character_id": "chr-04002",
     "name_lang_id": "la-card_name-04002-3-nrml-0043-00",
@@ -6828,6 +7080,69 @@
     "potential_upgrade4_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0044-00_card-potential-04",
     "potential_upgrade5_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0044-00_card-potential-05",
     "order": 150,
+    "potential_alternative_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "100"
+    },
+    "acquire_reward": {
+      "resource_type": {
+        "name": "RESOURCE_TYPE_ITEM",
+        "number": 3
+      },
+      "resource_id": "item-gacha-sp_sticker-01",
+      "quantity": "30"
+    }
+  },
+  {
+    "id": "card-04003-5-uniq-0072-00",
+    "character_id": "chr-04003",
+    "name_lang_id": "la-card_flavor-04003-5-uniq-0072-00",
+    "rarity": {
+      "name": "CARD_RARITY_RARITY_5",
+      "number": 5
+    },
+    "attribute_type": {
+      "name": "CARD_ATTRIBUTE_TYPE_ATTRIBUTE_3",
+      "number": 3
+    },
+    "card_level_group_id": "grp-card-level-rarity_5-05",
+    "performance_permil_multiply": 302,
+    "technique_permil_multiply": 268,
+    "sense_permil_multiply": 430,
+    "card_level_limit_group_id": "rarity_5-attribute_3",
+    "live_passive_skill_id": "live_passive_skill-card-04003-5-uniq-0072-00",
+    "live_active_skill_id": "live_active_skill-card-04003-5-uniq-0072-00",
+    "live_special_skill_id": "live_special_skill-card-04003-5-uniq-0072-00",
+    "card_potential_group_id": "card_potential_grp-rarity_5",
+    "asset_id": "04003-5-uniq-0072-00",
+    "live_skill_character_voice_id": "cv-live_cmn_chr-04003_04003-5-uniq-0072-00_skill-card",
+    "skill_tree_connect_effect_id": "skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-content_area-002-rare_5",
+    "reward_costume_id": "cos-04003-uniq-0072-00",
+    "reward_sd_costume_id": "sdcos-04003-uniq-0072-00",
+    "asset_type": {
+      "name": "CARD_ASSET_TYPE_IMAGE_AND_MOVIE",
+      "number": 2
+    },
+    "vertical_anchor_type": {
+      "name": "CARD_VERTICAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "horizontal_anchor_type": {
+      "name": "CARD_HORIZONTAL_ANCHOR_TYPE_CENTER",
+      "number": 2
+    },
+    "gacha_animation_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-get",
+    "card_detail_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-detail",
+    "potential_upgrade1_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-potential-01",
+    "potential_upgrade2_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-potential-02",
+    "potential_upgrade3_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-potential-03",
+    "potential_upgrade4_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-potential-04",
+    "potential_upgrade5_character_voice_id": "cv-cmn_chr-04003_04003-5-uniq-0072-00_card-potential-05",
+    "order": 174,
     "potential_alternative_reward": {
       "resource_type": {
         "name": "RESOURCE_TYPE_ITEM",

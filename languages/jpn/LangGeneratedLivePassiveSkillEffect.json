@@ -92,6 +92,10 @@
     "text": "全員のテクニックが130%UP"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all.1-description",
+    "text": "全員のテクニックが135%UP"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-technique_up_permil_up-800-live_skill_effect_target-all.1-description",
     "text": "全員のテクニックが80%UP"
   },
@@ -150,6 +154,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
     "text": "0期生2人のスコアサポート効果12%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_2-2.1-description",
+    "text": "2期生2人のスコアサポート効果12%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
@@ -218,6 +226,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
     "text": "0期生2人のスコアサポート効果9%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_2-2.1-description",
+    "text": "2期生2人のスコアサポート効果9%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
@@ -316,6 +328,10 @@
     "text": "3期生2人のパフォーマンスが32%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-320-live_skill_effect_target-character_grouping-grp-gen_4-2.1-description",
+    "text": "4期生2人のパフォーマンスが32%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-340-live_skill_effect_target-character_grouping-grp-gamers-2.1-description",
     "text": "ゲーマーズ2人のパフォーマンスが34%UP"
   },
@@ -366,6 +382,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
     "text": "3期生2人のパフォーマンスが43%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_4-2.1-description",
+    "text": "4期生2人のパフォーマンスが43%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-450-live_skill_effect_target-character_grouping-grp-gen_1-2.1-description",
@@ -484,6 +504,10 @@
     "text": "1期生2人のセンスが32%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-320-live_skill_effect_target-character_grouping-grp-myth-2.1-description",
+    "text": "Myth2人のセンスが32%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-320-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",
     "text": "ReGLOSS2人のセンスが32%UP"
   },
@@ -516,8 +540,16 @@
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のセンスが41%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "[attribute=cute]キュートタイプ[/attribute]2人のセンスが43%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_2-2.1-description",
     "text": "[attribute=pure]ピュアタイプ[/attribute]2人のセンスが43%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_3-2.1-description",
+    "text": "[attribute=happy]ハッピータイプ[/attribute]2人のセンスが43%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
@@ -526,6 +558,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_1-2.1-description",
     "text": "1期生2人のセンスが43%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-myth-2.1-description",
+    "text": "Myth2人のセンスが43%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",

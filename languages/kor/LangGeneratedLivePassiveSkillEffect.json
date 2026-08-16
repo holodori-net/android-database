@@ -92,6 +92,10 @@
     "text": "전원의 테크닉이 130% UP"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-technique_up_permil_up-1350-live_skill_effect_target-all.1-description",
+    "text": "전원의 테크닉이 135% UP"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-technique_up_permil_up-800-live_skill_effect_target-all.1-description",
     "text": "전원의 테크닉이 80% UP"
   },
@@ -150,6 +154,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
     "text": "0기생2명의 스코어 서포트 효과 12%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_2-2.1-description",
+    "text": "2기생2명의 스코어 서포트 효과 12%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
@@ -218,6 +226,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
     "text": "0기생2명의 스코어 서포트 효과 9%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_2-2.1-description",
+    "text": "2기생2명의 스코어 서포트 효과 9%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-90-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
@@ -316,6 +328,10 @@
     "text": "3기생2명의 퍼포먼스가 32% UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-320-live_skill_effect_target-character_grouping-grp-gen_4-2.1-description",
+    "text": "4기생2명의 퍼포먼스가 32% UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-340-live_skill_effect_target-character_grouping-grp-gamers-2.1-description",
     "text": "GAMERS2명의 퍼포먼스가 34% UP"
   },
@@ -366,6 +382,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_3-2.1-description",
     "text": "3기생2명의 퍼포먼스가 43% UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_4-2.1-description",
+    "text": "4기생2명의 퍼포먼스가 43% UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-450-live_skill_effect_target-character_grouping-grp-gen_1-2.1-description",
@@ -484,6 +504,10 @@
     "text": "1기생2명의 센스가 32% UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-320-live_skill_effect_target-character_grouping-grp-myth-2.1-description",
+    "text": "Myth2명의 센스가 32% UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-320-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",
     "text": "ReGLOSS2명의 센스가 32% UP"
   },
@@ -516,8 +540,16 @@
     "text": "[attribute=cute]큐트 타입[/attribute] 2명의 센스가 41% UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "[attribute=cute]큐트 타입[/attribute] 2명의 센스가 43% UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_2-2.1-description",
     "text": "[attribute=pure]퓨어 타입[/attribute] 2명의 센스가 43% UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-attribute-attribute_3-2.1-description",
+    "text": "[attribute=happy]해피 타입[/attribute] 2명의 센스가 43% UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_0-2.1-description",
@@ -526,6 +558,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-gen_1-2.1-description",
     "text": "1기생2명의 센스가 43% UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-myth-2.1-description",
+    "text": "Myth2명의 센스가 43% UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-430-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",

@@ -126,23 +126,9 @@
   },
   {
     "type": {
-      "name": "PARK_NOTICE_TYPE_ITEM_EXPIRATION_SOON",
-      "number": 7
-    },
-    "order": 17
-  },
-  {
-    "type": {
       "name": "PARK_NOTICE_TYPE_PARK_LOTTERY_SCRATCH_AVAILABLE",
       "number": 8
     },
     "order": 18
-  },
-  {
-    "type": {
-      "name": "PARK_NOTICE_TYPE_EVENT_END_TIME_SOON",
-      "number": 10
-    },
-    "order": 19
   }
 ]

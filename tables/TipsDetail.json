@@ -1938,6 +1938,66 @@
     "description_lang_id": "la-tips-hint-marathon_nomal-description-6"
   },
   {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-001",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-1"
+  },
+  {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 2,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-002",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-2"
+  },
+  {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 3,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-003",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-3"
+  },
+  {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 4,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-004",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-4"
+  },
+  {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 5,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-005",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-5"
+  },
+  {
+    "tips_id": "tips-hint-marathon_relay",
+    "number": 6,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-game-event_relay-006",
+    "description_lang_id": "la-tips-hint-marathon_relay-description-6"
+  },
+  {
     "tips_id": "tips-hint-mini_game_reward_up_stamina",
     "number": 1,
     "asset_type": {

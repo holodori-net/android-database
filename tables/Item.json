@@ -1047,6 +1047,149 @@
     ]
   },
   {
+    "id": "item-event_badge-marathon_event-relay-001-all",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-all-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-all-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-04",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-all",
+    "order": 5003,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-event_badge-marathon_event-relay-001-chapter-01",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-01-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-01-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-02",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-01",
+    "thumbnail_sub_asset_id": "img_chr_icon_mini_04001",
+    "order": 5003,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-event_badge-marathon_event-relay-001-chapter-02",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-02-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-02-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-02",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-02",
+    "thumbnail_sub_asset_id": "img_chr_icon_mini_00010",
+    "order": 5004,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-event_badge-marathon_event-relay-001-chapter-03",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-03-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-03-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-02",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-03",
+    "thumbnail_sub_asset_id": "img_chr_icon_mini_03004",
+    "order": 5005,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-event_badge-marathon_event-relay-001-chapter-04",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-04-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-04-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-02",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-04",
+    "thumbnail_sub_asset_id": "img_chr_icon_mini_00028",
+    "order": 5006,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-event_badge-marathon_event-relay-001-chapter-05",
+    "name_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-05-name",
+    "description_lang_id": "la-item-event_badge-marathon_event-relay-001-chapter-05-description",
+    "type": {
+      "name": "ITEM_TYPE_EXCHANGE",
+      "number": 7
+    },
+    "common_limit_time": "1788346799000",
+    "asset_id": "event-badge-02",
+    "resource_obtainment_route_group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-chapter-05",
+    "thumbnail_sub_asset_id": "img_chr_icon_mini_04003",
+    "order": 5007,
+    "expiration_rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-gold",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
     "id": "item-exchange-holomedal",
     "name_lang_id": "la-item-exchange-holomedal-name",
     "description_lang_id": "la-item-exchange-holomedal-description",

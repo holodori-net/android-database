@@ -6164,8 +6164,16 @@
     "text": "Use a total of {0} Live Boost(s)."
   },
   {
+    "id": "la-mission-marathon_event-marathon_live_play_count",
+    "text": "Play this chapter's Event Set Piece {0} time(s)."
+  },
+  {
     "id": "la-mission-marathon_event-marathon_score_quantity",
     "text": "Earn {0} Event Pts."
+  },
+  {
+    "id": "la-mission-marathon_event-marathon_score_quantity_chapter",
+    "text": "Earn {0} Event Pts in this chapter."
   },
   {
     "id": "la-mission-mission_pass-0001-daily-increment_card_level_up_count-name",

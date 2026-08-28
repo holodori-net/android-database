@@ -2702,6 +2702,69 @@
     "order": 2
   },
   {
+    "music_id": "m0339",
+    "number": 1,
+    "music_mv_category_id": "music_mv_category-mv",
+    "mv_asset_id": "m0339-mv-01",
+    "name_lang_id": "la-music_mv_category-mv",
+    "thumbnail_asset_id": "m0339-mv-01",
+    "description_lang_id": "la-music_mv-m0339-mv-01-description",
+    "order": 1
+  },
+  {
+    "music_id": "m0339",
+    "number": 2,
+    "music_mv_category_id": "music_mv_category-mv_light",
+    "slide_mv_asset_id": "m0339-mv-01",
+    "slide_mv_asset_count": 20,
+    "name_lang_id": "la-music_mv_category-mv_light",
+    "thumbnail_asset_id": "m0339-mv-01",
+    "description_lang_id": "la-music_mv-m0339-mv-01-description",
+    "order": 2
+  },
+  {
+    "music_id": "m0340",
+    "number": 1,
+    "music_mv_category_id": "music_mv_category-mv",
+    "mv_asset_id": "m0340-mv-01",
+    "name_lang_id": "la-music_mv_category-mv",
+    "thumbnail_asset_id": "m0340-mv-01",
+    "description_lang_id": "la-music_mv-m0340-mv-01-description",
+    "order": 1
+  },
+  {
+    "music_id": "m0340",
+    "number": 2,
+    "music_mv_category_id": "music_mv_category-mv_light",
+    "slide_mv_asset_id": "m0340-mv-01",
+    "slide_mv_asset_count": 20,
+    "name_lang_id": "la-music_mv_category-mv_light",
+    "thumbnail_asset_id": "m0340-mv-01",
+    "description_lang_id": "la-music_mv-m0340-mv-01-description",
+    "order": 2
+  },
+  {
+    "music_id": "m0342",
+    "number": 1,
+    "music_mv_category_id": "music_mv_category-mv",
+    "mv_asset_id": "m0342-mv-01",
+    "name_lang_id": "la-music_mv_category-mv",
+    "thumbnail_asset_id": "m0342-mv-01",
+    "description_lang_id": "la-music_mv-m0342-mv-01-description",
+    "order": 1
+  },
+  {
+    "music_id": "m0342",
+    "number": 2,
+    "music_mv_category_id": "music_mv_category-mv_light",
+    "slide_mv_asset_id": "m0342-mv-01",
+    "slide_mv_asset_count": 20,
+    "name_lang_id": "la-music_mv_category-mv_light",
+    "thumbnail_asset_id": "m0342-mv-01",
+    "description_lang_id": "la-music_mv-m0342-mv-01-description",
+    "order": 2
+  },
+  {
     "music_id": "m0346",
     "number": 1,
     "music_mv_category_id": "music_mv_category-mv",
@@ -2720,6 +2783,27 @@
     "name_lang_id": "la-music_mv_category-mv_light",
     "thumbnail_asset_id": "m0346-mv-01",
     "description_lang_id": "la-music_mv-m0346-mv-01-description",
+    "order": 2
+  },
+  {
+    "music_id": "m0359",
+    "number": 1,
+    "music_mv_category_id": "music_mv_category-mv",
+    "mv_asset_id": "m0359-mv-01",
+    "name_lang_id": "la-music_mv_category-mv",
+    "thumbnail_asset_id": "m0359-mv-01",
+    "description_lang_id": "la-music_mv-m0359-mv-01-description",
+    "order": 1
+  },
+  {
+    "music_id": "m0359",
+    "number": 2,
+    "music_mv_category_id": "music_mv_category-mv_light",
+    "slide_mv_asset_id": "m0359-mv-01",
+    "slide_mv_asset_count": 20,
+    "name_lang_id": "la-music_mv_category-mv_light",
+    "thumbnail_asset_id": "m0359-mv-01",
+    "description_lang_id": "la-music_mv-m0359-mv-01-description",
     "order": 2
   },
   {

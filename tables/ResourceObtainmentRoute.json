@@ -186,6 +186,11 @@
     "description_lang_id": "la-resource_obtainment_route-item-event_badge-marathon_event-normal-002-chapter-01"
   },
   {
+    "group_id": "resource_obtainment_route-item-event_badge-marathon_event-normal-003-chapter-01",
+    "number": 1,
+    "description_lang_id": "la-resource_obtainment_route-item-event_badge-marathon_event-normal-003-chapter-01"
+  },
+  {
     "group_id": "resource_obtainment_route-item-event_badge-marathon_event-relay-001-all",
     "number": 1,
     "description_lang_id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-001-all"
@@ -413,6 +418,13 @@
     "number": 1,
     "description_lang_id": "la-resource_obtainment_route-player_level",
     "condition_group_id": "cd-quest_clear-quest-main-w1-01-02"
+  },
+  {
+    "group_id": "resource_obtainment_route-item-mini-game-chase-coin",
+    "number": 1,
+    "description_lang_id": "la-resource_obtainment_route-chase",
+    "facility_id": "facility-a01-secretbase",
+    "condition_group_id": "cd-perm-a01-chase"
   },
   {
     "group_id": "resource_obtainment_route-item-mini_game_bet_coin",

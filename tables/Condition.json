@@ -803,6 +803,16 @@
     "end_time": "1787237999000"
   },
   {
+    "group_id": "cd-banner-birthday-jack",
+    "number": 5,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1788015600000",
+    "end_time": "1788101999000"
+  },
+  {
     "group_id": "cd-banner-birthday-jack-nega",
     "number": 1,
     "type": {
@@ -1336,14 +1346,9 @@
     "group_id": "cd-character_get_count-all",
     "number": 1,
     "type": {
-      "name": "CONDITION_TYPE_CHARACTER_GET_COUNT",
-      "number": 203
-    },
-    "min_max_type": {
-      "name": "CONDITION_MIN_MAX_TYPE_MIN",
-      "number": 2
-    },
-    "min": "54"
+      "name": "CONDITION_TYPE_CHARACTER_ALL_PLAYABLE_GET",
+      "number": 204
+    }
   },
   {
     "group_id": "cd-character_quest_invitation",
@@ -1749,6 +1754,76 @@
       "number": 302
     },
     "resource_id1": "card-00006-5-uniq-0007-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00006_00006-5-uniq-0074-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00006_00006-5-uniq-0074-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00006_00006-5-uniq-0074-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00006_00006-5-uniq-0074-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00006_00006-5-uniq-0074-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00",
     "min_max_type": {
       "name": "CONDITION_MIN_MAX_TYPE_MIN",
       "number": 2
@@ -2316,6 +2391,76 @@
     "min": "5"
   },
   {
+    "group_id": "cd-cv-cmn_chr-00014_00014-5-uniq-0075-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00014_00014-5-uniq-0075-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00014_00014-5-uniq-0075-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00014_00014-5-uniq-0075-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00014_00014-5-uniq-0075-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
     "group_id": "cd-cv-cmn_chr-00015_00015-5-uniq-0003-00_card-potential-01",
     "number": 1,
     "type": {
@@ -2526,6 +2671,76 @@
     "min": "5"
   },
   {
+    "group_id": "cd-cv-cmn_chr-00016_00016-5-uniq-0076-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00016_00016-5-uniq-0076-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00016_00016-5-uniq-0076-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00016_00016-5-uniq-0076-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00016_00016-5-uniq-0076-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
     "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0015-00_card-potential-01",
     "number": 1,
     "type": {
@@ -2589,6 +2804,76 @@
       "number": 302
     },
     "resource_id1": "card-00017-5-uniq-0015-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0077-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0077-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0077-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0077-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00017_00017-5-uniq-0077-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00",
     "min_max_type": {
       "name": "CONDITION_MIN_MAX_TYPE_MIN",
       "number": 2
@@ -15509,6 +15794,15 @@
     "start_time": "1786446000000"
   },
   {
+    "group_id": "cd-event_end-marathon_event-normal-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1789210800000"
+  },
+  {
     "group_id": "cd-event_end-marathon_event-relay-001",
     "number": 1,
     "type": {
@@ -15744,6 +16038,16 @@
     "start_time": "1785207600000"
   },
   {
+    "group_id": "cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000",
+    "description_lang_id": "la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock"
+  },
+  {
     "group_id": "cd-exchange_booth-facility-a02-exchangebooth3-first_time_limited",
     "number": 1,
     "type": {
@@ -15762,6 +16066,552 @@
     "resource_id1": "quest-main-w1-02-02",
     "description_lang_id": "la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup",
     "detail_description_lang_id": "la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_level_up-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_level_up-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-001-2-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-001-2-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-002-2-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-002-2-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-live_auto_play-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-live_auto_play-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001-first_month-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001-first_month-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "end_time": "1788206399000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001-view_condition",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_OR",
+      "number": 2
+    },
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-003"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001-view_condition",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1790798400000"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-sell-item-gold-007-view_condition",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-sell-item-gold-007"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-sell-item-gold-007-view_condition-hidden",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_NEGATIVE_SET",
+      "number": 99999
+    },
+    "resource_id1": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-sell-item-gold-007-view_condition"
   },
   {
     "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-facility-area_a02-000-cmn-001",
@@ -15881,6 +16731,51 @@
     "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-002-chapter-01-item-gold-001"
   },
   {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_level_up-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_level_up-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_level_up-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_level_up-002"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_limit_break-cmn-sr-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-card_limit_break-cmn-sr-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-gold-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-gold-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-gold-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-003-chapter-01-item-gold-002"
+  },
+  {
     "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-relay-001-chapter-01-item-card_level_up-001",
     "number": 1,
     "type": {
@@ -15915,6 +16810,743 @@
       "number": 1400
     },
     "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-relay-001-chapter-01-item-gold-001"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_level_up-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_level_up-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_1-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_2-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_limit_break-attribute_3-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-001-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-001-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-002-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-facility-area_a01-002-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-live_auto_play-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-live_auto_play-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_allmember-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-skill_tree_content-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_level_up-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_1-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_2-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-attribute_3-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-004",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-card_limit_break-cmn-sr-004",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-001-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-facility-area_a01-002-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-live_auto_play-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_allmember-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-1-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-001",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-003",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-item-skill_tree_content-2-003",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
   },
   {
     "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
@@ -18973,6 +20605,16 @@
     "description_lang_id": "la-cd-marathon_event"
   },
   {
+    "group_id": "cd-marathon_event-area_02_clear",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-02-12",
+    "description_lang_id": "la-music_lock_description-m0301"
+  },
+  {
     "group_id": "cd-mission_clear-mission-quest-area-a01-03-1-1",
     "number": 1,
     "type": {
@@ -19063,6 +20705,15 @@
     "resource_id1": "mission-quest-area-a02-13-1-2"
   },
   {
+    "group_id": "cd-missionpass-260901",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1788206400000"
+  },
+  {
     "group_id": "cd-obtain-card-00001-4-cmmn-0000-00",
     "number": 1,
     "type": {
@@ -19151,6 +20802,15 @@
       "number": 300
     },
     "resource_id1": "card-00006-5-uniq-0007-00"
+  },
+  {
+    "group_id": "cd-obtain-card-00006-5-uniq-0074-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00006-5-uniq-0074-00"
   },
   {
     "group_id": "cd-obtain-card-00007-4-cmmn-0000-00",
@@ -19279,6 +20939,15 @@
     "resource_id1": "card-00014-5-uniq-0013-00"
   },
   {
+    "group_id": "cd-obtain-card-00014-5-uniq-0075-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00014-5-uniq-0075-00"
+  },
+  {
     "group_id": "cd-obtain-card-00015-4-cmmn-0000-00",
     "number": 1,
     "type": {
@@ -19324,6 +20993,15 @@
     "resource_id1": "card-00016-5-uniq-0014-00"
   },
   {
+    "group_id": "cd-obtain-card-00016-5-uniq-0076-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00016-5-uniq-0076-00"
+  },
+  {
     "group_id": "cd-obtain-card-00017-4-cmmn-0000-00",
     "number": 1,
     "type": {
@@ -19340,6 +21018,15 @@
       "number": 300
     },
     "resource_id1": "card-00017-5-uniq-0015-00"
+  },
+  {
+    "group_id": "cd-obtain-card-00017-5-uniq-0077-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00017-5-uniq-0077-00"
   },
   {
     "group_id": "cd-obtain-card-00018-4-cmmn-0000-00",
@@ -21949,6 +23636,38 @@
     "resource_id1": "cd-quest_clear-quest-main-w1-01-23"
   },
   {
+    "group_id": "cd-perm-a01-chase",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-area-a01-29",
+    "description_lang_id": "la-cd-perm-a01-chase"
+  },
+  {
+    "group_id": "cd-perm-a01-chase-night",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-area-a01-29"
+  },
+  {
+    "group_id": "cd-perm-a01-chase-night",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_TIME_PERIOD",
+      "number": 904
+    },
+    "resource_id1": "NIGHT"
+  },
+  {
     "group_id": "cd-perm-a01-exchangebooth",
     "number": 1,
     "operator_type": {
@@ -23393,6 +25112,17 @@
     "detail_description_lang_id": "la-cd-quest-area-a01-28-unlock-description"
   },
   {
+    "group_id": "cd-quest-area-a01-29-unlock",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-01-24",
+    "description_lang_id": "la-cd-quest-area-a01-29",
+    "detail_description_lang_id": "la-cd-quest-area-a01-29-description"
+  },
+  {
     "group_id": "cd-quest-area-a02-01",
     "number": 1,
     "type": {
@@ -24298,6 +26028,15 @@
       "number": 3
     },
     "resource_id1": "Thu"
+  },
+  {
+    "group_id": "cd-quest_clear-quest-area-a01-29",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-area-a01-29"
   },
   {
     "group_id": "cd-quest_clear-quest-main-w1-01-01",

@@ -5366,6 +5366,16 @@
     "park_position_id": "park_pos-a01-candystore-content_sp_01"
   },
   {
+    "id": "target_map-a01-chase",
+    "name_lang_id": "la-target_map-a01-chase",
+    "target_type": {
+      "name": "PARK_TARGET_TYPE_NPC",
+      "number": 1
+    },
+    "park_npc_group_id": "npc_group-perm-a01-chase",
+    "park_position_id": "park_pos-a01-chase-content_01"
+  },
+  {
     "id": "target_map-a01-clocktower-day-chat-1",
     "target_type": {
       "name": "PARK_TARGET_TYPE_NPC",
@@ -66019,6 +66029,25 @@
     },
     "park_npc_group_id": "npc_group-area-a01-28-1-3",
     "park_position_id": "park_pos-a01-exchangebooth-quest_04"
+  },
+  {
+    "id": "target_map-area-a01-29-1-1",
+    "target_type": {
+      "name": "PARK_TARGET_TYPE_NPC",
+      "number": 1
+    },
+    "park_npc_group_id": "npc_group-area-a01-29-1-1",
+    "park_position_id": "park_pos-a01-secretbase-quest_03"
+  },
+  {
+    "id": "target_map-area-a01-29-1-2",
+    "name_lang_id": "la-target_map-area-a01-29-1-2",
+    "target_type": {
+      "name": "PARK_TARGET_TYPE_NPC",
+      "number": 1
+    },
+    "park_npc_group_id": "npc_group-area-a01-29-1-2",
+    "park_position_id": "park_pos-a01-secretbase-quest_03"
   },
   {
     "id": "target_map-area-a02-01-1-1",

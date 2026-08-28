@@ -16,21 +16,6 @@
   },
   {
     "type": {
-      "name": "CHEAT_TYPE_SINGLE_LIVE_FINISH_BEFORE_MUSIC_TIME_LENGTH",
-      "number": 1
-    },
-    "severity_type": {
-      "name": "CHEAT_SEVERITY_TYPE_RED",
-      "number": 2
-    },
-    "parameter_type": {
-      "name": "CHEAT_PARAMETER_TYPE_SINGLE_LIVE_FINISH_BEFORE_MUSIC_TIME_LENGTH_GRACE_SECOND",
-      "number": 1
-    },
-    "threshold": "30"
-  },
-  {
-    "type": {
       "name": "CHEAT_TYPE_SINGLE_LIVE_SCORE_TAMPERING",
       "number": 2
     },
@@ -268,21 +253,6 @@
       "number": 1000
     },
     "threshold": "10"
-  },
-  {
-    "type": {
-      "name": "CHEAT_TYPE_MULTI_LIVE_FINISH_BEFORE_MUSIC_TIME_LENGTH",
-      "number": 100
-    },
-    "severity_type": {
-      "name": "CHEAT_SEVERITY_TYPE_RED",
-      "number": 2
-    },
-    "parameter_type": {
-      "name": "CHEAT_PARAMETER_TYPE_MULTI_LIVE_FINISH_BEFORE_MUSIC_TIME_LENGTH_GRACE_SECOND",
-      "number": 1000
-    },
-    "threshold": "30"
   },
   {
     "type": {
@@ -541,6 +511,21 @@
   },
   {
     "type": {
+      "name": "CHEAT_TYPE_CIRCUIT_PER_AREA_PASS",
+      "number": 1200
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CIRCUIT_PER_AREA_PASS_TIME_MILLISECONDS",
+      "number": 102000
+    },
+    "threshold": "3000"
+  },
+  {
+    "type": {
       "name": "CHEAT_TYPE_COOKING_PUZZLE_PER_RECIPE_COMPLETION",
       "number": 1300
     },
@@ -613,6 +598,156 @@
       "number": 104000
     },
     "threshold": "10"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_YELLOW",
+      "number": 1
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_ABNORMAL_MOVE_SPEED_DURATION_MILLISECONDS",
+      "number": 105000
+    },
+    "threshold": "3000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_YELLOW",
+      "number": 1
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_SPEED_UP_SKILL_DURATION_GRACE_MILLISECONDS",
+      "number": 105001
+    },
+    "threshold": "3000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_YELLOW",
+      "number": 1
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_PROHIBITED_AREA_STAY_DURATION_MILLISECONDS",
+      "number": 105002
+    },
+    "threshold": "3000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_ABNORMAL_MOVE_SPEED_DURATION_MILLISECONDS",
+      "number": 105000
+    },
+    "threshold": "20000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_SPEED_UP_SKILL_DURATION_GRACE_MILLISECONDS",
+      "number": 105001
+    },
+    "threshold": "10000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_PER_ELAPSED_TIME",
+      "number": 1500
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_PER_ELAPSED_TIME_PROHIBITED_AREA_STAY_DURATION_MILLISECONDS",
+      "number": 105002
+    },
+    "threshold": "180000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_RESULT_SCORE_TAMPERING",
+      "number": 1501
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_YELLOW",
+      "number": 1
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_RESULT_SCORE_TAMPERING_MISCHIEF_TEAM_SELF_SCORE",
+      "number": 105003
+    },
+    "threshold": "5000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_RESULT_SCORE_TAMPERING",
+      "number": 1501
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_YELLOW",
+      "number": 1
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_RESULT_SCORE_TAMPERING_PATROL_TEAM_SELF_SCORE",
+      "number": 105004
+    },
+    "threshold": "5000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_RESULT_SCORE_TAMPERING",
+      "number": 1501
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_RESULT_SCORE_TAMPERING_MISCHIEF_TEAM_SELF_SCORE",
+      "number": 105003
+    },
+    "threshold": "10000"
+  },
+  {
+    "type": {
+      "name": "CHEAT_TYPE_CHASE_RESULT_SCORE_TAMPERING",
+      "number": 1501
+    },
+    "severity_type": {
+      "name": "CHEAT_SEVERITY_TYPE_RED",
+      "number": 2
+    },
+    "parameter_type": {
+      "name": "CHEAT_PARAMETER_TYPE_CHASE_RESULT_SCORE_TAMPERING_PATROL_TEAM_SELF_SCORE",
+      "number": 105004
+    },
+    "threshold": "10000"
   },
   {
     "type": {

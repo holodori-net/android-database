@@ -70,6 +70,86 @@
     "description_lang_id": "la-tips-character-set-description-2"
   },
   {
+    "tips_id": "tips-chase",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-001",
+    "description_lang_id": "la-tips-chase-description-1"
+  },
+  {
+    "tips_id": "tips-chase",
+    "number": 2,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-003",
+    "description_lang_id": "la-tips-chase-description-3"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-001",
+    "description_lang_id": "la-tips-chase-quest-description-1"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 2,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-002",
+    "description_lang_id": "la-tips-chase-quest-description-2"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 3,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-003",
+    "description_lang_id": "la-tips-chase-quest-description-3"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 4,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-004",
+    "description_lang_id": "la-tips-chase-quest-description-4"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 5,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-005",
+    "description_lang_id": "la-tips-chase-quest-description-5"
+  },
+  {
+    "tips_id": "tips-chase-quest",
+    "number": 6,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-006",
+    "description_lang_id": "la-tips-chase-quest-description-6"
+  },
+  {
     "tips_id": "tips-circuit",
     "number": 1,
     "asset_type": {
@@ -438,6 +518,86 @@
     },
     "asset_id": "img_ui_tips-game_screen-character_top-001",
     "description_lang_id": "la-tips-game_screen-character_top-description-1"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-001",
+    "description_lang_id": "la-tips-chase-quest-description-1"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 2,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-002",
+    "description_lang_id": "la-tips-chase-quest-description-2"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 3,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-003",
+    "description_lang_id": "la-tips-chase-quest-description-3"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 4,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-004",
+    "description_lang_id": "la-tips-chase-quest-description-4"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 5,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-005",
+    "description_lang_id": "la-tips-chase-quest-description-5"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 6,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-quest-006",
+    "description_lang_id": "la-tips-chase-quest-description-6"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 7,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-002",
+    "description_lang_id": "la-tips-chase-description-2"
+  },
+  {
+    "tips_id": "tips-game_screen-chase",
+    "number": 8,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_mg-chase-003",
+    "description_lang_id": "la-tips-chase-description-3"
   },
   {
     "tips_id": "tips-game_screen-circuit",
@@ -1884,7 +2044,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-001",
+    "asset_id": "img_ui_tips-game-event_normal-001-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-1"
   },
   {
@@ -1894,7 +2054,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-002",
+    "asset_id": "img_ui_tips-game-event_normal-002-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-2"
   },
   {
@@ -1904,7 +2064,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-003",
+    "asset_id": "img_ui_tips-game-event_normal-003-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-3"
   },
   {
@@ -1914,7 +2074,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-004",
+    "asset_id": "img_ui_tips-game-event_normal-004-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-4"
   },
   {
@@ -1924,7 +2084,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-005",
+    "asset_id": "img_ui_tips-game-event_normal-005-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-5"
   },
   {
@@ -1934,7 +2094,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips-game-event_normal-006",
+    "asset_id": "img_ui_tips-game-event_normal-006-02",
     "description_lang_id": "la-tips-hint-marathon_nomal-description-6"
   },
   {

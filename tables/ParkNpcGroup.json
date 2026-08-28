@@ -24704,6 +24704,26 @@
     "ratio": 1
   },
   {
+    "id": "npc_group-area-a01-29-1-1",
+    "park_npc_id": "npc-area-a01-29-1-1-00035",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-area-a01-29-1-1",
+    "park_npc_id": "npc-area-a01-29-1-1-00036",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-area-a01-29-1-2",
+    "park_npc_id": "npc-area-a01-29-1-2-00037",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-area-a01-29-1-2",
+    "park_npc_id": "npc-area-a01-29-1-2-00039",
+    "ratio": 1
+  },
+  {
     "id": "npc_group-area-a02-01-1-1",
     "number": 1,
     "park_npc_id": "npc-area-a02-01-1-1-03002",
@@ -63523,6 +63543,66 @@
   {
     "id": "npc_group-perm-a01-candystore-open",
     "park_npc_id": "npc-perm-a01-candystore-open-06005",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00010",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00014",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00026",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00035",
+    "ratio": 10000
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00036",
+    "ratio": 10000
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00037",
+    "ratio": 10000
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-00039",
+    "ratio": 10000
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-03003",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-03006",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-04001",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-04014",
+    "ratio": 1
+  },
+  {
+    "id": "npc_group-perm-a01-chase",
+    "park_npc_id": "npc-perm-a01-chase-06005",
     "ratio": 1
   },
   {

@@ -210,6 +210,14 @@
   },
   {
     "tutorial_type": {
+      "name": "TUTORIAL_TYPE_CHASE",
+      "number": 1005
+    },
+    "title_lang_id": "la-feature_lock-chase",
+    "view_condition_group_id": "cd-perm-a01-chase"
+  },
+  {
+    "tutorial_type": {
       "name": "TUTORIAL_TYPE_MINI_GAME_CONVERT_REWARD_UP_STAMINA_AREA02_BET_COIN",
       "number": 1101
     },

@@ -224,11 +224,11 @@
   },
   {
     "client_id": "5761916928",
-    "text": "Untuk Pemain di bawah 20 tahun"
+    "text": "Untuk Pemain di bawah umur"
   },
   {
     "client_id": "5761916929",
-    "text": "Jika Anda berusia di bawah 20 tahun dan ingin membeli konten berbayar, pastikan untuk mendapatkan persetujuan dari wali sah (orang tua, dll.) sebelum melakukan pembelian."
+    "text": "Jika Anda masih di bawah umur dan ingin membeli konten berbayar, harap berkonsultasi dengan wali terlebih dahulu dan lakukan pembelian setelah mendapatkan persetujuan."
   },
   {
     "client_id": "5761916930",
@@ -993,6 +993,10 @@
     "text": "Skor Terbaik"
   },
   {
+    "client_id": "3555296946114",
+    "text": "Bagikan"
+  },
+  {
     "client_id": "3686532112384",
     "text": "Peran apa yang akan dimainkan?"
   },
@@ -1468,6 +1472,10 @@
     "text": "Peringkat Skor Lagu"
   },
   {
+    "client_id": "9921010482728",
+    "text": "Semua anggota Tim Jahil tertangkap..."
+  },
+  {
     "client_id": "10016650374028",
     "text": "Chapter{0}"
   },
@@ -1516,6 +1524,10 @@
     "text": "Pengaturan kualitas telah diubah. Kembali ke title screen."
   },
   {
+    "client_id": "10839932645513",
+    "text": "Spektrum Audio"
+  },
+  {
     "client_id": "11028128587776",
     "text": "Preview"
   },
@@ -1546,6 +1558,10 @@
   {
     "client_id": "11565167770869",
     "text": "Kembangkan Dream Park Impianmu!"
+  },
+  {
+    "client_id": "11579360599085",
+    "text": "Edit Lebar Jalur"
   },
   {
     "client_id": "11853641594876",
@@ -1585,6 +1601,10 @@
   {
     "client_id": "12831072668014",
     "text": "Tidak memiliki Member dengan Bonus Event"
+  },
+  {
+    "client_id": "12964031729226",
+    "text": "Skill Assist"
   },
   {
     "client_id": "13108991844352",
@@ -1715,6 +1735,10 @@
     "text": "{0}"
   },
   {
+    "client_id": "15895922485687",
+    "text": "Gimmick laser dinonaktifkan!"
+  },
+  {
     "client_id": "16053932384256",
     "text": "Tidak ada membership aktif saat ini"
   },
@@ -1811,6 +1835,10 @@
     "text": "Sedang Menyusun"
   },
   {
+    "client_id": "19217687805573",
+    "text": "Sisa 30 detik lagi!"
+  },
+  {
     "client_id": "19865503756288",
     "text": "Batalkan"
   },
@@ -1878,6 +1906,10 @@
     "client_id": "23389902812309"
   },
   {
+    "client_id": "23444736577784",
+    "text": "Informasi Partitur Kustom"
+  },
+  {
     "client_id": "23524805369856",
     "text": "Kamu tidak memiliki gelar tersebut."
   },
@@ -1910,12 +1942,20 @@
     "text": "Sisa Waktu"
   },
   {
+    "client_id": "25095025823376",
+    "text": "Bonus Deaktivasi Laser"
+  },
+  {
     "client_id": "25139911785397",
     "text": "Dapat diambil"
   },
   {
     "client_id": "25169539936643",
     "text": "Proses pertukaran tidak berhasil karena waktu penukaran telah habis"
+  },
+  {
+    "client_id": "25195561419987",
+    "text": "Ada cerita belum dibaca"
   },
   {
     "client_id": "25682074555257",
@@ -2010,6 +2050,10 @@
     "text": "Main\\ngame yang lain"
   },
   {
+    "client_id": "30850141159791",
+    "text": "Jika tidak bergerak dalam <space=6px><size=32><color=#F9FF55>{0} detik</color></size><space=6px>, pemain akan dikeluarkan."
+  },
+  {
     "client_id": "31235155648512",
     "text": "Atur Boost"
   },
@@ -2062,11 +2106,15 @@
   },
   {
     "client_id": "33431962477933",
-    "text": "Event {0}"
+    "text": "Event"
   },
   {
     "client_id": "34077498643003",
     "text": "Bonus yang didapat"
+  },
+  {
+    "client_id": "34209672400990",
+    "text": "Waktu Tersisa"
   },
   {
     "client_id": "34377125828667",
@@ -2127,6 +2175,10 @@
   {
     "client_id": "35901833083677",
     "text": "TOP 100"
+  },
+  {
+    "client_id": "35994336489217",
+    "text": "Acak"
   },
   {
     "client_id": "36070761684992",
@@ -2207,6 +2259,10 @@
   {
     "client_id": "38527723271028",
     "text": "dd/MM"
+  },
+  {
+    "client_id": "38703742161643",
+    "text": "Tim Patroli"
   },
   {
     "client_id": "38714760500538",
@@ -2371,6 +2427,10 @@
   {
     "client_id": "43366228056554",
     "text": "3 Teratas Rate Skor Holomem"
+  },
+  {
+    "client_id": "43468231015548",
+    "text": "{0} fasilitas telah terbuka!"
   },
   {
     "client_id": "43516474281302",
@@ -2584,6 +2644,10 @@
     "text": "Abaikan"
   },
   {
+    "client_id": "48315460783312",
+    "text": "Jumlah pemain yang diselamatkan"
+  },
+  {
     "client_id": "49565949751092",
     "text": "Peringkat Skor"
   },
@@ -2594,6 +2658,10 @@
   {
     "client_id": "49738122184450",
     "text": "Hapus MV"
+  },
+  {
+    "client_id": "49740661772641",
+    "text": "Ke sini!"
   },
   {
     "client_id": "49797797672702",
@@ -2638,6 +2706,10 @@
   {
     "client_id": "52170344591718",
     "text": "Lagu ini di luar peringkat skor tinggi"
+  },
+  {
+    "client_id": "52182210170275",
+    "text": "Radar"
   },
   {
     "client_id": "52224157639708",
@@ -2908,6 +2980,10 @@
     "text": "Pemeliharaan fungsional sedang dilakukan."
   },
   {
+    "client_id": "61641433844738",
+    "text": "Sedang membuka kunci"
+  },
+  {
     "client_id": "61657886212565",
     "text": "*Semua Member Tipe Pure"
   },
@@ -2950,6 +3026,14 @@
   {
     "client_id": "63463483044554",
     "text": "Kali Lipat"
+  },
+  {
+    "client_id": "63522292148889",
+    "text": "Jumlah pemain yang ditangkap"
+  },
+  {
+    "client_id": "63562835111788",
+    "text": "Lebar Spektrum Audio"
   },
   {
     "client_id": "63603027993257",
@@ -3074,6 +3158,10 @@
   {
     "client_id": "66570868859662",
     "text": "Dialog Skill"
+  },
+  {
+    "client_id": "67336894231524",
+    "text": "Pilih"
   },
   {
     "client_id": "67770693836800",
@@ -3211,6 +3299,10 @@
     "text": "nd"
   },
   {
+    "client_id": "71177379945441",
+    "text": "Tahan!"
+  },
+  {
     "client_id": "71218848193675",
     "text": "Dialog Skill SP"
   },
@@ -3229,6 +3321,10 @@
   {
     "client_id": "72043866727339",
     "text": "<alpha=#A6>Hingga <alpha=#FF>{0}"
+  },
+  {
+    "client_id": "72090913100277",
+    "text": "Lv"
   },
   {
     "client_id": "72311161107807",
@@ -3319,6 +3415,10 @@
     "text": "Selesai mengatur"
   },
   {
+    "client_id": "76673361080096",
+    "text": "Syarat Menang"
+  },
+  {
     "client_id": "77110163008373",
     "text": "Tanpa frame luar"
   },
@@ -3363,6 +3463,10 @@
     "text": "Pekerjaan Selesai"
   },
   {
+    "client_id": "79038511545755",
+    "text": "Jalur"
+  },
+  {
     "client_id": "79399657739807",
     "text": "Gagal menghubungkan ke server"
   },
@@ -3371,8 +3475,16 @@
     "text": "Ringan"
   },
   {
+    "client_id": "79976021555731",
+    "text": "Kunci yang Disita"
+  },
+  {
     "client_id": "80089058626973",
     "text": "V"
+  },
+  {
+    "client_id": "80233554716647",
+    "text": "Radar aktif!"
   },
   {
     "client_id": "80238673983602",
@@ -3423,6 +3535,10 @@
     "text": "Saat ini sedang dilakukan pemeliharaan dan pembaharuan."
   },
   {
+    "client_id": "80800845451093",
+    "text": "Bar"
+  },
+  {
     "client_id": "81079597858151",
     "text": "Pengaturan Pelacakan"
   },
@@ -3469,6 +3585,10 @@
   {
     "client_id": "82493030916096",
     "text": "Kali Per Minggu"
+  },
+  {
+    "client_id": "82498173694455",
+    "text": "Thumbnail telah Dihapus"
   },
   {
     "client_id": "82646270076964",
@@ -3519,6 +3639,10 @@
     "text": "Tidak dapat melanjutkan partitur musik yang dibuat"
   },
   {
+    "client_id": "84660492733820",
+    "text": "Selamatkan!"
+  },
+  {
     "client_id": "85110186856764",
     "text": "Silakan ubah pengaturan untuk mengizinkan"
   },
@@ -3533,6 +3657,10 @@
   {
     "client_id": "85477499206102",
     "text": "Jumlah Koleksi"
+  },
+  {
+    "client_id": "85895132224918",
+    "text": "Bagikan"
   },
   {
     "client_id": "86399859379029",
@@ -3625,6 +3753,10 @@
   {
     "client_id": "92128959445834",
     "text": "Sedang menghitung peringkat."
+  },
+  {
+    "client_id": "92146736018745",
+    "text": "Menangkap {0}!"
   },
   {
     "client_id": "92220841210105",
@@ -3822,6 +3954,10 @@
     "text": "Tidak Ada"
   },
   {
+    "client_id": "100049572531168",
+    "text": "Pencipta Partitur Musik"
+  },
+  {
     "client_id": "100057657433088",
     "text": "Waiting..."
   },
@@ -3898,8 +4034,16 @@
     "text": "Laporkan {0}"
   },
   {
+    "client_id": "101346054133784",
+    "text": "Atraksi telah Terbuka!"
+  },
+  {
     "client_id": "101931789344768",
     "text": "OK"
+  },
+  {
+    "client_id": "102053063288922",
+    "text": "1 orang lagi!"
   },
   {
     "client_id": "102105613885440",
@@ -3912,6 +4056,14 @@
   {
     "client_id": "102530790358684",
     "text": "F"
+  },
+  {
+    "client_id": "102978277720385",
+    "text": "Tertangkap!"
+  },
+  {
+    "client_id": "103088533687835",
+    "text": "Pengaturan Editor"
   },
   {
     "client_id": "103189976460927",
@@ -3932,6 +4084,10 @@
   {
     "client_id": "103517189529601",
     "text": "Teman"
+  },
+  {
+    "client_id": "103554191021815",
+    "text": "Tim Jahil yang tersisa"
   },
   {
     "client_id": "103661878851815",
@@ -3972,6 +4128,10 @@
   {
     "client_id": "105307319421543",
     "text": "Sudah berfoto di Dream Park!\nAyo main di hololive Dreams!\n\n#MyHolodoriPicture"
+  },
+  {
+    "client_id": "105795078980191",
+    "text": "Ketahuan!"
   },
   {
     "client_id": "105827331006464",
@@ -4222,6 +4382,10 @@
     "text": "Profil"
   },
   {
+    "client_id": "117283343572473",
+    "text": "Off"
+  },
+  {
     "client_id": "117327949783043",
     "text": "Transfer dari perangkat lain."
   },
@@ -4282,6 +4446,10 @@
     "text": "Kuat"
   },
   {
+    "client_id": "120134269537802",
+    "text": "Quick Chat 2"
+  },
+  {
     "client_id": "120275103534772",
     "text": "Kebijakan Privasi"
   },
@@ -4336,6 +4504,10 @@
   {
     "client_id": "122216698929152",
     "text": "Muat Ulang"
+  },
+  {
+    "client_id": "122524622766160",
+    "text": "Telat untuk dibuka..."
   },
   {
     "client_id": "122924797755122",
@@ -4395,6 +4567,10 @@
   {
     "client_id": "126452427911542",
     "text": "Skor Live"
+  },
+  {
+    "client_id": "126582495551212",
+    "text": "Buka <color=#F9FF55>{0} fasilitas</color> sesuai batas waktu!"
   },
   {
     "client_id": "126641994260480",
@@ -4505,6 +4681,10 @@
     "text": "Pilih Member favorit."
   },
   {
+    "client_id": "129573684290632",
+    "text": "Pemain tidak ada aktifitas"
+  },
+  {
     "client_id": "129636023670772",
     "text": "Pt"
   },
@@ -4569,6 +4749,10 @@
     "text": "Apakah akan tetap bermain dengan anggota yang sama?"
   },
   {
+    "client_id": "131294453451120",
+    "text": "Durasi Bertahan"
+  },
+  {
     "client_id": "131323494650194",
     "text": "Akun terhubung"
   },
@@ -4591,6 +4775,10 @@
   {
     "client_id": "131711140995476",
     "text": "<alpha=#BF>Jumlah Perolehan <color=#28C3FF><alpha=#FF>+{0}%"
+  },
+  {
+    "client_id": "131846562199786",
+    "text": "Quick chat 1"
   },
   {
     "client_id": "131965041139712",
@@ -4667,6 +4855,10 @@
   {
     "client_id": "135413714615169",
     "text": "Tahun {0}"
+  },
+  {
+    "client_id": "135413743669622",
+    "text": "Fasilitas Tersisa"
   },
   {
     "client_id": "135510823613440",
@@ -4885,12 +5077,20 @@
     "text": "Tanggal sinkronisasi data terakhir. (Tanggal penambahan perangkat baru terakhir kali.)"
   },
   {
+    "client_id": "139998925379692",
+    "text": "Speed"
+  },
+  {
     "client_id": "140184722432000",
     "text": "Sayang sekali..."
   },
   {
     "client_id": "140638702932876",
     "text": "Tidak memiliki fan mark"
+  },
+  {
+    "client_id": "140643413936952",
+    "text": "Tertangkap!"
   },
   {
     "client_id": "140827551621120",
@@ -4913,6 +5113,10 @@
     "text": "Tidak dapat meletakkan {0}."
   },
   {
+    "client_id": "141761239196061",
+    "text": "VS."
+  },
+  {
     "client_id": "141781377674110",
     "text": "Jeda"
   },
@@ -4927,6 +5131,10 @@
   {
     "client_id": "142978427478016",
     "text": "Filter"
+  },
+  {
+    "client_id": "143030630733339",
+    "text": "Pembuat Notasi"
   },
   {
     "client_id": "143298178557728",
@@ -4959,6 +5167,10 @@
   {
     "client_id": "145692951097382",
     "text": "Eps. Berikutnya"
+  },
+  {
+    "client_id": "145835215699207",
+    "text": "Skor Kali Ini"
   },
   {
     "client_id": "145846928728064",
@@ -5162,6 +5374,10 @@
   {
     "client_id": "154255698476030",
     "text": "Silahkan pilih jenis laporan yang akan Anda buat."
+  },
+  {
+    "client_id": "154448745448592",
+    "text": "Detail Permainan"
   },
   {
     "client_id": "154629955033605",
@@ -5379,6 +5595,10 @@
     "text": "Mini game (Kurayami Chase)"
   },
   {
+    "client_id": "163092983372341",
+    "text": "Stealth aktif!"
+  },
+  {
     "client_id": "163108054294528",
     "text": "Perfect"
   },
@@ -5507,6 +5727,10 @@
     "text": "Saran dan Masukan"
   },
   {
+    "client_id": "166482263313666",
+    "text": "Penonaktifan gimmick berlangsung!!"
+  },
+  {
     "client_id": "166891812517768",
     "text": "Minigame Boost Saat Ini."
   },
@@ -5551,6 +5775,10 @@
     "text": "Board Holomem"
   },
   {
+    "client_id": "169233398374950",
+    "text": "Pakai skill!"
+  },
+  {
     "client_id": "169343943653646",
     "text": "Menghitung"
   },
@@ -5563,8 +5791,16 @@
     "text": "B"
   },
   {
+    "client_id": "170495085220418",
+    "text": "Tekan untuk menutup"
+  },
+  {
     "client_id": "170546674488688",
     "text": "Event"
+  },
+  {
+    "client_id": "170832546566974",
+    "text": "Quick chat 3"
   },
   {
     "client_id": "171092172460353",
@@ -5631,6 +5867,10 @@
     "text": "Gelar (Size M)"
   },
   {
+    "client_id": "174428532563261",
+    "text": "Sisa 1 menit lagi!"
+  },
+  {
     "client_id": "174506117160960",
     "text": "Kembali"
   },
@@ -5655,8 +5895,16 @@
     "text": "dd/MM/yy"
   },
   {
+    "client_id": "175123869810029",
+    "text": "Selamatkan!"
+  },
+  {
     "client_id": "175125398158838",
     "text": "Terhenti sementara"
+  },
+  {
+    "client_id": "175303891547756",
+    "text": "Pengaturan Foto Thumbnail"
   },
   {
     "client_id": "175488477254422",
@@ -5683,6 +5931,14 @@
     "text": "Bermain di pemainan yang sama"
   },
   {
+    "client_id": "176663115225147",
+    "text": "<color=#F9FF55>Tangkap semua</color> anggota Tim Jahil!"
+  },
+  {
+    "client_id": "176926570811707",
+    "text": "Skor Terbaik"
+  },
+  {
     "client_id": "177162247645535",
     "text": "Kotak Hadiah"
   },
@@ -5701,6 +5957,10 @@
   {
     "client_id": "177640489442371",
     "text": "Board Terbuka"
+  },
+  {
+    "client_id": "178154390868840",
+    "text": "Tersisa {0} fasilitas!!"
   },
   {
     "client_id": "178214938173440",
@@ -5803,6 +6063,10 @@
     "text": "Grup Patroli: Pergi menangkap."
   },
   {
+    "client_id": "182419864608014",
+    "text": "Stealth"
+  },
+  {
     "client_id": "182589729548169",
     "text": "Bulan"
   },
@@ -5835,6 +6099,10 @@
     "text": "Pemberitahuan"
   },
   {
+    "client_id": "184435078838577",
+    "text": "Kunci yang digunakan"
+  },
+  {
     "client_id": "184504079236555",
     "text": "*Tambahan bonus tergantung pada batas level member bonus."
   },
@@ -5853,6 +6121,10 @@
   {
     "client_id": "185231129663891",
     "text": "Kumpulkan misi Pt dan dapatkan hadiah menarik!"
+  },
+  {
+    "client_id": "185329557401326",
+    "text": "Gimmick laser dinonaktifkan!"
   },
   {
     "client_id": "185380187460502",
@@ -5935,6 +6207,10 @@
     "text": "Yang Dibutuhkan"
   },
   {
+    "client_id": "189442913582830",
+    "text": "Ini dia Partitur Buat yang direkomendasikan!\\n\nMainkan HoloLive Dreams!\\n\\n\n\n「{0}」\\n\nPartitur Musik ID: {1}\\n\\n\n\n#My Buat Partitur\\n"
+  },
+  {
     "client_id": "190047115438741",
     "text": "CREATE"
   },
@@ -5965,6 +6241,10 @@
   {
     "client_id": "191944685731418",
     "text": "Tidak Ada Aksesori"
+  },
+  {
+    "client_id": "192024060216984",
+    "text": "Tersisa {0} orang!"
   },
   {
     "client_id": "192346150498726",
@@ -6296,6 +6576,10 @@
     "text": "Ubah Connect?"
   },
   {
+    "client_id": "206694853515255",
+    "text": "Pengaturan saat mengambil thumbnail"
+  },
+  {
     "client_id": "206701474832384",
     "text": "Semua telah ditukar."
   },
@@ -6431,6 +6715,10 @@
     "text": "Batas Memori"
   },
   {
+    "client_id": "209927995320994",
+    "text": "Makasih"
+  },
+  {
     "client_id": "210137937140896",
     "text": "Peringkat skor disesuaikan berdasarkan jumlah pemain yang menyelesaikan permainan."
   },
@@ -6477,6 +6765,10 @@
   {
     "client_id": "211257412542464",
     "text": "Batalkan"
+  },
+  {
+    "client_id": "211372609144403",
+    "text": "Titik"
   },
   {
     "client_id": "211614722809856",
@@ -6555,6 +6847,10 @@
     "text": "Random"
   },
   {
+    "client_id": "215444198708927",
+    "text": "Speed Up aktif!"
+  },
+  {
     "client_id": "215494392190161",
     "text": "Apakah Anda akan mengganti Holowork?"
   },
@@ -6593,6 +6889,10 @@
   {
     "client_id": "216715890214086",
     "text": "Normal"
+  },
+  {
+    "client_id": "216985162941172",
+    "text": "Kunci yang didapatkan"
   },
   {
     "client_id": "217133786062848",
@@ -6663,6 +6963,10 @@
     "text": "Power Keseluruhan"
   },
   {
+    "client_id": "220002887803945",
+    "text": "ID"
+  },
+  {
     "client_id": "220381935589250",
     "text": "※ Memberikan efek bonus hanya dengan memilikinya."
   },
@@ -6695,6 +6999,10 @@
     "text": "AC"
   },
   {
+    "client_id": "222098170830001",
+    "text": "Partitur Buat sudah dipublikasikan!\\n\nMainkan HoloLive Dreams!\\n\\n\n\n「{0}」\\n\nPartitur Musik ID: {1}\\n\\n\n\n#My Buat Partitur"
+  },
+  {
     "client_id": "222585071557787",
     "text": "1600x1200"
   },
@@ -6717,6 +7025,10 @@
   {
     "client_id": "223474580736415",
     "text": "Layar pengaturan akan ditampilkan sebelum permainan ritme dimulai."
+  },
+  {
+    "client_id": "223764145091872",
+    "text": "Tersisa 1 fasilitas!"
   },
   {
     "client_id": "224151303835398",
@@ -6745,6 +7057,10 @@
   {
     "client_id": "225655605977719",
     "text": "<alpha=#A6>Mulai <alpha=#FF>{0}"
+  },
+  {
+    "client_id": "225811701359040",
+    "text": "Notasi tidak valid terdeteksi"
   },
   {
     "client_id": "225819827454262",
@@ -6781,6 +7097,10 @@
   {
     "client_id": "227116940519459",
     "text": "Gelar Peringkat akan dihitung akumulasi setiap minggu."
+  },
+  {
+    "client_id": "227223446161587",
+    "text": "Lv"
   },
   {
     "client_id": "227543158310544",
@@ -6857,6 +7177,14 @@
   {
     "client_id": "230091269452885",
     "text": "ms"
+  },
+  {
+    "client_id": "230123768757647",
+    "text": "Pencipta Partitur Musik"
+  },
+  {
+    "client_id": "230229890171855",
+    "text": "Amankan!"
   },
   {
     "client_id": "230530940598891",
@@ -6939,6 +7267,10 @@
     "text": "GO"
   },
   {
+    "client_id": "234490797770176",
+    "text": "Sedang membuka kunci!!"
+  },
+  {
     "client_id": "234637917583579",
     "text": "nd"
   },
@@ -6987,12 +7319,20 @@
     "text": "SELESAI"
   },
   {
+    "client_id": "236657804910532",
+    "text": "Tinggal 1 fasilitas lagi!"
+  },
+  {
     "client_id": "236929697570053",
     "text": "Info Chart"
   },
   {
     "client_id": "237330337695679",
     "text": "{0} Orang"
+  },
+  {
+    "client_id": "237726298360336",
+    "text": "Tertangkap oleh {0}!"
   },
   {
     "client_id": "238143278207947",
@@ -7011,6 +7351,10 @@
     "text": "[Pengguna Android] \\n Masukkan \"Nomor GPA\""
   },
   {
+    "client_id": "239109837204855",
+    "text": "Partitur Kustom berhasil dipublikasikan!"
+  },
+  {
     "client_id": "239605525871475",
     "text": "th"
   },
@@ -7021,6 +7365,10 @@
   {
     "client_id": "240172092055552",
     "text": "Lencana"
+  },
+  {
+    "client_id": "240350042930005",
+    "text": "Hapus semua"
   },
   {
     "client_id": "240386815722354",
@@ -7123,6 +7471,10 @@
     "text": "dd/MM/yyyy"
   },
   {
+    "client_id": "245056149588520",
+    "text": "Sedang membuka kunci"
+  },
+  {
     "client_id": "245090959015435",
     "text": "Skill Pasif"
   },
@@ -7141,6 +7493,10 @@
   {
     "client_id": "245780620716040",
     "text": "Ada item yang akan berakhir."
+  },
+  {
+    "client_id": "245967412521695",
+    "text": "Sedang menyelamatkan"
   },
   {
     "client_id": "246630410715232",
@@ -7181,6 +7537,10 @@
   {
     "client_id": "247795120005120",
     "text": "Notifikasi"
+  },
+  {
+    "client_id": "248018894868525",
+    "text": "Berhasil melindungi fasilitas dalam batas waktu!"
   },
   {
     "client_id": "248124608438272",
@@ -7443,6 +7803,10 @@
     "text": "+ 0.1"
   },
   {
+    "client_id": "253966801286088",
+    "text": "ID"
+  },
+  {
     "client_id": "254014458683392",
     "text": "Publikasikan Notasi ini?"
   },
@@ -7494,6 +7858,10 @@
     "text": "Tes Main"
   },
   {
+    "client_id": "255659047775132",
+    "text": "Skor Terbaik."
+  },
+  {
     "client_id": "255746163822681",
     "text": "/{0}%"
   },
@@ -7519,6 +7887,10 @@
   {
     "client_id": "256414558969403",
     "text": "Gelar (Size L)"
+  },
+  {
+    "client_id": "256704421856263",
+    "text": "Tim Jahil"
   },
   {
     "client_id": "257228162162688",
@@ -7560,6 +7932,38 @@
     "text": "Tidak dapat dimainkan selama Misi Holomem berlangsung."
   },
   {
+    "client_id": "260602000000001",
+    "text": "YOU"
+  },
+  {
+    "client_id": "260619000000001",
+    "text": "ALL UNLOCKED!"
+  },
+  {
+    "client_id": "260619000000002",
+    "text": "ALL ARRESTED!"
+  },
+  {
+    "client_id": "260619000000003",
+    "text": "TIME UP!"
+  },
+  {
+    "client_id": "260624000000001",
+    "text": "Fasilitas Terbuka!"
+  },
+  {
+    "client_id": "260624000000002",
+    "text": "Gimmick dinonaktifkan!"
+  },
+  {
+    "client_id": "260627000000001",
+    "text": "1 kunci untuk seluruh fasilitas telah terbuka!"
+  },
+  {
+    "client_id": "260705000000001",
+    "text": "Semua fasilitas telah terbuka!"
+  },
+  {
     "client_id": "260814378403481",
     "text": "0"
   },
@@ -7570,6 +7974,10 @@
   {
     "client_id": "260932341236248",
     "text": "Chapter telah selesai."
+  },
+  {
+    "client_id": "261483697708764",
+    "text": "Ini adalah holomem yang sedang dikontrol. Pemain juga bisa mengganti holomem yang ingin dimainkan."
   },
   {
     "client_id": "261602149597782",
@@ -7704,6 +8112,10 @@
     "text": "Undang"
   },
   {
+    "client_id": "268226673330900",
+    "text": "Semua anggota Tim Jahil tertangkap!"
+  },
+  {
     "client_id": "268935746052096",
     "text": "{0} - {1}"
   },
@@ -7722,6 +8134,10 @@
   {
     "client_id": "269315377998960",
     "text": "Tidak dapat dibeli karena menunggu konfirmasi pembayaran."
+  },
+  {
+    "client_id": "269339997478064",
+    "text": "OK"
   },
   {
     "client_id": "269462948774012",
@@ -7800,6 +8216,10 @@
     "text": "Ubah"
   },
   {
+    "client_id": "272899808668983",
+    "text": "Sisa 10 detik lagi!"
+  },
+  {
     "client_id": "273260683656150",
     "text": "Panduan"
   },
@@ -7814,6 +8234,10 @@
   {
     "client_id": "273553604110655",
     "text": "Kirim"
+  },
+  {
+    "client_id": "273633440729709",
+    "text": "{0} fasilitas telah dibuka..."
   },
   {
     "client_id": "273745634549760",
@@ -7841,6 +8265,10 @@
   {
     "client_id": "274972954255360",
     "text": "Sedang mempersiapkan pembukaan."
+  },
+  {
+    "client_id": "275013318770282",
+    "text": "Fasilitas Dibuka"
   },
   {
     "client_id": "275061261805269",
@@ -7887,6 +8315,10 @@
     "text": "Informasi di bawah akan disembunyikan saat Multiplayer."
   },
   {
+    "client_id": "277463459139926",
+    "text": "Jika anggota tim terlalu banyak atau sedikit, tim akan diacak."
+  },
+  {
     "client_id": "277763991298048",
     "text": "Quest"
   },
@@ -7927,6 +8359,10 @@
     "text": "Tidak ada event yang tersedia."
   },
   {
+    "client_id": "279449639719770",
+    "text": "Hanya Notasi publik yang dapat dibagikan"
+  },
+  {
     "client_id": "279502997980454",
     "text": "Konfirmasi"
   },
@@ -7949,6 +8385,10 @@
   {
     "client_id": "280399883001856",
     "text": "Konfirmasi"
+  },
+  {
+    "client_id": "280540333310134",
+    "text": "Tolong!"
   },
   {
     "client_id": "280590325374976",
@@ -8611,7 +9051,7 @@
   },
   {
     "client_id": "399004094423040",
-    "text": "Harus menyelesaikan Misi Holomem untuk mengganti Outfit"
+    "text": "Tidak dapat mengganti Kostum selama Misi Holomem"
   },
   {
     "client_id": "399445606326272",

@@ -1177,6 +1177,20 @@
   },
   {
     "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_MUSIC_CREATIVE_CHART_PUBLISHED_INFO_DIALOGUE",
+      "number": 284
+    },
+    "sound_asset_id": "se_sys_anim_430_live_create_dialog_publish"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_MUSIC_CREATIVE_CHART_INFO_DIALOGUE",
+      "number": 285
+    },
+    "sound_asset_id": "se_sys_anim_430_live_create_dialog_info"
+  },
+  {
+    "type": {
       "name": "SYSTEM_SOUND_TYPE_SE_JUMP_ROPE_ROPE_1",
       "number": 10000
     },
@@ -1895,6 +1909,195 @@
       "number": 10410
     },
     "sound_asset_id": "se_high_low_double_up_chance"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_WIN_CONDITION",
+      "number": 10500
+    },
+    "sound_asset_id": "se_mg_005_pkg-condition"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_KEY_PICK",
+      "number": 10502
+    },
+    "sound_asset_id": "se_mg_005_pkg-key-pick"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_KEY_USE_1",
+      "number": 10503
+    },
+    "sound_asset_id": "se_mg_005_pkg-key-use-01"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_KEY_CONFISCATED",
+      "number": 10504
+    },
+    "sound_asset_id": "se_mg_005_pkg-key-dropped"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_FACILITY_RELEASE",
+      "number": 10505
+    },
+    "sound_asset_id": "se_mg_005_pkg-facility-open"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_OCCUPIED",
+      "number": 10506
+    },
+    "sound_asset_id": "se_mg_005_pkg-player-catch"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_OCCUPIED_SMOKE",
+      "number": 10507
+    },
+    "sound_asset_id": "se_mg_005_pkg-player-smoke"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_OCCUPIED_RESTRAINT",
+      "number": 10508
+    },
+    "sound_asset_id": "se_mg_005_pkg-player-restraint"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_RESCUE_COMPLETE",
+      "number": 10509
+    },
+    "sound_asset_id": "se_mg_005_pkg-player-rescue"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_PATROL_SKILL_RADAR_ACTIVATE",
+      "number": 10510
+    },
+    "sound_asset_id": "se_mg_005_pkg-skill-radar-activate"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_PATROL_SKILL_RADAR_ACTIVATING",
+      "number": 10511
+    },
+    "sound_asset_id": "se_mg_005_pkg-skill-radar-inaction"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_PATROL_SKILL_SPEED_UP_ACTIVATE",
+      "number": 10512
+    },
+    "sound_asset_id": "se_mg_005_pkg-skill-boost-activate"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_PATROL_SKILL_SPEED_UP_ACTIVATING",
+      "number": 10513
+    },
+    "sound_asset_id": "se_mg_005_pkg-skill-boost-inaction"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_PATROL_SKILL_STEALTH_ACTIVATE",
+      "number": 10514
+    },
+    "sound_asset_id": "se_mg_005_pkg-skill-stealth-activate"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANNOUNCE_ALERT",
+      "number": 10519
+    },
+    "sound_asset_id": "se_mg_005_pkg-announce"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_FINISH",
+      "number": 10520
+    },
+    "sound_asset_id": "se_mg_001_pkg-finish"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_HEART_BEAT",
+      "number": 10521
+    },
+    "sound_asset_id": "se_mg_005_pkg-heartbeat"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANIMATION_START",
+      "number": 10524
+    },
+    "sound_asset_id": "se_mg_005_pkg-anim-start"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANIMATION_MESSAGE_ON",
+      "number": 10525
+    },
+    "sound_asset_id": "se_mg_005_pkg-anim-message-on"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_COUNTDOWN",
+      "number": 10526
+    },
+    "sound_asset_id": "se_mg_005_pkg-countdown"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_RESCUE_LOOP",
+      "number": 10530
+    },
+    "sound_asset_id": "se_mg_005_pkg-player-rescue-middle"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANIMATION_MESSAGE_OFF",
+      "number": 10531
+    },
+    "sound_asset_id": "se_mg_005_pkg-anim-message-off"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_KEY_USE_2",
+      "number": 10532
+    },
+    "sound_asset_id": "se_mg_005_pkg-key-use-02"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_KEY_USE_3",
+      "number": 10533
+    },
+    "sound_asset_id": "se_mg_005_pkg-key-use-03"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANNOUNCE_INFO_MISCHIEF_TEAM",
+      "number": 10534
+    },
+    "sound_asset_id": "se_mg_005_pkg-announce-misthief"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_ANNOUNCE_INFO_PATROL_TEAM",
+      "number": 10535
+    },
+    "sound_asset_id": "se_mg_005_pkg-announce-patrol"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_CHASE_FINISH_COUNTDOWN",
+      "number": 10536
+    },
+    "sound_asset_id": "se_mg_005_pkg-countdown-end"
   },
   {
     "type": {

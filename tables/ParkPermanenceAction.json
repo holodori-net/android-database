@@ -58,6 +58,15 @@
     "park_character_shop_id": "park_character_shop-prop_candy"
   },
   {
+    "park_permanence_id": "perm-a01-chase",
+    "action_number": 1,
+    "type": {
+      "name": "PARK_ACTION_TYPE_CHASE",
+      "number": 1004
+    },
+    "before_park_talk_group_id": "park_talk-perm-a01-chase"
+  },
+  {
     "park_permanence_id": "perm-a01-exchangebooth",
     "action_number": 1,
     "type": {

@@ -1138,6 +1138,36 @@
     "map_prefab_asset_id": "area-a01-secretbase-00"
   },
   {
+    "facility_id": "facility-a01-secretbase",
+    "priority": 7,
+    "asset_id": "mdl_env_park_area-a01-facility-secretbase-01",
+    "icon_asset_ids": [
+      "minigame"
+    ],
+    "map_image_asset_id": "area-a01-secretbase-00",
+    "mini_icon_asset_id": "chase",
+    "view_condition_group_id": "cd-perm-a01-chase",
+    "is_warp_available": true,
+    "label_lang_id": "la-label-facility-a01-secretbase",
+    "is_show_in_map": true,
+    "map_prefab_asset_id": "area-a01-secretbase-00"
+  },
+  {
+    "facility_id": "facility-a01-secretbase",
+    "priority": 8,
+    "asset_id": "mdl_env_park_area-a01-facility-secretbase-01-night",
+    "icon_asset_ids": [
+      "minigame"
+    ],
+    "map_image_asset_id": "area-a01-secretbase-00",
+    "mini_icon_asset_id": "chase",
+    "view_condition_group_id": "cd-perm-a01-chase-night",
+    "is_warp_available": true,
+    "label_lang_id": "la-label-facility-a01-secretbase",
+    "is_show_in_map": true,
+    "map_prefab_asset_id": "area-a01-secretbase-00"
+  },
+  {
     "facility_id": "facility-a01-signboard1",
     "priority": 1,
     "asset_id": "mdl_env_park_area-a01-facility-signboard1-00",

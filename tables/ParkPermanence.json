@@ -30,6 +30,11 @@
     "condition_group_id": "cd-quest_clear-quest-main-w1-01-23"
   },
   {
+    "id": "perm-a01-chase",
+    "park_target_mapping_id": "target_map-a01-chase",
+    "condition_group_id": "cd-perm-a01-chase"
+  },
+  {
     "id": "perm-a01-exchangebooth",
     "park_target_mapping_id": "target_map-a01-exchangebooth",
     "condition_group_id": "cd-perm-a01-exchangebooth"

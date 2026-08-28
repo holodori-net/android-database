@@ -20640,6 +20640,26 @@
     "park_graph_id": "graph_npc_common_wait-01"
   },
   {
+    "id": "npc-area-a01-29-1-1-00035",
+    "sd_costume_id": "sdcos-00035-nrml-0028-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-area-a01-29-1-1-00036",
+    "sd_costume_id": "sdcos-00036-nrml-0029-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-area-a01-29-1-2-00037",
+    "sd_costume_id": "sdcos-00037-nrml-0030-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-area-a01-29-1-2-00039",
+    "sd_costume_id": "sdcos-00039-nrml-0032-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
     "id": "npc-area-a02-01-1-1-03002",
     "sd_costume_id": "sdcos-03002-nrml-0034-00",
     "park_graph_id": "graph_npc_common_wait-01"
@@ -49545,6 +49565,66 @@
     "id": "npc-perm-a01-candystore-open-06005",
     "sd_costume_id": "sdcos-06005-cmmn-0001-00",
     "park_graph_id": "graph_npc_common_wait-shop-01"
+  },
+  {
+    "id": "npc-perm-a01-chase-00010",
+    "sd_costume_id": "sdcos-00010-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00014",
+    "sd_costume_id": "sdcos-00014-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00026",
+    "sd_costume_id": "sdcos-00026-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00035",
+    "sd_costume_id": "sdcos-00035-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00036",
+    "sd_costume_id": "sdcos-00036-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00037",
+    "sd_costume_id": "sdcos-00037-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-00039",
+    "sd_costume_id": "sdcos-00039-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-03003",
+    "sd_costume_id": "sdcos-03003-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-03006",
+    "sd_costume_id": "sdcos-03006-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-04001",
+    "sd_costume_id": "sdcos-04001-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-04014",
+    "sd_costume_id": "sdcos-04014-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
+  },
+  {
+    "id": "npc-perm-a01-chase-06005",
+    "sd_costume_id": "sdcos-06005-cmmn-0001-00",
+    "park_graph_id": "graph_npc_wait_default"
   },
   {
     "id": "npc-perm-a01-exchangebooth-00014",

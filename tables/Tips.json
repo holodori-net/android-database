@@ -36,6 +36,24 @@
     "order": 1
   },
   {
+    "id": "tips-chase",
+    "type": {
+      "name": "TIPS_TYPE_TUTORIAL",
+      "number": 1
+    },
+    "title_lang_id": "la-tips-chase-title",
+    "order": 1
+  },
+  {
+    "id": "tips-chase-quest",
+    "type": {
+      "name": "TIPS_TYPE_TUTORIAL",
+      "number": 1
+    },
+    "title_lang_id": "la-tips-chase-quest-title",
+    "order": 1
+  },
+  {
     "id": "tips-circuit",
     "type": {
       "name": "TIPS_TYPE_TUTORIAL",
@@ -175,6 +193,15 @@
       "name": "GAME_SCREEN_TYPE_CHARACTER_TOP",
       "number": 400
     },
+    "order": 1
+  },
+  {
+    "id": "tips-game_screen-chase",
+    "type": {
+      "name": "TIPS_TYPE_GAME_SCREEN",
+      "number": 2
+    },
+    "title_lang_id": "la-tips-game_screen-chase-title",
     "order": 1
   },
   {

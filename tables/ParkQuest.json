@@ -457,6 +457,23 @@
     "order": 1280
   },
   {
+    "id": "quest-area-a01-29",
+    "park_quest_chapter_id": "quest_chapter-area-a01",
+    "number": 29,
+    "title_lang_id": "la-quest-area-a01-29-title",
+    "description_lang_id": "la-quest-area-a01-29-description",
+    "type": {
+      "name": "PARK_QUEST_TYPE_AREA",
+      "number": 3
+    },
+    "priority": 900,
+    "area_grouping_id": "area_group-a01",
+    "ratio": 100,
+    "view_condition_group_id": "cd-quest-area-a01-29-unlock",
+    "unlock_condition_group_id": "cd-quest-area-a01-29-unlock",
+    "order": 900
+  },
+  {
     "id": "quest-area-a02-01",
     "park_quest_chapter_id": "quest_chapter-area-a02",
     "number": 1,

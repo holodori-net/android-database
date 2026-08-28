@@ -1575,6 +1575,49 @@
     ]
   },
   {
+    "park_quest_id": "quest-area-a01-29",
+    "step_group_number": 1,
+    "step": 1,
+    "description_lang_id": "la-quest-area-a01-29-1-1",
+    "asset_id": "facility-a01-secretbase"
+  },
+  {
+    "park_quest_id": "quest-area-a01-29",
+    "step_group_number": 1,
+    "step": 2,
+    "description_lang_id": "la-quest-area-a01-29-1-2",
+    "transition_type": {
+      "name": "PARK_QUEST_STEP_TRANSITION_TYPE_ENDING",
+      "number": 2
+    },
+    "asset_id": "facility-a01-secretbase",
+    "rewards": [
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_PLAYER_EXP",
+          "number": 13
+        },
+        "quantity": "1000"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini_game_reward_up_stamina_recover",
+        "quantity": "5"
+      },
+      {
+        "resource_type": {
+          "name": "RESOURCE_TYPE_ITEM",
+          "number": 3
+        },
+        "resource_id": "item-mini-game-chase-coin",
+        "quantity": "1000"
+      }
+    ]
+  },
+  {
     "park_quest_id": "quest-area-a02-01",
     "step_group_number": 1,
     "step": 1,

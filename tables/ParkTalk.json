@@ -908,6 +908,7 @@
     "simple_adv_character_id": "chr-00006",
     "number": 1,
     "simple_adv_text_lang_id": "la-park_talk-a01-evening-chat-7-00006",
+    "simple_adv_motion_asset_id": "mot_define_general_chr_drs_phone-hold01_{personality_type}_lp_bdy00",
     "is_balloon": true,
     "prop_asset_id": "mdl_chr_prp_00000-smartphone-0000-00_smartphone"
   },
@@ -9652,6 +9653,34 @@
     "simple_adv_text_lang_id": "la-park_talk-area-a01-28-1-3-7",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_glad00_{personality_type}_in_bdy00",
     "character_voice_id": "cv-quest-area-a01-28-1-3-7-04003"
+  },
+  {
+    "group_id": "park_talk-area-a01-29-1-1",
+    "number": 1,
+    "adv_asset_id": "adv_area_01_01_29-01",
+    "after_time_point": 31
+  },
+  {
+    "group_id": "park_talk-area-a01-29-1-2",
+    "simple_adv_character_id": "chr-00037",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-area-a01-29-1-2-chr-00037",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00037_mg-combo-card-start-01"
+  },
+  {
+    "group_id": "park_talk-area-a01-29-1-2",
+    "simple_adv_character_id": "chr-00039",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-area-a01-29-1-2-chr-00039",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00039_login-bonus-02"
+  },
+  {
+    "group_id": "park_talk-area-a01-29-1-2-after",
+    "number": 1,
+    "adv_asset_id": "adv_area_01_01_29-02",
+    "after_time_point": 1
   },
   {
     "group_id": "park_talk-area-a02-01-1-1",
@@ -20498,6 +20527,7 @@
     "simple_adv_character_id": "chr-00001",
     "number": 4,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-1-00001-4",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_dance00_typ000",
     "character_voice_id": "cv-talk-react_chr-00001_glad-humming-01"
   },
   {
@@ -20631,8 +20661,7 @@
     "number": 2,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-13-00015-2",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_glad02_{personality_type}_in_bdy00",
-    "character_voice_id": "cv-talk-react_chr-00001_shock-comical-02",
-    "se_asset_id": "se_adv_pop-01"
+    "character_voice_id": "cv-talk-react_chr-00001_shock-comical-02"
   },
   {
     "group_id": "park_talk-multi-a01-house-day-chat-13",
@@ -20648,8 +20677,7 @@
     "number": 1,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-13-00015-1",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_yes00_{personality_type}_in_upb00",
-    "character_voice_id": "cv-talk-react_chr-00015_sad-small-01",
-    "se_asset_id": "se_adv_sparkle-01"
+    "character_voice_id": "cv-talk-react_chr-00015_sad-small-01"
   },
   {
     "group_id": "park_talk-multi-a01-house-day-chat-13",
@@ -20657,8 +20685,7 @@
     "number": 3,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-13-00015-3",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_happy00_{personality_type}_in_bdy00",
-    "character_voice_id": "cv-talk-react_chr-00015_glad-small-02",
-    "se_asset_id": "se_adv_blunder-01"
+    "character_voice_id": "cv-talk-react_chr-00015_glad-small-02"
   },
   {
     "group_id": "park_talk-multi-a01-house-day-chat-14",
@@ -20775,8 +20802,7 @@
     "number": 1,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-17-00015-1",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_happy00_{personality_type}_in_bdy00",
-    "character_voice_id": "cv-talk-react_chr-00015_address-normal-02",
-    "se_asset_id": "se_adv_ding-01"
+    "character_voice_id": "cv-talk-react_chr-00015_address-normal-02"
   },
   {
     "group_id": "park_talk-multi-a01-house-day-chat-17",
@@ -21306,8 +21332,7 @@
     "number": 3,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-house-day-chat-9-00013-3",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_come00_{personality_type}_in_bdy00",
-    "character_voice_id": "cv-talk-react_chr-00013_enjoy-big-01",
-    "se_asset_id": "se_adv_pop-01"
+    "character_voice_id": "cv-talk-react_chr-00013_enjoy-big-01"
   },
   {
     "group_id": "park_talk-multi-a01-house-day-chat-9",
@@ -31787,6 +31812,7 @@
     "simple_adv_character_id": "chr-00026",
     "number": 3,
     "simple_adv_text_lang_id": "la-park_talk-multi-a01-station-day-chat-23-00026-3",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_dance00_typ000",
     "character_voice_id": "cv-talk-react_chr-00026_question-normal-02"
   },
   {
@@ -33449,6 +33475,102 @@
     "simple_adv_text_lang_id": "la-park_talk-perm-a01-candystore-chr-06005",
     "simple_adv_motion_asset_id": "mot_define_general_chr_drs_wavehands00_{personality_type}_in_bdy00",
     "character_voice_id": "cv-perm-a01-candystore-06005"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00010",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00010",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00010_mg-combo-card-start-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00014",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00014",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00014_login-bonus-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00026",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00026",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00026_short-high-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00035",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00035",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00035_login-bonus-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00036",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00036",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00036_mg-circuit-dash-02"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00037",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00037",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00037_mg-combo-card-start-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-00039",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-00039",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-00039_login-bonus-02"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-03003",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-03003",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-03003_live-deck-in"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-03006",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-03006",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-03006_live-deck-in"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-04001",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-04001",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-04001_mg-cooking-greeting-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-04014",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-04014",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-04014_mg-circuit-dash-01"
+  },
+  {
+    "group_id": "park_talk-perm-a01-chase",
+    "simple_adv_character_id": "chr-06005",
+    "number": 1,
+    "simple_adv_text_lang_id": "la-park_talk-perm-a01-chase-chr-06005",
+    "simple_adv_motion_asset_id": "mot_sequence_general_chr_drs_wavehands00_{personality_type}",
+    "character_voice_id": "cv-sys_chr-06005_mg-circuit-dash-01"
   },
   {
     "group_id": "park_talk-perm-a01-exchangebooth",

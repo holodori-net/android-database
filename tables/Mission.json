@@ -23576,6 +23576,78 @@
     "order": 50
   },
   {
+    "id": "mission-achievement-common-increment_chase_mischief_team_key_use_count",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "description_lang_id": "la-mission-achievement-common-increment_chase_mischief_team_key_use_count-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_KEY_USE_COUNT",
+      "number": 59
+    },
+    "order": 40
+  },
+  {
+    "id": "mission-achievement-common-increment_chase_mischief_team_laser_gimmick_release_count",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "description_lang_id": "la-mission-achievement-common-increment_chase_mischief_team_laser_gimmick_release_count-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_LASER_GIMMICK_RELEASE_COUNT",
+      "number": 66
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-achievement-common-increment_chase_mischief_team_restrained_count",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "name_lang_id": "la-mission-achievement-common-increment_chase_mischief_team_restrained_count-name",
+    "unprogressed_name_lang_id": "la-mission-achievement-unprogressed-name",
+    "description_lang_id": "la-mission-achievement-common-increment_chase_mischief_team_restrained_count-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_RESTRAINED_COUNT",
+      "number": 65
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-achievement-common-increment_chase_patrol_team_restraint_count",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "description_lang_id": "la-mission-achievement-common-increment_chase_patrol_team_restraint_count-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_PATROL_TEAM_RESTRAINT_COUNT",
+      "number": 58
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-achievement-common-increment_chase_win_count",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "description_lang_id": "la-mission-achievement-common-increment_chase_win_count-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_WIN_COUNT",
+      "number": 57
+    },
+    "order": 20
+  },
+  {
     "id": "mission-achievement-common-increment_circuit_crash_count-korone",
     "achievement_group_id": "achievement_grp-minigame_circuit",
     "name_lang_id": "la-mission-achievement-common-increment_circuit_crash_count-korone-name",
@@ -24119,6 +24191,28 @@
       "name": "MISSION_TYPE_INCREMENT_LOGIN_COUNT",
       "number": 4
     },
+    "order": 10
+  },
+  {
+    "id": "mission-achievement-common-increment_mini_game_play_count-chase",
+    "achievement_group_id": "achievement_grp-minigame_chase",
+    "description_lang_id": "la-mission-achievement-common-increment_mini_game_play_count-chase-description",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_ACHIEVEMENT",
+      "number": 4
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "target_ids1": [
+      "CHASE"
+    ],
+    "navigation_transition_type": {
+      "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
+      "number": 703
+    },
+    "navigation_transition_id": "CHASE",
     "order": 10
   },
   {
@@ -25055,6 +25149,155 @@
     "order": 80
   },
   {
+    "id": "mission-event_mission-chase_celebration-260828-increment_chase_mischief_team_key_use_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_chase_mischief_team_key_use_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_KEY_USE_COUNT",
+      "number": 59
+    },
+    "order": 4
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_chase_patrol_team_restraint_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_chase_patrol_team_restraint_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_PATROL_TEAM_RESTRAINT_COUNT",
+      "number": 58
+    },
+    "order": 3
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_chase_win_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_chase_win_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_WIN_COUNT",
+      "number": 57
+    },
+    "order": 2
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_live_play_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 5
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_mini_game_play_count-chase",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_mini_game_play_count-chase",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "target_ids1": [
+      "CHASE"
+    ],
+    "order": 1
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_mini_game_stamina_consumption",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_mini_game_stamina_consumption",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_STAMINA_CONSUMPTION",
+      "number": 27
+    },
+    "order": 2
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_mission_clear_count-event_normal-mission_grp-chase_celebration-260828",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_mission_clear_count-event_normal-mission_grp-chase_celebration-260828",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MISSION_CLEAR_COUNT",
+      "number": 14
+    },
+    "target_ids2": [
+      "EVENT_NORMAL"
+    ],
+    "target_ids3": [
+      "mission_grp-chase_celebration-260828"
+    ],
+    "order": 1
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_multi_live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 6
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_park_present_receive_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_park_present_receive_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_PRESENT_RECEIVE_COUNT",
+      "number": 18
+    },
+    "order": 7
+  },
+  {
+    "id": "mission-event_mission-chase_celebration-260828-increment_work_finish_count",
+    "mission_group_id": "mission_grp-chase_celebration-260828",
+    "name_lang_id": "la-mission-event_mission-chase_celebration-260828-increment_work_finish_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_FINISH_COUNT",
+      "number": 23
+    },
+    "order": 8
+  },
+  {
     "id": "mission-event_mission-training_support-260816-absolute_character_get_count",
     "mission_group_id": "mission_grp-training_support-260816",
     "name_lang_id": "la-mission-event_mission-training_support-260816-absolute_character_get_count",
@@ -25467,6 +25710,86 @@
     },
     "target_ids1": [
       "marathon_event-normal-002-chapter-01"
+    ],
+    "order": 3
+  },
+  {
+    "id": "mission-marathon_event-normal-003-chapter-01-daily-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-003-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 5
+  },
+  {
+    "id": "mission-marathon_event-normal-003-chapter-01-daily-live_stamina_consumption",
+    "mission_group_id": "mission_grp-marathon_event-normal-003-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_stamina_consumption",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+      "number": 26
+    },
+    "order": 4
+  },
+  {
+    "id": "mission-marathon_event-normal-003-chapter-01-live_clear_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-003-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_clear_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_CLEAR_COUNT",
+      "number": 6
+    },
+    "target_ids3": [
+      "m0342",
+      "m0338",
+      "m0339",
+      "m0340",
+      "m0341"
+    ],
+    "order": 1
+  },
+  {
+    "id": "mission-marathon_event-normal-003-chapter-01-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-003-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 2
+  },
+  {
+    "id": "mission-marathon_event-normal-003-chapter-01-marathon_score_quantity",
+    "mission_group_id": "mission_grp-marathon_event-normal-003-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-marathon_score_quantity",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_MARATHON_SCORE",
+      "number": 1047
+    },
+    "target_ids1": [
+      "marathon_event-normal-003-chapter-01"
     ],
     "order": 3
   },
@@ -26065,6 +26388,407 @@
     "id": "mission-mission_pass-0001-weekly-increment_work_start_count",
     "mission_group_id": "mission_grp-mission_pass-0001-weekly",
     "name_lang_id": "la-mission-mission_pass-0001-weekly-increment_work_start_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_START_COUNT",
+      "number": 22
+    },
+    "order": 90
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_card_level_up_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_card_level_up_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CARD_LEVEL_UP_COUNT",
+      "number": 1
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_drop_item_get_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_drop_item_get_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_DROP_ITEM_GET_COUNT",
+      "number": 17
+    },
+    "order": 80
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_mini_game_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_multi_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_park_present_receive_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_park_present_receive_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_PRESENT_RECEIVE_COUNT",
+      "number": 18
+    },
+    "order": 70
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_park_quest_clear_count-daily",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_park_quest_clear_count-daily-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_QUEST_CLEAR_COUNT",
+      "number": 63
+    },
+    "target_ids3": [
+      "DAILY"
+    ],
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-260901-daily-increment_work_start_count",
+    "mission_group_id": "mission_grp-missionpass-260901-daily",
+    "name_lang_id": "la-mission-missionpass-260901-daily-increment_work_start_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_START_COUNT",
+      "number": 22
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a01-facility-a01-exchangebooth",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a01-facility-a01-exchangebooth-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_FACILITY_LEVEL_UP_COUNT",
+      "number": 1025
+    },
+    "target_ids1": [
+      "area_group-a01"
+    ],
+    "target_ids2": [
+      "facility-a01-exchangebooth"
+    ],
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a01-facility-a01-station",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a01-facility-a01-station-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_FACILITY_LEVEL_UP_COUNT",
+      "number": 1025
+    },
+    "target_ids1": [
+      "area_group-a01"
+    ],
+    "target_ids2": [
+      "facility-a01-station"
+    ],
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a02-facility-a02-station",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-absolute_facility_level_up_count-area_group-a02-facility-a02-station-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_FACILITY_LEVEL_UP_COUNT",
+      "number": 1025
+    },
+    "target_ids1": [
+      "area_group-a02"
+    ],
+    "target_ids2": [
+      "facility-a02-station"
+    ],
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-260901-season-absolute_live_clear_music_count",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-absolute_live_clear_music_count-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_LIVE_CLEAR_MUSIC_COUNT",
+      "number": 1014
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-260901-season-increment_chase_mischief_team_key_use_count",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-increment_chase_mischief_team_key_use_count-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_KEY_USE_COUNT",
+      "number": 59
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-260901-season-increment_chase_patrol_team_restraint_count",
+    "mission_group_id": "mission_grp-missionpass-260901-season",
+    "name_lang_id": "la-mission-missionpass-260901-season-increment_chase_patrol_team_restraint_count-name",
+    "progress_condition_group_id": "cd-missionpass-260901",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_PATROL_TEAM_RESTRAINT_COUNT",
+      "number": 58
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_card_level_limit_break_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_card_level_limit_break_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CARD_LEVEL_LIMIT_BREAK_COUNT",
+      "number": 2
+    },
+    "order": 70
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_drop_item_get_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_drop_item_get_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_DROP_ITEM_GET_COUNT",
+      "number": 17
+    },
+    "order": 110
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_EXCHANGE_PURCHASE_COUNT",
+      "number": 28
+    },
+    "target_ids1": [
+      "exchange_booth-facility-a01-exchangebooth"
+    ],
+    "order": 100
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_live_stamina_consumption",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_live_stamina_consumption-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+      "number": 26
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_mini_game_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_mini_game_stamina_consumption",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_mini_game_stamina_consumption-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_STAMINA_CONSUMPTION",
+      "number": 27
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_multi_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_music_creative_chart_live_clear_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_music_creative_chart_live_clear_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MUSIC_CREATIVE_CHART_LIVE_CLEAR_COUNT",
+      "number": 20
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_skill_tree_release_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_skill_tree_release_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_SKILL_TREE_RELEASE_COUNT",
+      "number": 62
+    },
+    "order": 80
+  },
+  {
+    "id": "mission-missionpass-260901-weekly-increment_work_start_count",
+    "mission_group_id": "mission_grp-missionpass-260901-weekly",
+    "name_lang_id": "la-mission-missionpass-260901-weekly-increment_work_start_count-name",
     "progress_condition_group_id": "cd-always-open",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
     "category_type": {

@@ -531,17 +531,19 @@
     "transition_type": {
       "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
       "number": 703
-    }
+    },
+    "transition_id": "CHASE"
   },
   {
     "mission_type": {
-      "name": "MISSION_TYPE_INCREMENT_CHASE_PATROL_TEAM_RESTRICT_COUNT",
+      "name": "MISSION_TYPE_INCREMENT_CHASE_PATROL_TEAM_RESTRAINT_COUNT",
       "number": 58
     },
     "transition_type": {
       "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
       "number": 703
-    }
+    },
+    "transition_id": "CHASE"
   },
   {
     "mission_type": {
@@ -551,7 +553,8 @@
     "transition_type": {
       "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
       "number": 703
-    }
+    },
+    "transition_id": "CHASE"
   },
   {
     "mission_type": {
@@ -584,6 +587,28 @@
       "name": "MISSION_TYPE_INCREMENT_PARK_MISSION_ACTION_COUNT",
       "number": 64
     }
+  },
+  {
+    "mission_type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_RESTRAINED_COUNT",
+      "number": 65
+    },
+    "transition_type": {
+      "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
+      "number": 703
+    },
+    "transition_id": "CHASE"
+  },
+  {
+    "mission_type": {
+      "name": "MISSION_TYPE_INCREMENT_CHASE_MISCHIEF_TEAM_LASER_GIMMICK_RELEASE_COUNT",
+      "number": 66
+    },
+    "transition_type": {
+      "name": "TRANSITION_TYPE_PARK_MINI_GAME_LIST",
+      "number": 703
+    },
+    "transition_id": "CHASE"
   },
   {
     "mission_type": {

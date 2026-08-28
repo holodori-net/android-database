@@ -399,6 +399,19 @@
   },
   {
     "type": {
+      "name": "TUTORIAL_TYPE_CHASE",
+      "number": 1005
+    },
+    "step": 1,
+    "unlock_condition_group_id": "cd-perm-a01-chase",
+    "navigation_type": {
+      "name": "TUTORIAL_NAVIGATION_TYPE_TIPS",
+      "number": 2
+    },
+    "tips_id": "tips-chase"
+  },
+  {
+    "type": {
       "name": "TUTORIAL_TYPE_MINI_GAME_CONVERT_REWARD_UP_STAMINA_AREA02_BET_COIN",
       "number": 1101
     },
@@ -564,6 +577,18 @@
       "number": 2
     },
     "tips_id": "tips-combo-card-game-quest"
+  },
+  {
+    "type": {
+      "name": "TUTORIAL_TYPE_PARK_QUEST_CHASE",
+      "number": 2106
+    },
+    "step": 1,
+    "navigation_type": {
+      "name": "TUTORIAL_NAVIGATION_TYPE_TIPS",
+      "number": 2
+    },
+    "tips_id": "tips-chase-quest"
   },
   {
     "type": {

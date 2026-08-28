@@ -8,6 +8,10 @@
     "text": "NORMALモード&エリアクエスト｢お散歩&ご飯でリフレッシュ♪｣をクリアすると解放できます"
   },
   {
+    "id": "la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock",
+    "text": "10月以降毎月リセット"
+  },
+  {
     "id": "la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup",
     "text": "メインクエスト｢爆走！メガサーキット！｣をクリアすると解放できます"
   },
@@ -66,6 +70,10 @@
   {
     "id": "la-cd-marathon_event",
     "text": "メインクエスト 1章4話クリアで解放"
+  },
+  {
+    "id": "la-cd-perm-a01-chase",
+    "text": "くらやみチェイス"
   },
   {
     "id": "la-cd-player_level-10",
@@ -170,6 +178,14 @@
   {
     "id": "la-cd-quest-area-a01-28-unlock-description",
     "text": "クエストやライブをプレイしよう"
+  },
+  {
+    "id": "la-cd-quest-area-a01-29",
+    "text": "ハーモニーガーデンのメインクエストEP24をクリアで解放"
+  },
+  {
+    "id": "la-cd-quest-area-a01-29-description",
+    "text": "ハーモニーガーデンのメインクエストEP24をクリアで解放できます"
   },
   {
     "id": "la-cd-quest-area-a02-08-unlock",
@@ -286,6 +302,10 @@
   {
     "id": "la-locktestdesc-cd-quest-area-a01-03",
     "text": "メインクエストを進めることで解放できます"
+  },
+  {
+    "id": "la-music_lock_description-m0301",
+    "text": "解放条件：メインクエスト2章クリア"
   },
   {
     "id": "la-quest-main-w1-01-03-unlock-description",

@@ -91,6 +91,19 @@
     "condition_group_id": "cd-cook-unlock_score_attack"
   },
   {
+    "id": "instant_tips-exchange_booth-facility-a01-exchangebooth-facility_item",
+    "type": {
+      "name": "INSTANT_TIPS_TYPE_TEXT",
+      "number": 2
+    },
+    "display_scene_type": {
+      "name": "INSTANT_TIPS_DISPLAY_SCENE_TYPE_PARK_TOP",
+      "number": 1
+    },
+    "text_lang_id": "la-instant_tips-exchange_booth-facility-a01-exchangebooth-facility_item",
+    "condition_group_id": "cd-quest_clear-quest-area-a01-29"
+  },
+  {
     "id": "instant_tips-jump_rope-normal",
     "type": {
       "name": "INSTANT_TIPS_TYPE_TEXT",

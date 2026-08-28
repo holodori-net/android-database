@@ -160,5 +160,14 @@
     "color": "28C3FF",
     "name_lang_id": "la-item_type_detail-other",
     "icon_asset_id": "other"
+  },
+  {
+    "type": {
+      "name": "ITEM_TYPE_MARATHON_EVENT_BADGE",
+      "number": 1000
+    },
+    "color": "28C3FF",
+    "name_lang_id": "la-item_type_detail-marathon_event_badge",
+    "icon_asset_id": "other"
   }
 ]

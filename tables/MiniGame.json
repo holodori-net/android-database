@@ -111,5 +111,33 @@
     "mini_game_top_tips_id": "tips-game_screen-combo-card-game",
     "multi_game_top_tips_id": "tips-game_screen-combo-card-game",
     "order": 4
+  },
+  {
+    "type": {
+      "name": "MINI_GAME_TYPE_CHASE",
+      "number": 5
+    },
+    "name_lang_id": "la-mini_game-chase-name",
+    "description_lang_id": "la-mini_game-chase-description",
+    "title_asset_id": "chase",
+    "list_asset_id": "chase",
+    "park_action_type": {
+      "name": "PARK_ACTION_TYPE_MULTI_GAME_MINI_GAME",
+      "number": 4000
+    },
+    "consumption_type": {
+      "name": "MINI_GAME_CONSUMPTION_TYPE_REWARD_UP_STAMINA",
+      "number": 1
+    },
+    "character_display_type": {
+      "name": "MINI_GAME_CHARACTER_DISPLAY_TYPE_DISPLAY_3_D",
+      "number": 2
+    },
+    "is_multi_game": true,
+    "ranking_view_description_lang_id": "la-mini_game-chase_game-ranking_view_description_lang_id",
+    "ranking_score_type_lang_id": "la-mini_game-chase-ranking_score_type_lang_id",
+    "mini_game_top_tips_id": "tips-game_screen-chase",
+    "multi_game_top_tips_id": "tips-game_screen-chase",
+    "order": 5
   }
 ]

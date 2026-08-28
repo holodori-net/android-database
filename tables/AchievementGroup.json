@@ -694,6 +694,20 @@
     "order": 40
   },
   {
+    "id": "achievement_grp-minigame_chase",
+    "achievement_category_type": {
+      "name": "ACHIEVEMENT_CATEGORY_TYPE_MINI_GAME",
+      "number": 3
+    },
+    "name_lang_id": "la-achievement_grp-minigame_chase",
+    "asset_id": "img_achieve_icon_chase",
+    "mini_game_type": {
+      "name": "MINI_GAME_TYPE_CHASE",
+      "number": 5
+    },
+    "order": 50
+  },
+  {
     "id": "achievement_grp-minigame_circuit",
     "achievement_category_type": {
       "name": "ACHIEVEMENT_CATEGORY_TYPE_MINI_GAME",

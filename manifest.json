@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "masterVersion": "fbca8c670e074558b24708bf163fff446a614f709afa9d1784395a15444121b0",
+  "masterVersion": "ecafc5026910aa691822a154f926ed55d83bd6613c4f27ca0591692e2f4700e1",
   "languages": [
     "jpn",
     "eng",
@@ -12,7 +12,7 @@
   "databases": {
     "packs": 993,
     "tables": 993,
-    "rows": 440132
+    "rows": 440139
   },
   "files": [
     {
@@ -229,7 +229,7 @@
       "packType": "Cheat",
       "table": "Cheat",
       "path": "tables/Cheat.json",
-      "rows": 52
+      "rows": 59
     },
     {
       "packType": "Circuit",

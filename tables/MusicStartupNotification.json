@@ -974,6 +974,17 @@
     "order": 738893640
   },
   {
+    "id": "music_startup_notification-m0726",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
+      "number": 1
+    },
+    "music_id": "m0726",
+    "start_time": "1796126400000",
+    "end_time": "1797451199000",
+    "order": 738799652
+  },
+  {
     "id": "music_startup_notification_mv-m0068",
     "type": {
       "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC_MV",

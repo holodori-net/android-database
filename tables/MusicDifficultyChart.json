@@ -9760,6 +9760,46 @@
     "score_coefficient_permyriad_multiply": 10000
   },
   {
+    "music_id": "m0726",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 219,
+    "max_combo_count_reward_threshold": 200,
+    "score_coefficient_permyriad_multiply": 11000
+  },
+  {
+    "music_id": "m0726",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 363,
+    "max_combo_count_reward_threshold": 300,
+    "score_coefficient_permyriad_multiply": 11000
+  },
+  {
+    "music_id": "m0726",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 654,
+    "max_combo_count_reward_threshold": 500,
+    "score_coefficient_permyriad_multiply": 11000
+  },
+  {
+    "music_id": "m0726",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 919,
+    "max_combo_count_reward_threshold": 750,
+    "score_coefficient_permyriad_multiply": 11000
+  },
+  {
     "music_id": "m9999",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",

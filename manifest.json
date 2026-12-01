@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "masterVersion": "2df01217d6e251ff602ae1ed3c1cda5b2bba78359084548ab964ec5ee4f82f85",
+  "masterVersion": "189cd716231d2725cf148a8777a78f9a77aed4267c11dee06331048771e207d0",
   "languages": [
     "jpn",
     "eng",
@@ -12,7 +12,7 @@
   "databases": {
     "packs": 1024,
     "tables": 1024,
-    "rows": 551480
+    "rows": 551558
   },
   "files": [
     {
@@ -3511,37 +3511,37 @@
       "packType": "LangMusic_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusic_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusic_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusic_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusic_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusic_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMusic.json",
-      "rows": 2507
+      "rows": 2517
     },
     {
       "packType": "LangMusicCreativeChartTag_Chs",
@@ -3583,37 +3583,37 @@
       "packType": "LangMusicMv_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMv_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMv_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMv_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMv_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMv_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMusicMv.json",
-      "rows": 191
+      "rows": 192
     },
     {
       "packType": "LangMusicMvCategory_Chs",
@@ -5473,7 +5473,7 @@
       "packType": "Music",
       "table": "Music",
       "path": "tables/Music.json",
-      "rows": 245
+      "rows": 246
     },
     {
       "packType": "MusicCreativeChartTag",
@@ -5485,13 +5485,13 @@
       "packType": "MusicDifficulty",
       "table": "MusicDifficulty",
       "path": "tables/MusicDifficulty.json",
-      "rows": 980
+      "rows": 984
     },
     {
       "packType": "MusicDifficultyChart",
       "table": "MusicDifficultyChart",
       "path": "tables/MusicDifficultyChart.json",
-      "rows": 980
+      "rows": 984
     },
     {
       "packType": "MusicDifficultyConfiguration",
@@ -5509,7 +5509,7 @@
       "packType": "MusicMv",
       "table": "MusicMv",
       "path": "tables/MusicMv.json",
-      "rows": 362
+      "rows": 364
     },
     {
       "packType": "MusicMvCategory",
@@ -5521,7 +5521,7 @@
       "packType": "MusicStartupNotification",
       "table": "MusicStartupNotification",
       "path": "tables/MusicStartupNotification.json",
-      "rows": 99
+      "rows": 100
     },
     {
       "packType": "OctoSetting",

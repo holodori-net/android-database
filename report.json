@@ -4,8 +4,8 @@
   "state": "completed",
   "masterVersion": "98c733bd600f31ff29c85939f9d3515879b2c4255f22b533e9075d58f8477bdc",
   "app": {
-    "versionName": "1.3.0",
-    "versionCode": 1794558081
+    "versionName": "1.3.1",
+    "versionCode": 1795686214
   },
   "languages": [
     "jpn",
@@ -21,7 +21,7 @@
   },
   "inputs": {
     "sourceRevision": "f2813786fffa64e685431932aaa5fcef226b6583",
-    "contractRevision": "f806c25702c4b45b6f297cd621d159cfdaa6f6de"
+    "contractRevision": "571bde69d60210e76ca723ecdcf326f2fdd96a1b"
   },
   "source": {
     "packs": 1024,
@@ -36,7 +36,7 @@
       "logicalTables": 394,
       "rows": 551558,
       "bytes": 105857024,
-      "sha256": "5b434f5b61592fe68b9e000ec19b9a50fdbb92e535bfcb31f2fa99d3c7644118",
+      "sha256": "332735f336cf121c2483a6e5fa185ca977ff4d34fc37b98165a6b7f70a867d5c",
       "schema": {
         "parentTables": 394,
         "structuredJsonFields": 93,
@@ -48,5 +48,5 @@
       }
     }
   },
-  "elapsedMs": 322574
+  "elapsedMs": 191838
 }

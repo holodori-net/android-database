@@ -272,6 +272,22 @@
     "gacha_id": "gacha-pickup-normal-261126-free"
   },
   {
+    "id": "gacha_button-gacha-pickup-normal-261206-btn_01-paid_stone-daily",
+    "gacha_id": "gacha-pickup-normal-261206",
+    "reset_interval_type": {
+      "name": "RESET_INTERVAL_TYPE_DAILY",
+      "number": 1
+    }
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-261206-btn_01-stone",
+    "gacha_id": "gacha-pickup-normal-261206"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-261206-btn_10-stone",
+    "gacha_id": "gacha-pickup-normal-261206"
+  },
+  {
     "id": "gacha_button-gacha-pickup-select-260728-btn_01-stone",
     "gacha_id": "gacha-pickup-select-260728"
   },

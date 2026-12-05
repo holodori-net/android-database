@@ -20,6 +20,16 @@
     "order": 726100500
   },
   {
+    "id": "emblem-birthday-chr-00010-261213",
+    "name_lang_id": "la-emblem-birthday-chr-00010-261213",
+    "asset_id": "m_birthday-chr-00010-261213",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 726121300
+  },
+  {
     "id": "emblem-birthday-chr-00014-260820",
     "name_lang_id": "la-emblem-birthday-chr-00014-260820",
     "asset_id": "m_birthday-chr-00014-260820",
@@ -138,6 +148,16 @@
       "number": 2
     },
     "order": 726083000
+  },
+  {
+    "id": "emblem-birthday-chr-03009-261212",
+    "name_lang_id": "la-emblem-birthday-chr-03009-261212",
+    "asset_id": "m_birthday-chr-03009-261212",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 726121200
   },
   {
     "id": "emblem-birthday-chr-04015-261121",
@@ -11612,6 +11632,186 @@
     "order": 226112602
   },
   {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-bronze",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-bronze",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-bronze",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-diamond",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-diamond",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-diamond",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-dream",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-dream",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-dream",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-gold",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-gold",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-gold",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-platinum",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-platinum",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-platinum",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-silver",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0412-silver",
+    "asset_id": "m_event-normal-011-chapter-01-m0412-silver",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120601
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-bronze",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-bronze",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-bronze",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-diamond",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-diamond",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-diamond",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-dream",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-dream",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-dream",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-gold",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-gold",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-gold",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-platinum",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-platinum",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-platinum",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-silver",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0526-silver",
+    "asset_id": "m_event-normal-011-chapter-01-m0526-silver",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120602
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-bronze",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-bronze",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-bronze",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-diamond",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-diamond",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-diamond",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-dream",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-dream",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-dream",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-gold",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-gold",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-gold",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-platinum",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-platinum",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-platinum",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
+    "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-silver",
+    "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-normal-011-chapter-01-m0530-silver",
+    "asset_id": "m_event-normal-011-chapter-01-m0530-silver",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120603
+  },
+  {
     "id": "emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-bronze",
     "name_lang_id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-001-chapter-01-m0334-bronze",
     "asset_id": "m_event-relay-001-chapter-01-m0334-bronze",
@@ -13070,5 +13270,65 @@
       "number": 2
     },
     "order": 226110600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-bronze",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-diamond",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-dream",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-dream",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-dream",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-gold",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-platinum",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-platinum",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-platinum",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
+  },
+  {
+    "id": "emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-silver",
+    "name_lang_id": "la-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-silver",
+    "asset_id": "m_event-emblem-total_music_highest_score_reward-marathon_event-normal-011-chapter-01-silver",
+    "size": {
+      "name": "EMBLEM_SIZE_M",
+      "number": 2
+    },
+    "order": 226120600
   }
 ]

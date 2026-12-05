@@ -28,6 +28,10 @@
     "text": "전원의 전체 파라미터가 50% UP"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "5기생2명의 전체 파라미터가 50% UP"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all.1-description",
     "text": "전원의 스코어 서포트 효과 25%"
   },
@@ -148,12 +152,20 @@
     "text": "자신의 전체 파라미터가 25% UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self.1-description",
+    "text": "자신의 전체 파라미터가 26% UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-320-live_skill_effect_target-self.1-description",
     "text": "자신의 전체 파라미터가 32% UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-330-live_skill_effect_target-self.1-description",
     "text": "자신의 전체 파라미터가 33% UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self.1-description",
+    "text": "자신의 전체 파라미터가 35% UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-80-live_skill_effect_target-self.1-description",
@@ -210,6 +222,14 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",
     "text": "ReGLOSS2명의 스코어 서포트 효과 12%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self.1-description",
+    "text": "자신의 스코어 서포트 효과 19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self.1-description",
+    "text": "자신의 스코어 서포트 효과 25%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-40-live_skill_effect_target-attribute-attribute_1-3.1-description",

@@ -28,6 +28,10 @@
     "text": "全體成員的全能力提升50%"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "2名5期生的全能力提升50%"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all.1-description",
     "text": "全體成員的分數加成效果25%"
   },
@@ -148,12 +152,20 @@
     "text": "自己的全能力提升25%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self.1-description",
+    "text": "自己的全能力提升26%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-320-live_skill_effect_target-self.1-description",
     "text": "自己的全能力提升32%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-330-live_skill_effect_target-self.1-description",
     "text": "自己的全能力提升33%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self.1-description",
+    "text": "自己的全能力提升35%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-80-live_skill_effect_target-self.1-description",
@@ -210,6 +222,14 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",
     "text": "2名ReGLOSS的分數加成效果12%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self.1-description",
+    "text": "自己的分數加成效果19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self.1-description",
+    "text": "自己的分數加成效果25%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-40-live_skill_effect_target-attribute-attribute_1-3.1-description",

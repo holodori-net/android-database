@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "success": true,
   "state": "completed",
-  "masterVersion": "98c733bd600f31ff29c85939f9d3515879b2c4255f22b533e9075d58f8477bdc",
+  "masterVersion": "e3c663d672b9f9f8eeb87eec60115f4ce37bc4de43ff405fcd1557242395dd54",
   "app": {
     "versionName": "1.3.1",
     "versionCode": 1795686214
@@ -25,18 +25,18 @@
   },
   "source": {
     "packs": 1024,
-    "bytes": 135917568
+    "bytes": 136298496
   },
   "outputs": {
     "packs": 1024,
     "tables": 1024,
-    "rows": 551558,
+    "rows": 553029,
     "masterSqlite": {
       "path": "master.sqlite",
       "logicalTables": 394,
-      "rows": 551558,
-      "bytes": 105857024,
-      "sha256": "332735f336cf121c2483a6e5fa185ca977ff4d34fc37b98165a6b7f70a867d5c",
+      "rows": 553029,
+      "bytes": 106147840,
+      "sha256": "f48e991b470e10b8d48bd285f0c1608af38b8c3bc007a0738dd1a427a4e708e0",
       "schema": {
         "parentTables": 394,
         "structuredJsonFields": 93,
@@ -48,5 +48,5 @@
       }
     }
   },
-  "elapsedMs": 191838
+  "elapsedMs": 306588
 }

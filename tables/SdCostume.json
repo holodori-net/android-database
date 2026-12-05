@@ -1517,6 +1517,17 @@
     "order": 26102001
   },
   {
+    "id": "sdcos-00030-uniq-0125-00",
+    "character_id": "chr-00030",
+    "name_lang_id": "la-sdcos-00030-uniq-0125-00",
+    "hair_asset_id": "uniq-0125-00",
+    "accessory_hair_asset_id": "00030-base-0000-00",
+    "body_asset_id": "uniq-0125-00",
+    "base_thumbnail_asset_id": "default-001",
+    "base_thumbnail_color": "49AAFF",
+    "order": 26122001
+  },
+  {
     "id": "sdcos-00031-cmmn-0000-00",
     "character_id": "chr-00031",
     "name_lang_id": "la-sdcos-00031-cmmn-0000-00",
@@ -1911,6 +1922,17 @@
     "base_thumbnail_asset_id": "default-001",
     "base_thumbnail_color": "FF95C8",
     "order": 26101001
+  },
+  {
+    "id": "sdcos-00037-uniq-0124-00",
+    "character_id": "chr-00037",
+    "name_lang_id": "la-sdcos-00037-uniq-0124-00",
+    "hair_asset_id": "uniq-0124-00",
+    "accessory_hair_asset_id": "00037-base-0000-00",
+    "body_asset_id": "uniq-0124-00",
+    "base_thumbnail_asset_id": "default-001",
+    "base_thumbnail_color": "FF95C8",
+    "order": 26122001
   },
   {
     "id": "sdcos-00038-nrml-0031-00",

@@ -57,6 +57,12 @@
   {
     "id": "effect-filter-category-score-up-effect-up",
     "name_lang_id": "la-effect-filter-category-score-up-effect-up",
+    "live_active_skill_effect_types": [
+      {
+        "name": "LIVE_ACTIVE_SKILL_EFFECT_TYPE_SCORE_UP_EFFECT_UP_PERMIL_UP",
+        "number": 5
+      }
+    ],
     "live_special_skill_effect_types": [
       {
         "name": "LIVE_ACTIVE_SKILL_EFFECT_TYPE_SCORE_UP_EFFECT_UP_PERMIL_UP",

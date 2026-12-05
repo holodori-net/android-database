@@ -9280,6 +9280,126 @@
     "score_coefficient_permyriad_multiply": 10164
   },
   {
+    "music_id": "m0410",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 217,
+    "max_combo_count_reward_threshold": 150,
+    "score_coefficient_permyriad_multiply": 10267
+  },
+  {
+    "music_id": "m0410",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 379,
+    "max_combo_count_reward_threshold": 300,
+    "score_coefficient_permyriad_multiply": 10267
+  },
+  {
+    "music_id": "m0410",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 614,
+    "max_combo_count_reward_threshold": 500,
+    "score_coefficient_permyriad_multiply": 10267
+  },
+  {
+    "music_id": "m0410",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 664,
+    "max_combo_count_reward_threshold": 550,
+    "score_coefficient_permyriad_multiply": 10267
+  },
+  {
+    "music_id": "m0411",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 330,
+    "max_combo_count_reward_threshold": 250,
+    "score_coefficient_permyriad_multiply": 10123
+  },
+  {
+    "music_id": "m0411",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 529,
+    "max_combo_count_reward_threshold": 400,
+    "score_coefficient_permyriad_multiply": 10123
+  },
+  {
+    "music_id": "m0411",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 729,
+    "max_combo_count_reward_threshold": 600,
+    "score_coefficient_permyriad_multiply": 10123
+  },
+  {
+    "music_id": "m0411",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 1213,
+    "max_combo_count_reward_threshold": 950,
+    "score_coefficient_permyriad_multiply": 10123
+  },
+  {
+    "music_id": "m0412",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 324,
+    "max_combo_count_reward_threshold": 250,
+    "score_coefficient_permyriad_multiply": 9727
+  },
+  {
+    "music_id": "m0412",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 456,
+    "max_combo_count_reward_threshold": 350,
+    "score_coefficient_permyriad_multiply": 9727
+  },
+  {
+    "music_id": "m0412",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 662,
+    "max_combo_count_reward_threshold": 550,
+    "score_coefficient_permyriad_multiply": 9727
+  },
+  {
+    "music_id": "m0412",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 991,
+    "max_combo_count_reward_threshold": 800,
+    "score_coefficient_permyriad_multiply": 9727
+  },
+  {
     "music_id": "m0413",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -9480,6 +9600,46 @@
     "score_coefficient_permyriad_multiply": 10000
   },
   {
+    "music_id": "m0526",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 369,
+    "max_combo_count_reward_threshold": 300,
+    "score_coefficient_permyriad_multiply": 10196
+  },
+  {
+    "music_id": "m0526",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 577,
+    "max_combo_count_reward_threshold": 450,
+    "score_coefficient_permyriad_multiply": 10196
+  },
+  {
+    "music_id": "m0526",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 792,
+    "max_combo_count_reward_threshold": 650,
+    "score_coefficient_permyriad_multiply": 10196
+  },
+  {
+    "music_id": "m0526",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 1015,
+    "max_combo_count_reward_threshold": 800,
+    "score_coefficient_permyriad_multiply": 10196
+  },
+  {
     "music_id": "m0527",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",
@@ -9558,6 +9718,46 @@
     "full_combo_note_count": 878,
     "max_combo_count_reward_threshold": 700,
     "score_coefficient_permyriad_multiply": 10000
+  },
+  {
+    "music_id": "m0530",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "full_combo_note_count": 377,
+    "max_combo_count_reward_threshold": 300,
+    "score_coefficient_permyriad_multiply": 10320
+  },
+  {
+    "music_id": "m0530",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "full_combo_note_count": 483,
+    "max_combo_count_reward_threshold": 400,
+    "score_coefficient_permyriad_multiply": 10320
+  },
+  {
+    "music_id": "m0530",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "full_combo_note_count": 960,
+    "max_combo_count_reward_threshold": 750,
+    "score_coefficient_permyriad_multiply": 10320
+  },
+  {
+    "music_id": "m0530",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "full_combo_note_count": 1403,
+    "max_combo_count_reward_threshold": 1100,
+    "score_coefficient_permyriad_multiply": 10320
   },
   {
     "music_id": "m0548",

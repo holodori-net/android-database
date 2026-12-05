@@ -1192,6 +1192,33 @@
     "text": "【Penangkal Gerah Lamy】Mekar 5"
   },
   {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-detail",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Obrolan"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-01",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Mekar 1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-02",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Mekar 2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-03",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Mekar 3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-04",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Mekar 4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-05",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Mekar 5"
+  },
+  {
     "id": "la-name_cv-cmn_chr-00031_00031-5-uniq-0025-00_card-detail",
     "text": "【Irama Nyanyian Suci Nene】 Obrolan"
   },
@@ -1514,6 +1541,33 @@
   {
     "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0086-00_card-potential-05",
     "text": "【Lirikan Misteri Koyori】Mekar 5"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-detail",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Obrolan"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-get"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-01",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Mekar 1"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-02",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Mekar 2"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-03",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Mekar 3"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-04",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Mekar 4"
+  },
+  {
+    "id": "la-name_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-05",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Mekar 5"
   },
   {
     "id": "la-name_cv-cmn_chr-00039_00039-5-uniq-0032-00_card-detail",
@@ -3367,6 +3421,14 @@
     "text": "【Penangkal Gerah Lamy】Live Dimulai "
   },
   {
+    "id": "la-name_cv-live_cmn_chr-00030_00030-5-uniq-0125-00_skill-card",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Skill"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00030_00030-5-uniq-0125-00_start-card",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Live Dimulai "
+  },
+  {
     "id": "la-name_cv-live_cmn_chr-00030_myself-001",
     "text": "Skill SP 1"
   },
@@ -3509,6 +3571,14 @@
   {
     "id": "la-name_cv-live_cmn_chr-00037_00037-5-uniq-0086-00_start-card",
     "text": "【Lirikan Misteri Koyori】Live Dimulai "
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00037_00037-5-uniq-0124-00_skill-card",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Skill"
+  },
+  {
+    "id": "la-name_cv-live_cmn_chr-00037_00037-5-uniq-0124-00_start-card",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Live Dimulai "
   },
   {
     "id": "la-name_cv-live_cmn_chr-00037_myself-001",
@@ -15491,6 +15561,18 @@
     "text": "【Penangkal Gerah Lamy】Skill SP"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00030_00030-5-uniq-0125-00_00030-to-00037",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Lamy&Koyori"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00030_00030-5-uniq-0125-00_00037-to-00030",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Koyori&Lamy"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00030_00030-5-uniq-0125-00_myself",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Skill SP"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00030_00030-to-00001",
     "text": "Lamy&Sora"
   },
@@ -15749,6 +15831,14 @@
   {
     "id": "la-name_cv-live_dial_chr-00030_00037-5-uniq-0086-00_00037-to-00030",
     "text": "【Lirikan Misteri Koyori】Koyori&Lamy"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00030_00037-5-uniq-0124-00_00030-to-00037",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Lamy&Koyori"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00030_00037-5-uniq-0124-00_00037-to-00030",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Koyori&Lamy"
   },
   {
     "id": "la-name_cv-live_dial_chr-00030_00037-to-00030",
@@ -18551,6 +18641,14 @@
     "text": "【Penangkal Gerah Lamy】Koyori&Lamy"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00037_00030-5-uniq-0125-00_00030-to-00037",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Lamy&Koyori"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00037_00030-5-uniq-0125-00_00037-to-00030",
+    "text": "【Pesta Mendebar Gadis Mabuk Cinta Lamy】Koyori&Lamy"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00037_00030-to-00037",
     "text": "Lamy&Koyori"
   },
@@ -18657,6 +18755,18 @@
   {
     "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0086-00_myself",
     "text": "【Lirikan Misteri Koyori】Skill SP"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_00030-to-00037",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Lamy&Koyori"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_00037-to-00030",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Koyori&Lamy"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
+    "text": "【Pesta Memikat si Profesor Cerdik Koyori】Skill SP"
   },
   {
     "id": "la-name_cv-live_dial_chr-00037_00037-to-00001",
@@ -63855,6 +63965,34 @@
     "text": "Eh eh, sebelum mancing main di laut dulu yuk! Kita mancing setelah badan jadi anget! Ayo cepetan!"
   },
   {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-detail",
+    "text": "Selamat datang kembali♡ Duh, nakal banget deh ngebiarin Lamy nungguin seperti ini♡ Gara-gara kamu, sakenya Lamy habisin nih. \n ...Eh? Kenapa kok Lamy di sini? Ini tuh kejutan, tahu! \nTadi sempat mikirin hadiah bersama Koyo, terus Lamy dapat ide! Mungkin kamu bakalan senang kalau lihat Lamy yang jadi hadiahnya! \n...Jadi, gimana? Menurutmu gimana kejutannya? Eh, segitu senengnya? Lamy jadi ikutan senang deh~ \nOke! Kalau gitu, sekali lagi... Tolong terima Lamy♡"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-get",
+    "text": "Walaupun Natal nanti usai, harus tetap baik sama Lamy loh!!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-01",
+    "text": "Hadiah tahun ini adalah... Lamy-chan! Nggak boleh dikembalikan ya."
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-02",
+    "text": "Eh? Nggak kok, nggak mabuk sama sekali♪ Lagi semangat aja, mumpung lagi Natal♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-03",
+    "text": "Mau disuapin cake sama Lamy? Duh, dasar... Ya udah sini♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-04",
+    "text": "Rasanya jadi hangat dan ingin bermalas-malasan deh... Eh, bawa Lamy ke sofa dong."
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00030_00030-5-uniq-0125-00_card-potential-05",
+    "text": "Tahun depan ngerayain Natal bersama Lamy nggak? Beneran? Janji kelingking, ya?"
+  },
+  {
     "id": "la-text_cv-cmn_chr-00031_00031-5-uniq-0025-00_card-detail",
     "text": "Apakah kalian menikmati pertunjukan live Nene?!\nSeberapa lebar senyuman kalian, biar Nene yang cek♪\nHmm, hmm, bagus, semuanya pada tersenyum! Tapi senyuman Nene lebih lebar!\nNene akan kirimkan semangat buat semua yang senyumannya masih kurang ya!\nHabisnya, Nene itu... Apanya hati kalian nih?\nSatu dua... Energy drink! Jadi, ayo lomba sama Nene sekali lagi!\nSetelah lagu berikutnya selesai, yang senyumnya paling lebar menang! Oke, dimulai ya♪"
   },
@@ -64189,6 +64327,34 @@
   {
     "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0086-00_card-potential-05",
     "text": "Akan kuteliti lagi sampai sempurna! Saat itu, naik boat sama Koyo ya♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-detail",
+    "text": "Merry Christmas♪ Hadiah Natalnya adalah... Koyori!! ...Becanda kok♪\nDari dulu Koyo mau coba ngomong gini, \"Hadiah Natalmu adalah aku♡\" gitu! Standar sih, tapi rasanya romantis nggak sih?\nTadi sempat konsultasi sama Lamy-tan terus Koyo yang jadi hadiahnya dibungkus dengan banyak pita! Gimana? Koyo imut nggak?\nEhehe♪ Kalau gitu, ayo kita bersulang♡ Merry Christmas♡"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-get",
+    "text": "Masih belum! Koyo akan membuat semua orang bahagia dengan White Koyorium!"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-01",
+    "text": "Halo, ini Koyo-chan yang dibungkus pakai pita kado tema natal♪ Cocok nggak?"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-02",
+    "text": "Nikmatin juga makan malam spesial dari Koyo, ya♪ Tentu saja Koyo juga sudah siapin mayonesnya buat kamu~"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-03",
+    "text": "Eh, ayo kita foto bareng! Sini, deketan♪ Jangan gugup gitu dong♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-04",
+    "text": "Lho, mukanya kok merah padam gitu? Jangan-jangan kamu mabok Koyo ya? Hehe, canda kok♪"
+  },
+  {
+    "id": "la-text_cv-cmn_chr-00037_00037-5-uniq-0124-00_card-potential-05",
+    "text": "Tahun depan, tahun depannya lagi... Dan seterusnya, selamanya... Rayakan natal bersama Koyo terus, ya♡"
   },
   {
     "id": "la-text_cv-cmn_chr-00039_00039-5-uniq-0032-00_card-detail",
@@ -66091,6 +66257,14 @@
     "text": "Lamy akan pancing hati kalian semuanya♪"
   },
   {
+    "id": "la-text_cv-live_cmn_chr-00030_00030-5-uniq-0125-00_skill-card",
+    "text": "Hadiahkan Lamy cinta dong!!"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00030_00030-5-uniq-0125-00_start-card",
+    "text": "Terima perasaan Lamy dengan baik ya? Please♪"
+  },
+  {
     "id": "la-text_cv-live_cmn_chr-00030_myself-001",
     "text": "Mulai ya~ Ooi! Ooi! Keluarkan suaramu~!"
   },
@@ -66233,6 +66407,14 @@
   {
     "id": "la-text_cv-live_cmn_chr-00037_00037-5-uniq-0086-00_start-card",
     "text": "Jangan terlalu terpesona sama baju renang Koyo sampai lupa nonton Livenya ya♡"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00037_00037-5-uniq-0124-00_skill-card",
+    "text": "Koyo bell, Koyo bell♪"
+  },
+  {
+    "id": "la-text_cv-live_cmn_chr-00037_00037-5-uniq-0124-00_start-card",
+    "text": "Hadiah koyote berwarna pink dari Sinterklas♪"
   },
   {
     "id": "la-text_cv-live_cmn_chr-00037_myself-001",
@@ -78215,6 +78397,18 @@
     "text": "Pokoknya nggak boleh selingkuh! Cinta Lamy yang melebihi laut... Semoga sampai ke semuanya♪"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00030_00030-5-uniq-0125-00_00030-to-00037",
+    "text": "Kamu belum nerima hadiah dari orang lain selain Lamy, kan?!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00030_00030-5-uniq-0125-00_00037-to-00030",
+    "text": "Ya udah deh~ ...Mwah♡"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00030_00030-5-uniq-0125-00_myself",
+    "text": "Walaupun Natal nanti usai, harus tetap baik sama Lamy loh!!"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00030_00030-to-00001",
     "text": "Segala hal dari Sora-senpai gemesin banget!"
   },
@@ -78473,6 +78667,14 @@
   {
     "id": "la-text_cv-live_dial_chr-00030_00037-5-uniq-0086-00_00037-to-00030",
     "text": "Iya betul! Pokoknya perhatiin Koyori dan Lamy terus ya♪"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00030_00037-5-uniq-0124-00_00030-to-00037",
+    "text": "Koyo, apa kamu makan cake juga pakai mayones?"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00030_00037-5-uniq-0124-00_00037-to-00030",
+    "text": "Hmmm... Kalau dipikir-pikir jelas sake sih♡"
   },
   {
     "id": "la-text_cv-live_dial_chr-00030_00037-to-00030",
@@ -81275,6 +81477,14 @@
     "text": "Koyo... Pengen kencan sama Lamy-tan deh♪"
   },
   {
+    "id": "la-text_cv-live_dial_chr-00037_00030-5-uniq-0125-00_00030-to-00037",
+    "text": "A, ahaha... Jelas dong, Lamy-tan."
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00037_00030-5-uniq-0125-00_00037-to-00030",
+    "text": "Rasanya, mau deh dikasih hadiah fan service♪"
+  },
+  {
     "id": "la-text_cv-live_dial_chr-00037_00030-to-00037",
     "text": "Habisnya ada aroma enak♪"
   },
@@ -81381,6 +81591,18 @@
   {
     "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0086-00_myself",
     "text": "Rasa sayang Koyo buat semuanya, semoga bisa sampai... Ke ujung cakrawala!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0124-00_00030-to-00037",
+    "text": "Lamy-tan, Santa stroberi mayones yang Koyo bikin waktu itu enak loh!"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0124-00_00037-to-00030",
+    "text": "Lamy-tan ada ingin sesuatu nggak?"
+  },
+  {
+    "id": "la-text_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
+    "text": "Masih belum! Koyo akan membuat semua orang bahagia dengan White Koyorium!"
   },
   {
     "id": "la-text_cv-live_dial_chr-00037_00037-to-00001",

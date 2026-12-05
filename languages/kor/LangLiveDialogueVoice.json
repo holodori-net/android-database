@@ -84,6 +84,10 @@
     "text": "【열기를 진정시키는 힐링 한 입 라미】SP 스킬"
   },
   {
+    "id": "la-name_cv-live_dial_chr-00030_00030-5-uniq-0125-00_myself",
+    "text": "【살짝 취한 아가씨와 두근두근 파티 라미】SP 스킬"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00031_00031-5-uniq-0105-00_myself",
     "text": "【비타민 컬러 낙엽 샤워 네네】SP 스킬"
   },
@@ -106,6 +110,10 @@
   {
     "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0086-00_myself",
     "text": "【뒤돌아본 순간의 aventure 코요리】SP 스킬"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
+    "text": "【책략가 박사와 홀딱 반한 파티 코요리】SP 스킬"
   },
   {
     "id": "la-name_cv-live_dial_chr-03001_03001-5-uniq-0114-00_myself",
@@ -1188,6 +1196,14 @@
     "text": "【열기를 진정시키는 힐링 한 입 라미】리리카&라미"
   },
   {
+    "id": "la-name_live_dial_voice_card_00030-5-uniq-0125-00_00030-to-00037",
+    "text": "【살짝 취한 아가씨와 두근두근 파티 라미】라미&코요리"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00030-5-uniq-0125-00_00037-to-00030",
+    "text": "【살짝 취한 아가씨와 두근두근 파티 라미】코요리&라미"
+  },
+  {
     "id": "la-name_live_dial_voice_card_00031-5-uniq-0025-00_00031-to-00030",
     "text": "【같이 노래하자! 이노센트 리듬 네네】네네&라미"
   },
@@ -1490,6 +1506,14 @@
   {
     "id": "la-name_live_dial_voice_card_00037-5-uniq-0086-00_06003-to-00037",
     "text": "【뒤돌아본 순간의 aventure 코요리】리리카&코요리"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00037-5-uniq-0124-00_00030-to-00037",
+    "text": "【책략가 박사와 홀딱 반한 파티 코요리】라미&코요리"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00037-5-uniq-0124-00_00037-to-00030",
+    "text": "【책략가 박사와 홀딱 반한 파티 코요리】코요리&라미"
   },
   {
     "id": "la-name_live_dial_voice_card_00039-5-uniq-0032-00_00039-to-00035",

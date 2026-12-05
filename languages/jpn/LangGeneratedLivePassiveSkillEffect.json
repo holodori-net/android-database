@@ -28,6 +28,10 @@
     "text": "全員の全パラメータが50%UP"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-all_parameter_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "5期生2人の全パラメータが50%UP"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-all.1-description",
     "text": "全員のスコアサポート効果25%"
   },
@@ -148,12 +152,20 @@
     "text": "自身の全パラメータが25%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-260-live_skill_effect_target-self.1-description",
+    "text": "自身の全パラメータが26%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-320-live_skill_effect_target-self.1-description",
     "text": "自身の全パラメータが32%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-330-live_skill_effect_target-self.1-description",
     "text": "自身の全パラメータが33%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-350-live_skill_effect_target-self.1-description",
+    "text": "自身の全パラメータが35%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-all_parameter_up_permil_up-80-live_skill_effect_target-self.1-description",
@@ -210,6 +222,14 @@
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-120-live_skill_effect_target-character_grouping-grp-regloss-2.1-description",
     "text": "ReGLOSS2人のスコアサポート効果12%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self.1-description",
+    "text": "自身のスコアサポート効果19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self.1-description",
+    "text": "自身のスコアサポート効果25%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-40-live_skill_effect_target-attribute-attribute_1-3.1-description",

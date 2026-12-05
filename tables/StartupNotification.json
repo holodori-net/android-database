@@ -640,5 +640,20 @@
       "name": "STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER",
       "number": 2
     }
+  },
+  {
+    "id": "startup_notification-gacha-pickup-261206",
+    "type": {
+      "name": "STARTUP_NOTIFICATION_TYPE_CONTENT",
+      "number": 3
+    },
+    "priority": 261206010,
+    "start_time": "1796522400000",
+    "end_time": "1797386399000",
+    "asset_id": "img_banner_full_gacha-pickup-261206",
+    "content_startup_notification_image_type": {
+      "name": "STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER",
+      "number": 2
+    }
   }
 ]

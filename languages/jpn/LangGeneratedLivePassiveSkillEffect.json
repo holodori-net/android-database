@@ -48,6 +48,10 @@
     "text": "全員のスコアサポート効果60%"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-650-live_skill_effect_target-all.1-description",
+    "text": "全員のスコアサポート効果65%"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-performance_up_permil_up-1000-live_skill_effect_target-all.1-description",
     "text": "全員のパフォーマンスが100%UP"
   },
@@ -176,8 +180,16 @@
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のスキル発動率が14%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-140-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "[attribute=pure]ピュアタイプ[/attribute]2人のスキル発動率が14%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のスキル発動率が19%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "[attribute=pure]ピュアタイプ[/attribute]2人のスキル発動率が19%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-110-live_skill_effect_target-attribute-attribute_1-2.1-description",
@@ -224,8 +236,16 @@
     "text": "ReGLOSS2人のスコアサポート効果12%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-180-live_skill_effect_target-self.1-description",
+    "text": "自身のスコアサポート効果18%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self.1-description",
     "text": "自身のスコアサポート効果19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-240-live_skill_effect_target-self.1-description",
+    "text": "自身のスコアサポート効果24%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self.1-description",
@@ -444,6 +464,10 @@
     "text": "ReGLOSS2人のパフォーマンスが34%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-380-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "5期生2人のパフォーマンスが38%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-410-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のパフォーマンスが41%UP"
   },
@@ -504,6 +528,10 @@
     "text": "ReGLOSS2人のパフォーマンスが45%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "5期生2人のパフォーマンスが50%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-70-live_skill_effect_target-attribute-attribute_1-3.1-description",
     "text": "[attribute=cute]キュートタイプ[/attribute]3人のパフォーマンスが7%UP"
   },
@@ -532,6 +560,10 @@
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のセンスが13%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-130-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "[attribute=pure]ピュアタイプ[/attribute]2人のセンスが13%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-140-live_skill_effect_target-attribute-attribute_1-3.1-description",
     "text": "[attribute=cute]キュートタイプ[/attribute]3人のセンスが14%UP"
   },
@@ -546,6 +578,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "[attribute=cute]キュートタイプ[/attribute]2人のセンスが17%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "[attribute=pure]ピュアタイプ[/attribute]2人のセンスが17%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-200-live_skill_effect_target-attribute-attribute_1-2.1-description",
@@ -816,6 +852,10 @@
     "text": "Promise2人のテクニックが32%UP"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "[attribute=cute]キュートタイプ[/attribute]2人のテクニックが34%UP"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_2-2.1-description",
     "text": "[attribute=pure]ピュアタイプ[/attribute]2人のテクニックが34%UP"
   },
@@ -866,6 +906,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-430-live_skill_effect_target-character_grouping-grp-promise-2.1-description",
     "text": "Promise2人のテクニックが43%UP"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "[attribute=cute]キュートタイプ[/attribute]2人のテクニックが45%UP"
   },
   {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_2-2.1-description",

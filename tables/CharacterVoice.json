@@ -1203,6 +1203,82 @@
     "order": 2016305
   },
   {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_situation",
+    "order": 2021606
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_myself",
+    "order": 9021601
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_potential-001",
+    "order": 2021601
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_potential-002",
+    "order": 2021602
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_potential-003",
+    "order": 2021603
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_potential-004",
+    "order": 2021604
+  },
+  {
+    "id": "cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+    "text_lang_id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+    "voice_asset_id": "vo_card_cmn_00012_00012-5-uniq-0126-00_potential-005",
+    "order": 2021605
+  },
+  {
     "id": "cv-cmn_chr-00013_00013-5-uniq-0002-00_card-detail",
     "character_id": "chr-00013",
     "character_voice_category_id": "character_voice_category-member",
@@ -4056,6 +4132,82 @@
     "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0090-00_card-potential-05",
     "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0090-00_potential-005",
     "order": 2019105
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_situation",
+    "order": 2021706
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_myself",
+    "order": 9021701
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_potential-001",
+    "order": 2021701
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_potential-002",
+    "order": 2021702
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_potential-003",
+    "order": 2021703
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_potential-004",
+    "order": 2021704
+  },
+  {
+    "id": "cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+    "text_lang_id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+    "voice_asset_id": "vo_card_cmn_00034_00034-5-uniq-0127-00_potential-005",
+    "order": 2021705
   },
   {
     "id": "cv-cmn_chr-00035_00035-5-uniq-0028-00_card-detail",
@@ -7003,6 +7155,82 @@
     "order": 2018905
   },
   {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_situation",
+    "order": 2021806
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_myself",
+    "order": 9021801
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_potential-001",
+    "order": 2021801
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_potential-002",
+    "order": 2021802
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_potential-003",
+    "order": 2021803
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_potential-004",
+    "order": 2021804
+  },
+  {
+    "id": "cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+    "text_lang_id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+    "voice_asset_id": "vo_card_cmn_04012_04012-5-uniq-0129-00_potential-005",
+    "order": 2021805
+  },
+  {
     "id": "cv-cmn_chr-04013_04013-5-uniq-0052-00_card-detail",
     "character_id": "chr-04013",
     "character_voice_category_id": "character_voice_category-member",
@@ -8192,6 +8420,82 @@
     "order": 2019205
   },
   {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_situation",
+    "order": 2021906
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_myself",
+    "order": 9021901
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_potential-001",
+    "order": 2021901
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_potential-002",
+    "order": 2021902
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_potential-003",
+    "order": 2021903
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_potential-004",
+    "order": 2021904
+  },
+  {
+    "id": "cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-member",
+    "name_lang_id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+    "text_lang_id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+    "voice_asset_id": "vo_card_cmn_06003_06003-5-uniq-0128-00_potential-005",
+    "order": 2021905
+  },
+  {
     "id": "cv-cmn_chr-06004_06004-5-uniq-0060-00_card-detail",
     "character_id": "chr-06004",
     "character_voice_category_id": "character_voice_category-member",
@@ -9016,6 +9320,28 @@
     "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0062-00",
     "voice_asset_id": "vo_live_cmn_card_00012_00012-5-uniq-0062-00_start-card",
     "order": 5016301
+  },
+  {
+    "id": "cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_cmn_card_00012_00012-5-uniq-0126-00_skill-card",
+    "order": 5021602
+  },
+  {
+    "id": "cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_cmn_card_00012_00012-5-uniq-0126-00_start-card",
+    "order": 5021601
   },
   {
     "id": "cv-live_cmn_chr-00012_myself-001",
@@ -10182,6 +10508,28 @@
     "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0090-00",
     "voice_asset_id": "vo_live_cmn_card_00034_00034-5-uniq-0090-00_start-card",
     "order": 5019101
+  },
+  {
+    "id": "cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_cmn_card_00034_00034-5-uniq-0127-00_skill-card",
+    "order": 5021702
+  },
+  {
+    "id": "cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_cmn_card_00034_00034-5-uniq-0127-00_start-card",
+    "order": 5021701
   },
   {
     "id": "cv-live_cmn_chr-00034_myself-001",
@@ -11416,6 +11764,28 @@
     "order": 5018901
   },
   {
+    "id": "cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_cmn_card_04012_04012-5-uniq-0129-00_skill-card",
+    "order": 5021802
+  },
+  {
+    "id": "cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_cmn_card_04012_04012-5-uniq-0129-00_start-card",
+    "order": 5021801
+  },
+  {
     "id": "cv-live_cmn_chr-04012_myself-001",
     "character_id": "chr-04012",
     "character_voice_category_id": "character_voice_category-live",
@@ -11898,6 +12268,28 @@
     "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0091-00",
     "voice_asset_id": "vo_live_cmn_card_06003_06003-5-uniq-0091-00_start-card",
     "order": 5019201
+  },
+  {
+    "id": "cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_cmn_card_06003_06003-5-uniq-0128-00_skill-card",
+    "order": 5021902
+  },
+  {
+    "id": "cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+    "text_lang_id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_cmn_card_06003_06003-5-uniq-0128-00_start-card",
+    "order": 5021901
   },
   {
     "id": "cv-live_cmn_chr-06003_myself-001",
@@ -13026,6 +13418,28 @@
     "voice_asset_id": "vo_live_dial_chr_00001_00032-to-00001",
     "is_lip_sync": true,
     "order": 3000052
+  },
+  {
+    "id": "cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+    "character_id": "chr-00001",
+    "name_lang_id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00001_00034-5-uniq-0127-00_00001-to-00034",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00001_000",
+    "is_lip_sync": true,
+    "order": 6021701
+  },
+  {
+    "id": "cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+    "character_id": "chr-00001",
+    "name_lang_id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+    "text_lang_id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00001_00034-5-uniq-0127-00_00034-to-00001",
+    "is_lip_sync": true,
+    "order": 7021701
   },
   {
     "id": "cv-live_dial_chr-00001_00034-to-00001",
@@ -15610,6 +16024,28 @@
     "order": 3000023
   },
   {
+    "id": "cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+    "character_id": "chr-00004",
+    "name_lang_id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00004_00012-5-uniq-0126-00_00004-to-00012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00004_000",
+    "is_lip_sync": true,
+    "order": 6021601
+  },
+  {
+    "id": "cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+    "character_id": "chr-00004",
+    "name_lang_id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+    "text_lang_id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00004_00012-5-uniq-0126-00_00012-to-00004",
+    "is_lip_sync": true,
+    "order": 7021601
+  },
+  {
     "id": "cv-live_dial_chr-00004_00012-to-00004",
     "character_id": "chr-00004",
     "name_lang_id": "la-name_cv-live_dial_chr-00004_00012-to-00004",
@@ -17306,6 +17742,28 @@
     "order": 3000110
   },
   {
+    "id": "cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+    "character_id": "chr-00005",
+    "name_lang_id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_00005_06003-5-uniq-0128-00_00005-to-06003",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00005_000",
+    "is_lip_sync": true,
+    "order": 6021901
+  },
+  {
+    "id": "cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+    "character_id": "chr-00005",
+    "name_lang_id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+    "text_lang_id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_00005_06003-5-uniq-0128-00_06003-to-00005",
+    "is_lip_sync": true,
+    "order": 7021901
+  },
+  {
     "id": "cv-live_dial_chr-00005_06003-to-00005",
     "character_id": "chr-00005",
     "name_lang_id": "la-name_cv-live_dial_chr-00005_06003-to-00005",
@@ -18519,6 +18977,28 @@
     "voice_asset_id": "vo_live_dial_chr_00006_00032-to-00006",
     "is_lip_sync": true,
     "order": 3000052
+  },
+  {
+    "id": "cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+    "character_id": "chr-00006",
+    "name_lang_id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00006_00034-5-uniq-0127-00_00006-to-00034",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00006_000",
+    "is_lip_sync": true,
+    "order": 6021703
+  },
+  {
+    "id": "cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+    "character_id": "chr-00006",
+    "name_lang_id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+    "text_lang_id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00006_00034-5-uniq-0127-00_00034-to-00006",
+    "is_lip_sync": true,
+    "order": 7021703
   },
   {
     "id": "cv-live_dial_chr-00006_00034-to-00006",
@@ -23150,6 +23630,105 @@
     "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0062-00",
     "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0062-00_myself",
     "order": 5016303
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00004-to-00012",
+    "is_lip_sync": true,
+    "order": 7021601
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00012-to-00004",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00012_000",
+    "is_lip_sync": true,
+    "order": 6021601
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00012-to-00016",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00012_000",
+    "is_lip_sync": true,
+    "order": 6021602
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00012-to-00031",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00012_000",
+    "is_lip_sync": true,
+    "order": 6021603
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00012-to-00035",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00012_000",
+    "is_lip_sync": true,
+    "order": 6021604
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00016-to-00012",
+    "is_lip_sync": true,
+    "order": 7021602
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00031-to-00012",
+    "is_lip_sync": true,
+    "order": 7021603
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+    "character_id": "chr-00012",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_00035-to-00012",
+    "is_lip_sync": true,
+    "order": 7021604
+  },
+  {
+    "id": "cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+    "character_id": "chr-00012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+    "text_lang_id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "unlock_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00012_00012-5-uniq-0126-00_myself",
+    "order": 5021603
   },
   {
     "id": "cv-live_dial_chr-00012_00012-to-00001",
@@ -28709,6 +29288,28 @@
     "order": 3000023
   },
   {
+    "id": "cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+    "character_id": "chr-00016",
+    "name_lang_id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+    "text_lang_id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00016_00012-5-uniq-0126-00_00012-to-00016",
+    "is_lip_sync": true,
+    "order": 7021602
+  },
+  {
+    "id": "cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+    "character_id": "chr-00016",
+    "name_lang_id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00016_00012-5-uniq-0126-00_00016-to-00012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00016_000",
+    "is_lip_sync": true,
+    "order": 6021602
+  },
+  {
     "id": "cv-live_dial_chr-00016_00012-to-00016",
     "character_id": "chr-00016",
     "name_lang_id": "la-name_cv-live_dial_chr-00016_00012-to-00016",
@@ -32466,6 +33067,28 @@
     "voice_asset_id": "vo_live_dial_chr_00018_00032-to-00018",
     "is_lip_sync": true,
     "order": 3000052
+  },
+  {
+    "id": "cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+    "character_id": "chr-00018",
+    "name_lang_id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00018_00034-5-uniq-0127-00_00018-to-00034",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv01",
+    "expression_asset_id": "live2d_exp_smile-01_00018_000",
+    "is_lip_sync": true,
+    "order": 6021702
+  },
+  {
+    "id": "cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+    "character_id": "chr-00018",
+    "name_lang_id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+    "text_lang_id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00018_00034-5-uniq-0127-00_00034-to-00018",
+    "is_lip_sync": true,
+    "order": 7021702
   },
   {
     "id": "cv-live_dial_chr-00018_00034-to-00018",
@@ -41310,6 +41933,28 @@
     "order": 3000094
   },
   {
+    "id": "cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+    "character_id": "chr-00027",
+    "name_lang_id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_00027_04012-5-uniq-0129-00_00027-to-04012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00027_000",
+    "is_lip_sync": true,
+    "order": 6021801
+  },
+  {
+    "id": "cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+    "character_id": "chr-00027",
+    "name_lang_id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+    "text_lang_id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_00027_04012-5-uniq-0129-00_04012-to-00027",
+    "is_lip_sync": true,
+    "order": 7021801
+  },
+  {
     "id": "cv-live_dial_chr-00027_04012-to-00027",
     "character_id": "chr-00027",
     "name_lang_id": "la-name_cv-live_dial_chr-00027_04012-to-00027",
@@ -44572,6 +45217,28 @@
     "order": 3000023
   },
   {
+    "id": "cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+    "character_id": "chr-00031",
+    "name_lang_id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+    "text_lang_id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00031_00012-5-uniq-0126-00_00012-to-00031",
+    "is_lip_sync": true,
+    "order": 7021603
+  },
+  {
+    "id": "cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+    "character_id": "chr-00031",
+    "name_lang_id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00031_00012-5-uniq-0126-00_00031-to-00012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00031_000",
+    "is_lip_sync": true,
+    "order": 6021603
+  },
+  {
     "id": "cv-live_dial_chr-00031_00012-to-00031",
     "character_id": "chr-00031",
     "name_lang_id": "la-name_cv-live_dial_chr-00031_00012-to-00031",
@@ -46954,6 +47621,28 @@
     "order": 7000054
   },
   {
+    "id": "cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+    "character_id": "chr-00032",
+    "name_lang_id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00032_00034-5-uniq-0127-00_00032-to-00034",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv01",
+    "expression_asset_id": "live2d_exp_smile-01_00032_000",
+    "is_lip_sync": true,
+    "order": 6021704
+  },
+  {
+    "id": "cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+    "character_id": "chr-00032",
+    "name_lang_id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+    "text_lang_id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00032_00034-5-uniq-0127-00_00034-to-00032",
+    "is_lip_sync": true,
+    "order": 7021704
+  },
+  {
     "id": "cv-live_dial_chr-00032_00034-to-00032",
     "character_id": "chr-00032",
     "name_lang_id": "la-name_cv-live_dial_chr-00032_00034-to-00032",
@@ -47801,6 +48490,105 @@
     "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0090-00",
     "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0090-00_myself",
     "order": 5019103
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00001-to-00034",
+    "is_lip_sync": true,
+    "order": 7021701
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00006-to-00034",
+    "is_lip_sync": true,
+    "order": 7021703
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00018-to-00034",
+    "is_lip_sync": true,
+    "order": 7021702
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00032-to-00034",
+    "is_lip_sync": true,
+    "order": 7021704
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00034-to-00001",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00034_000",
+    "is_lip_sync": true,
+    "order": 6021701
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00034-to-00006",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00034_000",
+    "is_lip_sync": true,
+    "order": 6021703
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00034-to-00018",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00034_000",
+    "is_lip_sync": true,
+    "order": 6021702
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+    "character_id": "chr-00034",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_00034-to-00032",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00034_000",
+    "is_lip_sync": true,
+    "order": 6021704
+  },
+  {
+    "id": "cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+    "character_id": "chr-00034",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+    "text_lang_id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+    "view_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "unlock_condition_group_id": "cd-obtain-card-00034-5-uniq-0127-00",
+    "voice_asset_id": "vo_live_dial_card_00034_00034-5-uniq-0127-00_myself",
+    "order": 5021703
   },
   {
     "id": "cv-live_dial_chr-00034_00034-to-00001",
@@ -48907,6 +49695,28 @@
     "voice_asset_id": "vo_live_dial_chr_00035_00011-to-00035",
     "is_lip_sync": true,
     "order": 3000023
+  },
+  {
+    "id": "cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+    "character_id": "chr-00035",
+    "name_lang_id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+    "text_lang_id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00035_00012-5-uniq-0126-00_00012-to-00035",
+    "is_lip_sync": true,
+    "order": 7021604
+  },
+  {
+    "id": "cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+    "character_id": "chr-00035",
+    "name_lang_id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+    "text_lang_id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+    "view_condition_group_id": "cd-obtain-card-00012-5-uniq-0126-00",
+    "voice_asset_id": "vo_live_dial_card_00035_00012-5-uniq-0126-00_00035-to-00012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_00035_000",
+    "is_lip_sync": true,
+    "order": 6021604
   },
   {
     "id": "cv-live_dial_chr-00035_00012-to-00035",
@@ -53101,6 +53911,28 @@
     "voice_asset_id": "vo_live_dial_card_00037_06003-5-uniq-0091-00_06003-to-00037",
     "is_lip_sync": true,
     "order": 7019204
+  },
+  {
+    "id": "cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+    "character_id": "chr-00037",
+    "name_lang_id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_00037_06003-5-uniq-0128-00_00037-to-06003",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_00037_000",
+    "is_lip_sync": true,
+    "order": 6021902
+  },
+  {
+    "id": "cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+    "character_id": "chr-00037",
+    "name_lang_id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+    "text_lang_id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_00037_06003-5-uniq-0128-00_06003-to-00037",
+    "is_lip_sync": true,
+    "order": 7021902
   },
   {
     "id": "cv-live_dial_chr-00037_06003-to-00037",
@@ -59649,6 +60481,28 @@
     "order": 3000094
   },
   {
+    "id": "cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+    "character_id": "chr-03004",
+    "name_lang_id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_03004_04012-5-uniq-0129-00_03004-to-04012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_03004_000",
+    "is_lip_sync": true,
+    "order": 6021802
+  },
+  {
+    "id": "cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+    "character_id": "chr-03004",
+    "name_lang_id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+    "text_lang_id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_03004_04012-5-uniq-0129-00_04012-to-03004",
+    "is_lip_sync": true,
+    "order": 7021802
+  },
+  {
     "id": "cv-live_dial_chr-03004_04012-to-03004",
     "character_id": "chr-03004",
     "name_lang_id": "la-name_cv-live_dial_chr-03004_04012-to-03004",
@@ -63878,6 +64732,28 @@
     "voice_asset_id": "vo_live_dial_chr_03007_06002-to-03007",
     "is_lip_sync": true,
     "order": 3000110
+  },
+  {
+    "id": "cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+    "character_id": "chr-03007",
+    "name_lang_id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_03007_06003-5-uniq-0128-00_03007-to-06003",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_03007_000",
+    "is_lip_sync": true,
+    "order": 6021903
+  },
+  {
+    "id": "cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+    "character_id": "chr-03007",
+    "name_lang_id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+    "text_lang_id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_03007_06003-5-uniq-0128-00_06003-to-03007",
+    "is_lip_sync": true,
+    "order": 7021903
   },
   {
     "id": "cv-live_dial_chr-03007_06003-to-03007",
@@ -72264,6 +73140,28 @@
     "order": 7000097
   },
   {
+    "id": "cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+    "character_id": "chr-04007",
+    "name_lang_id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04007_04012-5-uniq-0129-00_04007-to-04012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_04007_000",
+    "is_lip_sync": true,
+    "order": 6021803
+  },
+  {
+    "id": "cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+    "character_id": "chr-04007",
+    "name_lang_id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+    "text_lang_id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04007_04012-5-uniq-0129-00_04012-to-04007",
+    "is_lip_sync": true,
+    "order": 7021803
+  },
+  {
     "id": "cv-live_dial_chr-04007_04012-to-04007",
     "character_id": "chr-04007",
     "name_lang_id": "la-name_cv-live_dial_chr-04007_04012-to-04007",
@@ -73486,6 +74384,28 @@
     "order": 7000097
   },
   {
+    "id": "cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+    "character_id": "chr-04010",
+    "name_lang_id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04010_04012-5-uniq-0129-00_04010-to-04012",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv01",
+    "expression_asset_id": "live2d_exp_smile-01_04010_000",
+    "is_lip_sync": true,
+    "order": 6021804
+  },
+  {
+    "id": "cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+    "character_id": "chr-04010",
+    "name_lang_id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+    "text_lang_id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04010_04012-5-uniq-0129-00_04012-to-04010",
+    "is_lip_sync": true,
+    "order": 7021804
+  },
+  {
     "id": "cv-live_dial_chr-04010_04012-to-04010",
     "character_id": "chr-04010",
     "name_lang_id": "la-name_cv-live_dial_chr-04010_04012-to-04010",
@@ -74355,6 +75275,105 @@
     "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0087-00",
     "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0087-00_myself",
     "order": 5018903
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_00027-to-04012",
+    "is_lip_sync": true,
+    "order": 7021801
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_03004-to-04012",
+    "is_lip_sync": true,
+    "order": 7021802
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04007-to-04012",
+    "is_lip_sync": true,
+    "order": 7021803
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04010-to-04012",
+    "is_lip_sync": true,
+    "order": 7021804
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04012-to-00027",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_04012_000",
+    "is_lip_sync": true,
+    "order": 6021801
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04012-to-03004",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_04012_000",
+    "is_lip_sync": true,
+    "order": 6021802
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04012-to-04007",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_04012_000",
+    "is_lip_sync": true,
+    "order": 6021803
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+    "character_id": "chr-04012",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_04012-to-04010",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv05",
+    "expression_asset_id": "live2d_exp_smile-01_04012_000",
+    "is_lip_sync": true,
+    "order": 6021804
+  },
+  {
+    "id": "cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+    "character_id": "chr-04012",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+    "text_lang_id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+    "view_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "unlock_condition_group_id": "cd-obtain-card-04012-5-uniq-0129-00",
+    "voice_asset_id": "vo_live_dial_card_04012_04012-5-uniq-0129-00_myself",
+    "order": 5021803
   },
   {
     "id": "cv-live_dial_chr-04012_04012-to-00001",
@@ -84589,6 +85608,105 @@
     "order": 5019203
   },
   {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_00005-to-06003",
+    "is_lip_sync": true,
+    "order": 7021901
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_00037-to-06003",
+    "is_lip_sync": true,
+    "order": 7021902
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_03007-to-06003",
+    "is_lip_sync": true,
+    "order": 7021903
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_06003-to-00005",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_06003_000",
+    "is_lip_sync": true,
+    "order": 6021901
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_06003-to-00037",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_06003_000",
+    "is_lip_sync": true,
+    "order": 6021902
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_06003-to-03007",
+    "motion_asset_id": "live2d_mot_turn-l-04_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_06003_000",
+    "is_lip_sync": true,
+    "order": 6021903
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_06003-to-06004",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_06003_000",
+    "is_lip_sync": true,
+    "order": 6021904
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+    "character_id": "chr-06003",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_06004-to-06003",
+    "is_lip_sync": true,
+    "order": 7021904
+  },
+  {
+    "id": "cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+    "character_id": "chr-06003",
+    "character_voice_category_id": "character_voice_category-live",
+    "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+    "text_lang_id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "unlock_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06003_06003-5-uniq-0128-00_myself",
+    "order": 5021903
+  },
+  {
     "id": "cv-live_dial_chr-06003_06003-to-00001",
     "character_id": "chr-06003",
     "name_lang_id": "la-name_cv-live_dial_chr-06003_06003-to-00001",
@@ -85859,6 +86977,28 @@
     "voice_asset_id": "vo_live_dial_card_06004_06003-5-uniq-0059-00_06003-to-06004",
     "is_lip_sync": true,
     "order": 7000112
+  },
+  {
+    "id": "cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+    "character_id": "chr-06004",
+    "name_lang_id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+    "text_lang_id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06004_06003-5-uniq-0128-00_06003-to-06004",
+    "is_lip_sync": true,
+    "order": 7021904
+  },
+  {
+    "id": "cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+    "character_id": "chr-06004",
+    "name_lang_id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+    "text_lang_id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+    "view_condition_group_id": "cd-obtain-card-06003-5-uniq-0128-00",
+    "voice_asset_id": "vo_live_dial_card_06004_06003-5-uniq-0128-00_06004-to-06003",
+    "motion_asset_id": "live2d_mot_turn-l-03_lv03",
+    "expression_asset_id": "live2d_exp_smile-01_06004_000",
+    "is_lip_sync": true,
+    "order": 6021904
   },
   {
     "id": "cv-live_dial_chr-06004_06003-to-06004",

@@ -48,6 +48,10 @@
     "text": "全體成員的分數加成效果60%"
   },
   {
+    "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-650-live_skill_effect_target-all.1-description",
+    "text": "全體成員的分數加成效果65%"
+  },
+  {
     "id": "la-generated-live_leader_skill_effect-performance_up_permil_up-1000-live_skill_effect_target-all.1-description",
     "text": "全體成員的表現力提升100%"
   },
@@ -176,8 +180,16 @@
     "text": "2名[attribute=cute]可愛類型[/attribute]的技能發動機率提升14%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-140-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "2名[attribute=pure]清純類型[/attribute]的技能發動機率提升14%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "2名[attribute=cute]可愛類型[/attribute]的技能發動機率提升19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "2名[attribute=pure]清純類型[/attribute]的技能發動機率提升19%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-110-live_skill_effect_target-attribute-attribute_1-2.1-description",
@@ -224,8 +236,16 @@
     "text": "2名ReGLOSS的分數加成效果12%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-180-live_skill_effect_target-self.1-description",
+    "text": "自己的分數加成效果18%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-190-live_skill_effect_target-self.1-description",
     "text": "自己的分數加成效果19%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-240-live_skill_effect_target-self.1-description",
+    "text": "自己的分數加成效果24%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-250-live_skill_effect_target-self.1-description",
@@ -444,6 +464,10 @@
     "text": "2名ReGLOSS的表現力提升34%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-380-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "2名5期生的表現力提升38%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-410-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "2名[attribute=cute]可愛類型[/attribute]的表現力提升41%"
   },
@@ -504,6 +528,10 @@
     "text": "2名ReGLOSS的表現力提升45%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+    "text": "2名5期生的表現力提升50%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-70-live_skill_effect_target-attribute-attribute_1-3.1-description",
     "text": "3名[attribute=cute]可愛類型[/attribute]的表現力提升7%"
   },
@@ -532,6 +560,10 @@
     "text": "2名[attribute=cute]可愛類型[/attribute]的品味提升13%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-130-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "2名[attribute=pure]清純類型[/attribute]的品味提升13%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-140-live_skill_effect_target-attribute-attribute_1-3.1-description",
     "text": "3名[attribute=cute]可愛類型[/attribute]的品味提升14%"
   },
@@ -546,6 +578,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_1-2.1-description",
     "text": "2名[attribute=cute]可愛類型[/attribute]的品味提升17%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_2-2.1-description",
+    "text": "2名[attribute=pure]清純類型[/attribute]的品味提升17%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-200-live_skill_effect_target-attribute-attribute_1-2.1-description",
@@ -816,6 +852,10 @@
     "text": "2名Promise的技巧提升32%"
   },
   {
+    "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "2名[attribute=cute]可愛類型[/attribute]的技巧提升34%"
+  },
+  {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_2-2.1-description",
     "text": "2名[attribute=pure]清純類型[/attribute]的技巧提升34%"
   },
@@ -866,6 +906,10 @@
   {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-430-live_skill_effect_target-character_grouping-grp-promise-2.1-description",
     "text": "2名Promise的技巧提升43%"
+  },
+  {
+    "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_1-2.1-description",
+    "text": "2名[attribute=cute]可愛類型[/attribute]的技巧提升45%"
   },
   {
     "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_2-2.1-description",

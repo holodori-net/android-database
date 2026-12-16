@@ -9703,6 +9703,7 @@
       "number": 1
     },
     "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=K18AokpGnBs",
     "mv_thumbnail_asset_id": "m0405-mv-01",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_GROUP",
@@ -9956,6 +9957,7 @@
       "number": 1
     },
     "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=rdGK1zm-PFk",
     "mv_thumbnail_asset_id": "m0412-mv-01",
     "music_singer_type": {
       "name": "MUSIC_SINGER_TYPE_GROUP",
@@ -10732,6 +10734,48 @@
     "chorus_end_millisecond": 64210,
     "asset_id": "m0552",
     "order": 20400552
+  },
+  {
+    "id": "m0553",
+    "title_lang_id": "la-music_title-m0553",
+    "title_ruby_lang_id": "la-music_title_ruby-m0553",
+    "lyricist_lang_id": "la-music_lyricist-m0553",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0553",
+    "composer_lang_id": "la-music_composer-m0553",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0553",
+    "arranger_lang_id": "la-music_arranger-m0553",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0553",
+    "jacket_asset_id": "m0553",
+    "start_time": "1797422400000",
+    "playing_seconds": 124,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 5,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "mv_url": "https://www.youtube.com/watch?v=f2bhTJqNwCk",
+    "mv_thumbnail_asset_id": "m0553-mv-01",
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00036"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0553",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0553",
+    "chorus_start_millisecond": 47814,
+    "chorus_end_millisecond": 68797,
+    "asset_id": "m0553",
+    "order": 20300553
   },
   {
     "id": "m0726",

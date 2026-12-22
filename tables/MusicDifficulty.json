@@ -9180,6 +9180,42 @@
     "chart_asset_id": "chart_m0726_expert"
   },
   {
+    "music_id": "m0727",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EASY",
+      "number": 1
+    },
+    "difficulty_level": 5,
+    "chart_asset_id": "chart_m0727_easy"
+  },
+  {
+    "music_id": "m0727",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_NORMAL",
+      "number": 2
+    },
+    "difficulty_level": 12,
+    "chart_asset_id": "chart_m0727_normal"
+  },
+  {
+    "music_id": "m0727",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_HARD",
+      "number": 3
+    },
+    "difficulty_level": 19,
+    "chart_asset_id": "chart_m0727_hard"
+  },
+  {
+    "music_id": "m0727",
+    "difficulty_type": {
+      "name": "MUSIC_DIFFICULTY_TYPE_EXPERT",
+      "number": 4
+    },
+    "difficulty_level": 26,
+    "chart_asset_id": "chart_m0727_expert"
+  },
+  {
     "music_id": "m9999",
     "difficulty_type": {
       "name": "MUSIC_DIFFICULTY_TYPE_EASY",

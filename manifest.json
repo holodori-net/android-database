@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "languages": [
     "jpn",
     "eng",
@@ -12,7 +12,7 @@
   "databases": {
     "packs": 1024,
     "tables": 1024,
-    "rows": 556373
+    "rows": 556443
   },
   "files": [
     {
@@ -3511,37 +3511,37 @@
       "packType": "LangMusic_Chs",
       "table": "Lang",
       "path": "languages/chs/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusic_Cht",
       "table": "Lang",
       "path": "languages/cht/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusic_Eng",
       "table": "Lang",
       "path": "languages/eng/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusic_Ind",
       "table": "Lang",
       "path": "languages/ind/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusic_Jpn",
       "table": "Lang",
       "path": "languages/jpn/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusic_Kor",
       "table": "Lang",
       "path": "languages/kor/LangMusic.json",
-      "rows": 2617
+      "rows": 2627
     },
     {
       "packType": "LangMusicCreativeChartTag_Chs",
@@ -5473,7 +5473,7 @@
       "packType": "Music",
       "table": "Music",
       "path": "tables/Music.json",
-      "rows": 256
+      "rows": 257
     },
     {
       "packType": "MusicCreativeChartTag",
@@ -5485,13 +5485,13 @@
       "packType": "MusicDifficulty",
       "table": "MusicDifficulty",
       "path": "tables/MusicDifficulty.json",
-      "rows": 1024
+      "rows": 1028
     },
     {
       "packType": "MusicDifficultyChart",
       "table": "MusicDifficultyChart",
       "path": "tables/MusicDifficultyChart.json",
-      "rows": 1024
+      "rows": 1028
     },
     {
       "packType": "MusicDifficultyConfiguration",
@@ -5521,7 +5521,7 @@
       "packType": "MusicStartupNotification",
       "table": "MusicStartupNotification",
       "path": "tables/MusicStartupNotification.json",
-      "rows": 110
+      "rows": 111
     },
     {
       "packType": "OctoSetting",

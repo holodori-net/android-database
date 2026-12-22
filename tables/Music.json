@@ -10820,6 +10820,46 @@
     "order": 20520726
   },
   {
+    "id": "m0727",
+    "title_lang_id": "la-music_title-m0727",
+    "title_ruby_lang_id": "la-music_title_ruby-m0727",
+    "lyricist_lang_id": "la-music_lyricist-m0727",
+    "lyricist_ruby_lang_id": "la-music_lyricist_ruby-m0727",
+    "composer_lang_id": "la-music_composer-m0727",
+    "composer_ruby_lang_id": "la-music_composer_ruby-m0727",
+    "arranger_lang_id": "la-music_arranger-m0727",
+    "arranger_ruby_lang_id": "la-music_arranger_ruby-m0727",
+    "jacket_asset_id": "m0727",
+    "start_time": "1797940800000",
+    "playing_seconds": 126,
+    "category_type": {
+      "name": "MUSIC_CATEGORY_TYPE_ORIGINAL",
+      "number": 1
+    },
+    "live_score_coefficient_permil": 5,
+    "single_live_score_evaluation_rank_group_id": "live_score_rank-s001",
+    "multi_live_score_evaluation_rank_group_id": "live_score_rank-m001",
+    "live_combo_group_id": "live_combo-1",
+    "release_type": {
+      "name": "MUSIC_RELEASE_TYPE_PRESET",
+      "number": 1
+    },
+    "is_highest_score_rating_target": true,
+    "music_singer_type": {
+      "name": "MUSIC_SINGER_TYPE_SOLO",
+      "number": 1
+    },
+    "character_ids": [
+      "chr-00037"
+    ],
+    "character_group_display_name_lang_id": "la-singer_name-m0727",
+    "character_group_display_name_ruby_lang_id": "la-singer_name_ruby-m0727",
+    "chorus_start_millisecond": 54351,
+    "chorus_end_millisecond": 77379,
+    "asset_id": "m0727",
+    "order": 20310727
+  },
+  {
     "id": "m9999",
     "title_lang_id": "la-music_title-m9999",
     "title_ruby_lang_id": "la-music_title_ruby-m9999",

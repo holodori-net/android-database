@@ -1,5 +1,9 @@
 [
   {
+    "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+    "text": "【함께 꿈을 향해 달려나가자 소라】SP 스킬"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself",
     "text": "【고성능인 나와 단풍 데이트 로보코 씨】SP 스킬"
   },
@@ -26,6 +30,10 @@
   {
     "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
     "text": "【돌아라☆Ducky Merry-Go-Round 스바루】SP 스킬"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+    "text": "【마음을 녹이는 평온의 가희 AZKi】SP 스킬"
   },
   {
     "id": "la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself",
@@ -122,6 +130,10 @@
   {
     "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
     "text": "【책략가 박사와 홀딱 반한 파티 코요리】SP 스킬"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+    "text": "【미소를 전하는 다채로운 스텝 이로하】SP 스킬"
   },
   {
     "id": "la-name_cv-live_dial_chr-03001_03001-5-uniq-0114-00_myself",
@@ -246,6 +258,22 @@
   {
     "id": "la-name_live_dial_voice_card_00001-5-uniq-0000-00_myself",
     "text": "【한결같이 그리는 무지개 노래 소라】 SP 스킬"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013",
+    "text": "【함께 꿈을 향해 달려나가자 소라】소라&AZKi"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039",
+    "text": "【함께 꿈을 향해 달려나가자 소라】소라&이로하"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001",
+    "text": "【함께 꿈을 향해 달려나가자 소라】AZKi&소라"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001",
+    "text": "【함께 꿈을 향해 달려나가자 소라】이로하&소라"
   },
   {
     "id": "la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00001",
@@ -614,6 +642,22 @@
   {
     "id": "la-name_live_dial_voice_card_00013-5-uniq-0002-00_myself",
     "text": "【흐드러지게 핀 일편단심 꽃 AZKi】 SP 스킬"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013",
+    "text": "【마음을 녹이는 평온의 가희 AZKi】소라&AZKi"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001",
+    "text": "【마음을 녹이는 평온의 가희 AZKi】AZKi&소라"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039",
+    "text": "【마음을 녹이는 평온의 가희 AZKi】AZKi&이로하"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013",
+    "text": "【마음을 녹이는 평온의 가희 AZKi】이로하&AZKi"
   },
   {
     "id": "la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00006",
@@ -1610,6 +1654,22 @@
   {
     "id": "la-name_live_dial_voice_card_00039-5-uniq-0032-00_myself",
     "text": "【치쿠린 쟈킹! 과 일도양단 이로하】 SP 스킬"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039",
+    "text": "【미소를 전하는 다채로운 스텝 이로하】소라&이로하"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039",
+    "text": "【미소를 전하는 다채로운 스텝 이로하】AZKi&이로하"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001",
+    "text": "【미소를 전하는 다채로운 스텝 이로하】이로하&소라"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013",
+    "text": "【미소를 전하는 다채로운 스텝 이로하】이로하&AZKi"
   },
   {
     "id": "la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03002",

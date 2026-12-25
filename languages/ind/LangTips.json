@@ -228,6 +228,18 @@
     "text": "Holomem Rank"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+    "text": "Color"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+    "text": "Tampilkan"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+    "text": "Penempatan"
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-title",
     "text": "Ayo tingkatkan level Member!"
   },
@@ -246,6 +258,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-title",
     "text": "Aktivasi Auto-Play"
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-title",
+    "text": "Coba Lagi Otomatis"
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-title",
@@ -269,7 +285,7 @@
   },
   {
     "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
-    "text": "SLOW / FAST"
+    "text": "Tampilan FAST/SLOW"
   },
   {
     "id": "la-tips-hint-live_option_detail_fever_effect_setting-title",
@@ -292,6 +308,14 @@
     "text": "Tampilan Garis Bar"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-title",
+    "text": "Tombol Jeda"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+    "text": "Tampilan PERFECT+"
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-title",
     "text": "Bantuan Ritme"
   },
@@ -310,6 +334,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title",
     "text": "Efek Skill pada Teks Penilaian"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+    "text": "Lewati animasi ketika coba lagi"
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-title",
@@ -338,6 +366,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-title",
     "text": "Getaran saat mengetuk"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+    "text": "Tampilan Tingkat Pencapaian Technical"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+    "text": "Tampilan Detail FAST/SLOW"
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_setting-title",
@@ -480,6 +516,38 @@
     "text": "Ayo buka papan Holomem!"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-title",
+    "text": "Pilih Mode"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-title",
+    "text": "Daftar Pemain"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-title",
+    "text": "Header"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+    "text": "Jalur"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-title",
+    "text": "Selisih Skor dengan pemain lain"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-title",
+    "text": "Tampilan Skor (Jalur)"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-title",
+    "text": "Pengaturan Variety Battle Room"
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-title",
+    "text": "Pengaturan User"
+  },
+  {
     "id": "la-tips-hint-marathon_mission-title",
     "text": "Event Tantangan Skor"
   },
@@ -522,6 +590,10 @@
   {
     "id": "la-tips-live-title",
     "text": "Unit"
+  },
+  {
+    "id": "la-tips-live_practice-title",
+    "text": "Mode Latihan"
   },
   {
     "id": "la-tips-live_tower-title",

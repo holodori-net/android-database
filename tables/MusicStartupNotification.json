@@ -682,6 +682,50 @@
     "order": 738987637
   },
   {
+    "id": "music_startup_notification-m0379",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
+      "number": 1
+    },
+    "music_id": "m0379",
+    "start_time": "1798254000000",
+    "end_time": "1799611199000",
+    "order": 738774201
+  },
+  {
+    "id": "music_startup_notification-m0380",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
+      "number": 1
+    },
+    "music_id": "m0380",
+    "start_time": "1798254000000",
+    "end_time": "1799611199000",
+    "order": 738774601
+  },
+  {
+    "id": "music_startup_notification-m0381",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
+      "number": 1
+    },
+    "music_id": "m0381",
+    "start_time": "1798254000000",
+    "end_time": "1799611199000",
+    "order": 738774603
+  },
+  {
+    "id": "music_startup_notification-m0382",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
+      "number": 1
+    },
+    "music_id": "m0382",
+    "start_time": "1798254000000",
+    "end_time": "1799611199000",
+    "order": 738774633
+  },
+  {
     "id": "music_startup_notification-m0383",
     "type": {
       "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC",
@@ -1204,6 +1248,20 @@
     "order": 739272200
   },
   {
+    "id": "music_startup_notification_mv-m0304",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC_MV",
+      "number": 2
+    },
+    "music_id": "m0304",
+    "music_mv_numbers": [
+      1
+    ],
+    "start_time": "1798164000000",
+    "end_time": "1799524799000",
+    "order": 738775643
+  },
+  {
     "id": "music_startup_notification_mv-m0318",
     "type": {
       "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC_MV",
@@ -1230,6 +1288,20 @@
     "start_time": "1785200400000",
     "end_time": "1787860799000",
     "order": 739272648
+  },
+  {
+    "id": "music_startup_notification_mv-m0330",
+    "type": {
+      "name": "MUSIC_STARTUP_NOTIFICATION_TYPE_MUSIC_MV",
+      "number": 2
+    },
+    "music_id": "m0330",
+    "music_mv_numbers": [
+      1
+    ],
+    "start_time": "1798164000000",
+    "end_time": "1799524799000",
+    "order": 738775642
   },
   {
     "id": "music_startup_notification_mv-m0337",

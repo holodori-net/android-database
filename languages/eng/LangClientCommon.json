@@ -1352,6 +1352,10 @@
     "text": "Until Restriction Ends:"
   },
   {
+    "client_id": "6995591854263",
+    "text": "Auto-Retry"
+  },
+  {
     "client_id": "7000715943936",
     "text": "Do Not Link"
   },
@@ -1488,8 +1492,16 @@
     "text": "iOS Order number"
   },
   {
+    "client_id": "9199997921083",
+    "text": "Confirm Mode"
+  },
+  {
     "client_id": "9219098244144",
     "text": "Confirm"
+  },
+  {
+    "client_id": "9227907377297",
+    "text": "Bar"
   },
   {
     "client_id": "9333275189248",
@@ -1556,6 +1568,10 @@
     "text": "Minigame Portal"
   },
   {
+    "client_id": "9768486645945",
+    "text": "Close"
+  },
+  {
     "client_id": "9775731880611",
     "text": "The story will play automatically. Tap left/right to advance dialogue."
   },
@@ -1570,6 +1586,10 @@
   {
     "client_id": "10016650374028",
     "text": "Chapter{0}"
+  },
+  {
+    "client_id": "10114888838776",
+    "text": "Play Test"
   },
   {
     "client_id": "10164640810806",
@@ -1652,6 +1672,10 @@
     "text": "Cancel"
   },
   {
+    "client_id": "11242476629075",
+    "text": "Room Settings"
+  },
+  {
     "client_id": "11445323423744",
     "text": "Reset"
   },
@@ -1662,6 +1686,10 @@
   {
     "client_id": "11579360599085",
     "text": "Edit Lane Width"
+  },
+  {
+    "client_id": "11670456500314",
+    "text": "Mode"
   },
   {
     "client_id": "11853641594876",
@@ -1709,6 +1737,10 @@
   {
     "client_id": "12831072668014",
     "text": "Event bonus eligible members not obtained"
+  },
+  {
+    "client_id": "12951976150112",
+    "text": "The player with the most Life remaining wins!\nWhen Life reaches 0, the player who survived longer wins."
   },
   {
     "client_id": "12964031729226",
@@ -1851,6 +1883,10 @@
     "text": "No active Memberships"
   },
   {
+    "client_id": "16156644784088",
+    "text": "Host"
+  },
+  {
     "client_id": "16261755953152",
     "text": "time(s)"
   },
@@ -1883,6 +1919,10 @@
     "text": "Train holomems and team to raise your score."
   },
   {
+    "client_id": "16960408611537",
+    "text": "Center Convergence"
+  },
+  {
     "client_id": "17077134778368",
     "text": "Don't Save"
   },
@@ -1911,12 +1951,20 @@
     "text": "DEV_IS"
   },
   {
+    "client_id": "17672583377922",
+    "text": "Skip Animation on Retry"
+  },
+  {
     "client_id": "17813146704003",
     "text": "No event underway."
   },
   {
     "client_id": "18097288690131",
     "text": "Proceed"
+  },
+  {
+    "client_id": "18207263724458",
+    "text": "Technical"
   },
   {
     "client_id": "18327171997137",
@@ -1959,8 +2007,24 @@
     "text": "Last 30 seconds!"
   },
   {
+    "client_id": "19238577613035",
+    "text": "{0}"
+  },
+  {
+    "client_id": "19359328511289",
+    "text": "Switch Holomem Board"
+  },
+  {
     "client_id": "19626873775367",
     "text": "Assign a holomem."
+  },
+  {
+    "client_id": "19772850780997",
+    "text": "Display Player Info"
+  },
+  {
+    "client_id": "19781999574319",
+    "text": "Mode has been changed."
   },
   {
     "client_id": "19865503756288",
@@ -2013,6 +2077,10 @@
   {
     "client_id": "21758261805400",
     "text": "Sound Settings"
+  },
+  {
+    "client_id": "21878740191346",
+    "text": "Live"
   },
   {
     "client_id": "22354939115645",
@@ -2094,6 +2162,10 @@
     "text": "Time Remaining"
   },
   {
+    "client_id": "24958243086214",
+    "text": "PERFECT & below"
+  },
+  {
     "client_id": "25095025823376",
     "text": "Laser Deactivation Bonus"
   },
@@ -2118,6 +2190,10 @@
     "text": "Holomem Rank"
   },
   {
+    "client_id": "25993407181749",
+    "text": "The player with the best accuracy wins!\nAccuracy is judged up to PERFECT."
+  },
+  {
     "client_id": "26087647828478",
     "text": "Effect Settings"
   },
@@ -2130,12 +2206,20 @@
     "text": "Clear"
   },
   {
+    "client_id": "26560203925453",
+    "text": "White"
+  },
+  {
     "client_id": "26706139204939",
     "text": "Timing Adjustment"
   },
   {
     "client_id": "26786187471679",
     "text": "Still happens"
+  },
+  {
+    "client_id": "27395604203325",
+    "text": "Song Chosen!"
   },
   {
     "client_id": "27397249670644",
@@ -2182,6 +2266,10 @@
     "text": "OUT!"
   },
   {
+    "client_id": "28985187407006",
+    "text": "Base Layer (Default)"
+  },
+  {
     "client_id": "29109149014419",
     "text": "You cannot set a difficulty level that is significantly lower than the Estimated Difficulty."
   },
@@ -2218,6 +2306,14 @@
     "text": "Others"
   },
   {
+    "client_id": "29675747268783",
+    "text": "End Time {0}"
+  },
+  {
+    "client_id": "29760025863424",
+    "text": "Update"
+  },
+  {
     "client_id": "30152617572369",
     "text": "Save this Holomem Board?"
   },
@@ -2228,6 +2324,10 @@
   {
     "client_id": "30366572929406",
     "text": "Top Score"
+  },
+  {
+    "client_id": "30406987696856",
+    "text": "Loading..."
   },
   {
     "client_id": "30481878353035",
@@ -2281,6 +2381,10 @@
     "text": "Account Link Restriction"
   },
   {
+    "client_id": "32649247987875",
+    "text": "Color"
+  },
+  {
     "client_id": "32682479935488",
     "text": "Minigame Boost"
   },
@@ -2323,6 +2427,10 @@
   {
     "client_id": "34588583227975",
     "text": "Player Name"
+  },
+  {
+    "client_id": "34992970959046",
+    "text": "All"
   },
   {
     "client_id": "35121150372082",
@@ -2469,6 +2577,10 @@
     "text": "Fish Guide"
   },
   {
+    "client_id": "38420690915758",
+    "text": "User Settings"
+  },
+  {
     "client_id": "38421319245824",
     "text": "Top Score"
   },
@@ -2533,12 +2645,20 @@
     "text": "Report"
   },
   {
+    "client_id": "39894293149433",
+    "text": "CASUAL TECHNICAL SCORE"
+  },
+  {
     "client_id": "40137923184462",
     "text": "{0}Pt"
   },
   {
     "client_id": "40258732285952",
     "text": "Max"
+  },
+  {
+    "client_id": "40401251106530",
+    "text": "Enter Comment"
   },
   {
     "client_id": "40444467174488",
@@ -2575,6 +2695,10 @@
   {
     "client_id": "41143440703658",
     "text": "DRAW"
+  },
+  {
+    "client_id": "41172884789242",
+    "text": "Survival"
   },
   {
     "client_id": "41173260292621",
@@ -2622,7 +2746,7 @@
   },
   {
     "client_id": "42339233860800",
-    "text": "Battery at <color=#FF3B3B>{0}%</color>."
+    "text": "Low Battery."
   },
   {
     "client_id": "42424252979372",
@@ -2667,6 +2791,10 @@
   {
     "client_id": "43366228056554",
     "text": "Holomem Top 3 Score Rating"
+  },
+  {
+    "client_id": "43385962097271",
+    "text": "All"
   },
   {
     "client_id": "43468231015548",
@@ -2940,6 +3068,10 @@
     "text": "Reset"
   },
   {
+    "client_id": "49947406980451",
+    "text": "Chart Mode has been changed."
+  },
+  {
     "client_id": "50541302871452",
     "text": "Release Bonuses"
   },
@@ -3072,6 +3204,10 @@
     "text": "Preview"
   },
   {
+    "client_id": "55069451344274",
+    "text": "Selected"
+  },
+  {
     "client_id": "55083451363575",
     "text": "Scoring Settings"
   },
@@ -3166,6 +3302,10 @@
   {
     "client_id": "58840207843328",
     "text": "Select"
+  },
+  {
+    "client_id": "58940457660359",
+    "text": "Great"
   },
   {
     "client_id": "58992964395008",
@@ -3290,6 +3430,10 @@
   {
     "client_id": "61831555453580",
     "text": "Will move to the Multiplayer Room once Members join."
+  },
+  {
+    "client_id": "61988506886917",
+    "text": "You cannot edit a Chart that has been published."
   },
   {
     "client_id": "62095738951548",
@@ -3432,6 +3576,10 @@
     "text": "Link"
   },
   {
+    "client_id": "65819586873647",
+    "text": "?"
+  },
+  {
     "client_id": "65927871720978",
     "text": "If left unselected, this Room will be set to public mode."
   },
@@ -3510,6 +3658,10 @@
   {
     "client_id": "67967285092700",
     "text": "Cancel"
+  },
+  {
+    "client_id": "68196342535917",
+    "text": "The player with the best accuracy wins!\nAccuracy is judged up to PERFECT+."
   },
   {
     "client_id": "68201761837224",
@@ -3659,12 +3811,28 @@
     "text": "Upload failed. Save your edits and try again."
   },
   {
+    "client_id": "71638246705370",
+    "text": "EXTRA STAGE"
+  },
+  {
+    "client_id": "71774563378429",
+    "text": "By Song"
+  },
+  {
+    "client_id": "71850393822230",
+    "text": "Display FAST/SLOW Details"
+  },
+  {
     "client_id": "71853605310483",
     "text": "* Check here for perk details."
   },
   {
     "client_id": "72043866727339",
     "text": "<alpha=#A6>Until <alpha=#FF>{0}"
+  },
+  {
+    "client_id": "72059205279371",
+    "text": "Song has been decided."
   },
   {
     "client_id": "72090913100277",
@@ -3751,6 +3919,10 @@
     "text": "pt"
   },
   {
+    "client_id": "76170169391014",
+    "text": "OFF"
+  },
+  {
     "client_id": "76276142347264",
     "text": "No Score Rating"
   },
@@ -3825,6 +3997,14 @@
   {
     "client_id": "78518343260188",
     "text": "Task Completed"
+  },
+  {
+    "client_id": "78542865044465",
+    "text": "Connection Status Display Settings"
+  },
+  {
+    "client_id": "78690035099061",
+    "text": "Damage Notes"
   },
   {
     "client_id": "79038511545755",
@@ -3911,6 +4091,10 @@
     "text": "Bar"
   },
   {
+    "client_id": "80861952854860",
+    "text": "Would you like to exit?"
+  },
+  {
     "client_id": "81079597858151",
     "text": "Tracking Settings"
   },
@@ -3951,6 +4135,10 @@
     "text": "time(s)/month"
   },
   {
+    "client_id": "82234554464525",
+    "text": "Close"
+  },
+  {
     "client_id": "82477563863040",
     "text": "Bloom?"
   },
@@ -3961,6 +4149,14 @@
   {
     "client_id": "82498173694455",
     "text": "Thumbnail erased."
+  },
+  {
+    "client_id": "82503461697392",
+    "text": "Change Comment"
+  },
+  {
+    "client_id": "82637555046662",
+    "text": "Leader"
   },
   {
     "client_id": "82646270076964",
@@ -4015,12 +4211,20 @@
     "text": "YYYY"
   },
   {
+    "client_id": "84430680448925",
+    "text": "Random"
+  },
+  {
     "client_id": "84485149763790",
     "text": "Continue cannot be used in Created Charts."
   },
   {
     "client_id": "84660492733820",
     "text": "Rescued!"
+  },
+  {
+    "client_id": "84735590203175",
+    "text": "There are no rewards in the trial version."
   },
   {
     "client_id": "85110186856764",
@@ -4095,12 +4299,28 @@
     "text": "Holomem Board has been reset."
   },
   {
+    "client_id": "87870506339795",
+    "text": "1s"
+  },
+  {
+    "client_id": "88151636330589",
+    "text": "User Settings"
+  },
+  {
+    "client_id": "88325256154061",
+    "text": "Position"
+  },
+  {
     "client_id": "88553072579496",
     "text": "Members that have enough Pts to Fully Bloom\\nwill be converted into the following items."
   },
   {
     "client_id": "88634430503054",
     "text": "Line"
+  },
+  {
+    "client_id": "89305128459097",
+    "text": "Official Chart"
   },
   {
     "client_id": "89388026070647",
@@ -4127,6 +4347,10 @@
     "text": "4"
   },
   {
+    "client_id": "90694266048776",
+    "text": "This is the trial version of {0}.\\nYou cannot receive rewards from the trial version."
+  },
+  {
     "client_id": "90709488021174",
     "text": "/{0}"
   },
@@ -4137,6 +4361,10 @@
   {
     "client_id": "90889181773740",
     "text": "Progress through the Main Quests first."
+  },
+  {
+    "client_id": "91000654131959",
+    "text": "Event Set Piece Score Up {0}%"
   },
   {
     "client_id": "91041481404042",
@@ -4195,6 +4423,10 @@
     "text": "No Auto"
   },
   {
+    "client_id": "93127471292663",
+    "text": "Display Players mid-Live"
+  },
+  {
     "client_id": "93526182618577",
     "text": "By turning ON [Settings] > [Allow Tracking],\\nwe can provide you relevant ads."
   },
@@ -4238,6 +4470,10 @@
     "text": "There are no available assets to download."
   },
   {
+    "client_id": "94353691833371",
+    "text": "Room Settings"
+  },
+  {
     "client_id": "94377478960752",
     "text": "Sometimes"
   },
@@ -4272,6 +4508,10 @@
   {
     "client_id": "95562304348160",
     "text": "\"{0}\" Member Results"
+  },
+  {
+    "client_id": "96117657835453",
+    "text": "Hold"
   },
   {
     "client_id": "96238335026341",
@@ -4310,6 +4550,10 @@
     "text": "Abuse"
   },
   {
+    "client_id": "97080906030965",
+    "text": "Judgments cannot be displayed in Auto-Mode."
+  },
+  {
     "client_id": "97133390636399",
     "text": "Special Skill"
   },
@@ -4320,6 +4564,10 @@
   {
     "client_id": "97427465917734",
     "text": "Player ID"
+  },
+  {
+    "client_id": "97501534472380",
+    "text": "Back Layer"
   },
   {
     "client_id": "97523040804864",
@@ -4346,12 +4594,20 @@
     "text": "License Number: ID000012096\\nLicense Number: ID000012095"
   },
   {
+    "client_id": "98157801030883",
+    "text": "Member"
+  },
+  {
     "client_id": "98230347325440",
     "text": "Ending the game. Multiple players reached 0 points."
   },
   {
     "client_id": "98291295396749",
     "text": "Number of wins"
+  },
+  {
+    "client_id": "98309416693504",
+    "text": "Host is selecting..."
   },
   {
     "client_id": "98349632871446",
@@ -4368,6 +4624,10 @@
   {
     "client_id": "98654268837929",
     "text": "Titles are distributed based on your ranking every week at the time of update. Titles remain valid until the next update."
+  },
+  {
+    "client_id": "98707362594751",
+    "text": "Go!"
   },
   {
     "client_id": "98726161393050",
@@ -4474,8 +4734,16 @@
     "text": "Create"
   },
   {
+    "client_id": "100276121954290",
+    "text": "Practice Mode"
+  },
+  {
     "client_id": "100706343149568",
     "text": "No Hot Picks Member selected."
+  },
+  {
+    "client_id": "101004192707931",
+    "text": "Return to Start Flag"
   },
   {
     "client_id": "101063876444245",
@@ -4506,6 +4774,10 @@
     "text": "Only one left!"
   },
   {
+    "client_id": "102077023241144",
+    "text": "Practice"
+  },
+  {
     "client_id": "102105613885440",
     "text": "Unlocked!"
   },
@@ -4530,12 +4802,20 @@
     "text": "Editor Settings"
   },
   {
+    "client_id": "103169433903076",
+    "text": "BATTLE SCORE"
+  },
+  {
     "client_id": "103189976460927",
     "text": "Treasure Chest"
   },
   {
     "client_id": "103245813893177",
     "text": "Close"
+  },
+  {
+    "client_id": "103488133981422",
+    "text": "No nodes unlocked."
   },
   {
     "client_id": "103517181140992",
@@ -4622,6 +4902,10 @@
     "text": "The same holomem is already in the lineup.\\nReplace {0}?"
   },
   {
+    "client_id": "106088475778480",
+    "text": "Select Song"
+  },
+  {
     "client_id": "106375436182024",
     "text": "Change"
   },
@@ -4698,12 +4982,20 @@
     "text": "Purchase Confirmation"
   },
   {
+    "client_id": "108659418982584",
+    "text": "Unlock by clearing all Normal STAGES."
+  },
+  {
     "client_id": "108788449468416",
     "text": "Live Outfit"
   },
   {
     "client_id": "108921637702644",
     "text": "Cleared Stage"
+  },
+  {
+    "client_id": "108951562027646",
+    "text": "OFF"
   },
   {
     "client_id": "109116373229048",
@@ -4798,6 +5090,10 @@
     "text": "Achievs"
   },
   {
+    "client_id": "112030697285518",
+    "text": "Claim victory with as few mistakes as possible."
+  },
+  {
     "client_id": "112077237337464",
     "text": "Highlight"
   },
@@ -4846,6 +5142,10 @@
     "text": "You have friend requests."
   },
   {
+    "client_id": "113145111441130",
+    "text": "Random"
+  },
+  {
     "client_id": "113153417482205",
     "text": "Already cleared."
   },
@@ -4862,12 +5162,20 @@
     "text": "Failed to autosave."
   },
   {
+    "client_id": "113830951071624",
+    "text": "Your Technical Success Rate fell below your personal best. Initiating Auto-Retry."
+  },
+  {
     "client_id": "114033147305774",
     "text": "Total"
   },
   {
     "client_id": "114519024433848",
     "text": "Autosave"
+  },
+  {
+    "client_id": "114587314771488",
+    "text": "Play rhythm games with everyone."
   },
   {
     "client_id": "114705467483386",
@@ -4890,6 +5198,10 @@
     "text": "First-time Bonus"
   },
   {
+    "client_id": "115219507062166",
+    "text": "ON"
+  },
+  {
     "client_id": "115360050379988",
     "text": "Off"
   },
@@ -4904,6 +5216,10 @@
   {
     "client_id": "115592316850676",
     "text": "This chapter is not open yet."
+  },
+  {
+    "client_id": "115912585505085",
+    "text": "Variety Battle"
   },
   {
     "client_id": "116144009142970",
@@ -4942,16 +5258,36 @@
     "text": "Transfer from another device"
   },
   {
+    "client_id": "117345441166061",
+    "text": "Start"
+  },
+  {
     "client_id": "117402042571226",
     "text": "Minigame Boost Recovery"
+  },
+  {
+    "client_id": "117515502089251",
+    "text": "Start Practice Mode?"
   },
   {
     "client_id": "117565154431849",
     "text": "Purchase Limit"
   },
   {
+    "client_id": "117572914910701",
+    "text": "A GREAT & below Judgment Timing was registered. Initiating Auto-Retry."
+  },
+  {
+    "client_id": "117601021709254",
+    "text": "You cannot log in using your Link ID because the maximum number of failed password attempts has been exceeded.\\n\\nPlease contact support using the button below."
+  },
+  {
     "client_id": "117619338862592",
     "text": "Score"
+  },
+  {
+    "client_id": "117712053203604",
+    "text": "Always"
   },
   {
     "client_id": "117728133083580",
@@ -5002,6 +5338,10 @@
     "text": "Legal Notices"
   },
   {
+    "client_id": "119513058344891",
+    "text": "Decoration Notes"
+  },
+  {
     "client_id": "119854367263277",
     "text": "LEVEL UP!"
   },
@@ -5024,6 +5364,10 @@
   {
     "client_id": "120336570022113",
     "text": "Switch Display"
+  },
+  {
+    "client_id": "120344576619514",
+    "text": "Auto-Retry is disabled for this Live."
   },
   {
     "client_id": "120378740208612",
@@ -5118,6 +5462,10 @@
     "text": "Event Bonus"
   },
   {
+    "client_id": "123796436563039",
+    "text": "±{0}"
+  },
+  {
     "client_id": "123801771485454",
     "text": "Draw Count"
   },
@@ -5158,12 +5506,20 @@
     "text": "Passive Skill"
   },
   {
+    "client_id": "125212361196912",
+    "text": "The player with the fewest misses wins!\nOnly MISS judgments will be counted."
+  },
+  {
     "client_id": "125270632311689",
     "text": "The result of this match (for rewards, missions etc.) will not be counted. Surrender?"
   },
   {
     "client_id": "125434725097472",
     "text": "Preset {0}"
+  },
+  {
+    "client_id": "125487189188859",
+    "text": "Would you like to update\nthe information for this Chart?"
   },
   {
     "client_id": "125522077865553"
@@ -5231,6 +5587,10 @@
   {
     "client_id": "127934770797299",
     "text": "-"
+  },
+  {
+    "client_id": "128084734199749",
+    "text": "Display PERFECT+"
   },
   {
     "client_id": "128252571554331",
@@ -5373,12 +5733,20 @@
     "text": "Sound Settings"
   },
   {
+    "client_id": "130725211839367",
+    "text": "Chart Mode"
+  },
+  {
     "client_id": "131176101072530",
     "text": "Play with the same Members?"
   },
   {
     "client_id": "131294453451120",
     "text": "Survival Time:"
+  },
+  {
+    "client_id": "131319094458144",
+    "text": "Comment"
   },
   {
     "client_id": "131323494650194",
@@ -5421,12 +5789,20 @@
     "text": "From"
   },
   {
+    "client_id": "132481173101661",
+    "text": "OFF"
+  },
+  {
     "client_id": "132588537128607",
     "text": "If no input is detected, you will be forcibly removed."
   },
   {
     "client_id": "132854078882640",
     "text": "Score Up {0}%"
+  },
+  {
+    "client_id": "132926444470326",
+    "text": "SP Skill Line"
   },
   {
     "client_id": "132965218279424",
@@ -5461,6 +5837,10 @@
     "text": "mm:ss"
   },
   {
+    "client_id": "134339630971551",
+    "text": "Casual Technical"
+  },
+  {
     "client_id": "134459146836631",
     "text": "No available Members are set."
   },
@@ -5489,12 +5869,20 @@
     "text": "Connect Bonus"
   },
   {
+    "client_id": "134960679755822",
+    "text": "Song Selection in Progress..."
+  },
+  {
     "client_id": "134992257568524",
     "text": "You can play Card of Greed."
   },
   {
     "client_id": "135020224639875",
     "text": "* If multiple are set, the bonus effect will only apply to one holomem"
+  },
+  {
+    "client_id": "135040103642089",
+    "text": "Remove"
   },
   {
     "client_id": "135156129110373",
@@ -5609,6 +5997,10 @@
     "text": "[For Steam users]\\nPlease enter your transaction ID."
   },
   {
+    "client_id": "137156829852432",
+    "text": "Mode Settings"
+  },
+  {
     "client_id": "137220608965634",
     "text": "Tap Effect"
   },
@@ -5627,6 +6019,10 @@
   {
     "client_id": "137671483481549",
     "text": "Friend Preview"
+  },
+  {
+    "client_id": "137879362316400",
+    "text": "ON"
   },
   {
     "client_id": "137970202831969",
@@ -5659,6 +6055,10 @@
   {
     "client_id": "138656132069497",
     "text": "By completing this purchase, I acknowledge that I am purchasing a license to use the digital content specified in the terms of this license agreement. I expressly consent to the immediate download of the digital content upon purchase and acknowledge that my right of withdrawal will terminate once the download has commenced."
+  },
+  {
+    "client_id": "138772508334761",
+    "text": "Press the Play button to start"
   },
   {
     "client_id": "138797272055446",
@@ -5753,6 +6153,10 @@
     "text": "Key Configuration (Movement)"
   },
   {
+    "client_id": "140496435270591",
+    "text": "Other Settings"
+  },
+  {
     "client_id": "140638702932876",
     "text": "You do not own this Fan Badge."
   },
@@ -5767,6 +6171,10 @@
   {
     "client_id": "140883373011756",
     "text": "Bait"
+  },
+  {
+    "client_id": "140963589880400",
+    "text": "Continue"
   },
   {
     "client_id": "141028108199085",
@@ -5799,6 +6207,10 @@
   {
     "client_id": "142089776552336",
     "text": "Skip"
+  },
+  {
+    "client_id": "142105428191078",
+    "text": "holomem"
   },
   {
     "client_id": "142197475622576",
@@ -5853,6 +6265,10 @@
     "text": "Autosaving..."
   },
   {
+    "client_id": "143788985559404",
+    "text": "LIFE 0"
+  },
+  {
     "client_id": "144177449880077",
     "text": "Visit Dream Park!"
   },
@@ -5863,6 +6279,10 @@
   {
     "client_id": "144534005657350",
     "text": "Rankings: For Mobile only."
+  },
+  {
+    "client_id": "145622932548740",
+    "text": "GREAT & below"
   },
   {
     "client_id": "145692951097382",
@@ -5981,6 +6401,10 @@
     "text": "*Set to “ON” when you do not wish your Name or Profile to be visible in Multiplayer."
   },
   {
+    "client_id": "149336019264877",
+    "text": "Keep your Life up and survive as long as you can."
+  },
+  {
     "client_id": "149512187132494",
     "text": "STAGE {0}"
   },
@@ -6049,8 +6473,16 @@
     "text": "Linking complete."
   },
   {
+    "client_id": "151508722521217",
+    "text": "Selected by Host"
+  },
+  {
     "client_id": "151621370103223",
     "text": "Your turn"
+  },
+  {
+    "client_id": "152308351336315",
+    "text": "You can Play Test locked Minigames!"
   },
   {
     "client_id": "152357530716003",
@@ -6081,6 +6513,10 @@
     "text": "x{0}.{1}"
   },
   {
+    "client_id": "153351511679343",
+    "text": "Select Song"
+  },
+  {
     "client_id": "153388027186849",
     "text": "The current Holomem Board will be overwritten."
   },
@@ -6099,6 +6535,10 @@
   {
     "client_id": "153809459990281",
     "text": "Transfer from another device"
+  },
+  {
+    "client_id": "153832083789339",
+    "text": "Retry Conditions"
   },
   {
     "client_id": "154255698476030",
@@ -6184,6 +6624,10 @@
     "text": "Relay: Ignore"
   },
   {
+    "client_id": "155969080885588",
+    "text": "Top Right"
+  },
+  {
     "client_id": "155989151875582",
     "text": "Achievs"
   },
@@ -6198,6 +6642,10 @@
   {
     "client_id": "156325844771585",
     "text": "Training Tips"
+  },
+  {
+    "client_id": "156342433334199",
+    "text": "Below the specified Technical Success Rate"
   },
   {
     "client_id": "156542151413959",
@@ -6218,6 +6666,10 @@
   {
     "client_id": "157349320957352",
     "text": "No eligible events."
+  },
+  {
+    "client_id": "157375310218802",
+    "text": "Select Mode"
   },
   {
     "client_id": "157601853239892",
@@ -6250,6 +6702,10 @@
   {
     "client_id": "158387025029143",
     "text": "Custom Template registered."
+  },
+  {
+    "client_id": "158419275522968",
+    "text": "Got it!"
   },
   {
     "client_id": "158575488852231",
@@ -6288,6 +6744,14 @@
     "text": "Retry Challenge"
   },
   {
+    "client_id": "159402742816966",
+    "text": "GOOD & below"
+  },
+  {
+    "client_id": "159452798435257",
+    "text": "Display Difficulty"
+  },
+  {
     "client_id": "159468320072058",
     "text": "Choose the first holomem to play."
   },
@@ -6304,6 +6768,10 @@
     "text": "MM/dd/yyyy HH:mm"
   },
   {
+    "client_id": "160432057274855",
+    "text": "Back to Start"
+  },
+  {
     "client_id": "160894170656063",
     "text": "Details"
   },
@@ -6316,12 +6784,24 @@
     "text": "3840x1600"
   },
   {
+    "client_id": "161035470688210",
+    "text": "Trial Version"
+  },
+  {
     "client_id": "161146040694102",
     "text": "Locked Minigame"
   },
   {
     "client_id": "161303449705437",
     "text": "Join Multi Room"
+  },
+  {
+    "client_id": "161470269851773",
+    "text": "Technical Success Rate below Personal Best"
+  },
+  {
+    "client_id": "161614277773940",
+    "text": "Which one will you choose?"
   },
   {
     "client_id": "161914346838864",
@@ -6372,6 +6852,10 @@
     "text": "Stage skipped."
   },
   {
+    "client_id": "163265867408123",
+    "text": "Display Ranking"
+  },
+  {
     "client_id": "163370928103424",
     "text": "GREAT"
   },
@@ -6396,6 +6880,10 @@
     "text": "O"
   },
   {
+    "client_id": "163778413626023",
+    "text": "Overall Boost"
+  },
+  {
     "client_id": "163827912454186",
     "text": "Coins Owned"
   },
@@ -6406,6 +6894,10 @@
   {
     "client_id": "164035428014289",
     "text": "Not enough Live Boost Drink to be able to recover."
+  },
+  {
+    "client_id": "164064543277201",
+    "text": "Host is selecting difficulty..."
   },
   {
     "client_id": "164191669526364",
@@ -6548,6 +7040,10 @@
     "text": "Earned the Holomem Score Rating Title."
   },
   {
+    "client_id": "167976924285250",
+    "text": "Got it!"
+  },
+  {
     "client_id": "168084720924142",
     "text": "To Title"
   },
@@ -6556,12 +7052,20 @@
     "text": "Holomem Board"
   },
   {
+    "client_id": "168883705256767",
+    "text": "By Chart"
+  },
+  {
     "client_id": "169233398374950",
     "text": "Use a Skill!"
   },
   {
     "client_id": "169343943653646",
     "text": "Calculating"
+  },
+  {
+    "client_id": "169452895717730",
+    "text": "Your Technical Success Rate fell below {0}%. Initiating Auto-Retry."
   },
   {
     "client_id": "169760510271488",
@@ -6592,6 +7096,10 @@
     "text": "Number of Exchanges"
   },
   {
+    "client_id": "171043070946399",
+    "text": "You cannot set all widths to 0."
+  },
+  {
     "client_id": "171092172460353",
     "text": "Underway"
   },
@@ -6616,6 +7124,14 @@
     "text": "No undos remaining."
   },
   {
+    "client_id": "171729332525033",
+    "text": "Miss Count"
+  },
+  {
+    "client_id": "171740207433172",
+    "text": "Bad"
+  },
+  {
     "client_id": "171798413815662",
     "text": "PickUP"
   },
@@ -6632,8 +7148,16 @@
     "text": "Can’t save because the chart data exceeds your storage limit."
   },
   {
+    "client_id": "172590966456879",
+    "text": "Waiting for the host to choose..."
+  },
+  {
     "client_id": "172762172623826",
     "text": "You need to unblock this Friend to proceed."
+  },
+  {
+    "client_id": "172817857466782",
+    "text": "A Live Battle where accuracy makes the difference."
   },
   {
     "client_id": "172892988938440",
@@ -6654,6 +7178,10 @@
   {
     "client_id": "173367440734200",
     "text": "Judgement Skill Effects Text"
+  },
+  {
+    "client_id": "173680704861023",
+    "text": "Join Room"
   },
   {
     "client_id": "174176891379905",
@@ -6720,6 +7248,10 @@
     "text": "Not enough available Members."
   },
   {
+    "client_id": "175867995393120",
+    "text": "Difficulty locked in!"
+  },
+  {
     "client_id": "176058017407564",
     "text": "Song already unlocked."
   },
@@ -6774,6 +7306,10 @@
   {
     "client_id": "177640489442371",
     "text": "Boards Unlocked"
+  },
+  {
+    "client_id": "177745937576792",
+    "text": "5s"
   },
   {
     "client_id": "178154390868840",
@@ -6836,6 +7372,10 @@
     "text": "Undo"
   },
   {
+    "client_id": "179811178809358",
+    "text": "There is an area where the number of Notes placed in a single bar exceeds the limit by {0}, so Chart cannot be published."
+  },
+  {
     "client_id": "179877316245102",
     "text": "An unexpected error occurred."
   },
@@ -6864,6 +7404,10 @@
     "text": "Inventory"
   },
   {
+    "client_id": "180632908286929",
+    "text": "By Technical Success Rate"
+  },
+  {
     "client_id": "180999255698412",
     "text": "COMPLETED!"
   },
@@ -6888,12 +7432,20 @@
     "text": "Return to Park"
   },
   {
+    "client_id": "182361469853591",
+    "text": "Unlock by completing STAGE {0}."
+  },
+  {
     "client_id": "182419864608014",
     "text": "Stealth"
   },
   {
     "client_id": "182486866375855",
     "text": "Remove"
+  },
+  {
+    "client_id": "182489590338951",
+    "text": "Gradation"
   },
   {
     "client_id": "182589729548169",
@@ -6904,6 +7456,10 @@
     "text": "Benefits are available only while subscribed.\nPerks that were bought with Menshi Medals can still be used after unsubscribing."
   },
   {
+    "client_id": "182885110092606",
+    "text": "Cannot be selected because player(s) are unable to play."
+  },
+  {
     "client_id": "182931501278914",
     "text": "Item Details"
   },
@@ -6912,12 +7468,20 @@
     "text": "You have no Bonus-elegible Members."
   },
   {
+    "client_id": "183413041025323",
+    "text": "24 Division Lane"
+  },
+  {
     "client_id": "183485597003467",
     "text": "Current Red Diamonds"
   },
   {
     "client_id": "183556683804959",
     "text": "Apply to all songs"
+  },
+  {
+    "client_id": "183659511418493",
+    "text": "Normal"
   },
   {
     "client_id": "183895730032923",
@@ -6950,6 +7514,14 @@
   {
     "client_id": "184694016466944",
     "text": "Items Received"
+  },
+  {
+    "client_id": "184770510617139",
+    "text": "You cannot change this setting when the PERFECT+ Display Setting is turned off."
+  },
+  {
+    "client_id": "184797192630535",
+    "text": "Everyone"
   },
   {
     "client_id": "185216183292804",
@@ -7012,6 +7584,10 @@
     "text": "Live Together"
   },
   {
+    "client_id": "186632413782162",
+    "text": "Miss"
+  },
+  {
     "client_id": "187158716862246",
     "text": "Check Minigame Boost"
   },
@@ -7048,6 +7624,10 @@
     "text": "Reason for account recovery request"
   },
   {
+    "client_id": "188005818231793",
+    "text": "Long Notes"
+  },
+  {
     "client_id": "188187922747895",
     "text": "You have not read this story. Would you like to skip it?"
   },
@@ -7056,12 +7636,24 @@
     "text": "Rewards"
   },
   {
+    "client_id": "188207535918899",
+    "text": "Display Note Layer Colors"
+  },
+  {
     "client_id": "188295457727941",
     "text": "Current Minigame Boost is below the set amount to use.\\nStart the Minigame anyway?"
   },
   {
+    "client_id": "189198490737687",
+    "text": "TECHNICAL"
+  },
+  {
     "client_id": "189256483594240",
     "text": "Required Items"
+  },
+  {
+    "client_id": "189298361152494",
+    "text": "Front Layer"
   },
   {
     "client_id": "189442913582830",
@@ -7078,6 +7670,10 @@
   {
     "client_id": "190246224734835",
     "text": "Live"
+  },
+  {
+    "client_id": "190400175417036",
+    "text": "Not Owned"
   },
   {
     "client_id": "190776526102413",
@@ -7144,6 +7740,14 @@
     "text": "Not enough Diamonds to be able to recover."
   },
   {
+    "client_id": "193000440397698",
+    "text": "Link Password Restrictions"
+  },
+  {
+    "client_id": "193296096470029",
+    "text": "Only the host can choose the difficulty."
+  },
+  {
     "client_id": "193613022522218",
     "text": "Size"
   },
@@ -7193,6 +7797,10 @@
   {
     "client_id": "196122326344394",
     "text": "* For payment timing and method, service availability period, application period, cancellation, and refunds, check here."
+  },
+  {
+    "client_id": "196379363053040",
+    "text": "-"
   },
   {
     "client_id": "196566863118582",
@@ -7335,6 +7943,10 @@
     "text": "..."
   },
   {
+    "client_id": "201431955380773",
+    "text": "Score"
+  },
+  {
     "client_id": "201583456983557",
     "text": "Notes Amount Details"
   },
@@ -7393,6 +8005,10 @@
   {
     "client_id": "204208287742737",
     "text": "Load this preset?"
+  },
+  {
+    "client_id": "204339618055152",
+    "text": "Variety Battle"
   },
   {
     "client_id": "204343453307638",
@@ -7596,6 +8212,10 @@
     "text": "Story is fully unlocked."
   },
   {
+    "client_id": "208424142350625",
+    "text": "Please set the loop duration to at least 1 second."
+  },
+  {
     "client_id": "208775052353536",
     "text": "{0}<alpha=#8c>"
   },
@@ -7604,8 +8224,16 @@
     "text": "."
   },
   {
+    "client_id": "208980574931399",
+    "text": "Hide Ranking"
+  },
+  {
     "client_id": "209058176262144",
     "text": "Switch"
+  },
+  {
+    "client_id": "209085482961381",
+    "text": "EXTRA\\nLv."
   },
   {
     "client_id": "209105290294803",
@@ -7638,6 +8266,10 @@
   {
     "client_id": "209927995320994",
     "text": "Thanks!"
+  },
+  {
+    "client_id": "210082414939568",
+    "text": "A GOOD & below Judgment Timing was registered. Initiating Auto-Retry."
   },
   {
     "client_id": "210137937140896",
@@ -7696,6 +8328,10 @@
     "text": "Cancel"
   },
   {
+    "client_id": "211300907367849",
+    "text": "This setting does not affect other players."
+  },
+  {
     "client_id": "211372609144403",
     "text": "Dot"
   },
@@ -7724,6 +8360,14 @@
     "text": "*Secret Mode cannot be used in Private Room."
   },
   {
+    "client_id": "212502497623783",
+    "text": "Perfect+"
+  },
+  {
+    "client_id": "212571802931969",
+    "text": "Create"
+  },
+  {
     "client_id": "212786293275969",
     "text": "Could not connect. The Room is full."
   },
@@ -7750,6 +8394,10 @@
   {
     "client_id": "214354357688988",
     "text": "/{0}"
+  },
+  {
+    "client_id": "214412909156207",
+    "text": "Show"
   },
   {
     "client_id": "214489392932621",
@@ -7828,12 +8476,20 @@
     "text": "MM/dd HH:mm"
   },
   {
+    "client_id": "216234295368289",
+    "text": "When the speed is adjusted, only the metronome will play."
+  },
+  {
     "client_id": "216580799841818",
     "text": "<size={0}>{1}</size> <color=#62628E8c>More</color>"
   },
   {
     "client_id": "216591171102612",
     "text": "Selecting..."
+  },
+  {
+    "client_id": "216669362796530",
+    "text": "Unavailable on the Steam version."
   },
   {
     "client_id": "216693191708177",
@@ -7882,6 +8538,10 @@
   {
     "client_id": "218149562304581",
     "text": "The bait is gone..."
+  },
+  {
+    "client_id": "218298742765892",
+    "text": "The player with the highest Battle Score wins!\nHigher difficulties will let you earn more Battle Score."
   },
   {
     "client_id": "218328455146562",
@@ -7950,6 +8610,10 @@
   {
     "client_id": "220419032519485",
     "text": "OK"
+  },
+  {
+    "client_id": "220464175190651",
+    "text": "Room settings have been changed."
   },
   {
     "client_id": "220628295470740",
@@ -8036,12 +8700,20 @@
     "text": "Holomem Rank"
   },
   {
+    "client_id": "224292929792870",
+    "text": "Random"
+  },
+  {
     "client_id": "224294029221888",
     "text": "Results"
   },
   {
     "client_id": "224373229138554",
     "text": "Would you like to continue?"
+  },
+  {
+    "client_id": "224656816611129",
+    "text": "PERFECT & below"
   },
   {
     "client_id": "224877336387823",
@@ -8064,6 +8736,10 @@
     "text": "<alpha=#A6>From <alpha=#FF>{0}"
   },
   {
+    "client_id": "225731289836831",
+    "text": "Create a Room"
+  },
+  {
     "client_id": "225811701359040",
     "text": "Inappropriate chart detected."
   },
@@ -8082,6 +8758,10 @@
   {
     "client_id": "225949463045826",
     "text": "If an error or disconnection occurs during purchasing,\\nit can be completed here."
+  },
+  {
+    "client_id": "226072947588396",
+    "text": "TECHNICAL SCORE"
   },
   {
     "client_id": "226228688755941",
@@ -8208,6 +8888,14 @@
     "text": "Surrender"
   },
   {
+    "client_id": "229741583691871",
+    "text": "Notes cannot be placed because the selected layer is hidden."
+  },
+  {
+    "client_id": "229756730642859",
+    "text": "Only when changed"
+  },
+  {
     "client_id": "229866390281079",
     "text": "Max. Lv. {0}"
   },
@@ -8224,12 +8912,20 @@
     "text": "Secured!"
   },
   {
+    "client_id": "230406707353304",
+    "text": "EXTRA Lv."
+  },
+  {
     "client_id": "230530940598891",
     "text": "Sent"
   },
   {
     "client_id": "230540083217421",
     "text": "Live Quality Settings"
+  },
+  {
+    "client_id": "230620401035507",
+    "text": "Center"
   },
   {
     "client_id": "231110758901661",
@@ -8308,8 +9004,16 @@
     "text": "Registered device name"
   },
   {
+    "client_id": "233532888894483",
+    "text": "Select Difficulty"
+  },
+  {
     "client_id": "234003510176948",
     "text": "u"
+  },
+  {
+    "client_id": "234044484897967",
+    "text": "Display Technical Success Rate"
   },
   {
     "client_id": "234063061226333",
@@ -8368,8 +9072,16 @@
     "text": "This data will be transferred"
   },
   {
+    "client_id": "235859162635270",
+    "text": "Pause Settings"
+  },
+  {
     "client_id": "235905896600571",
     "text": "Photo saved."
+  },
+  {
+    "client_id": "235974319132185",
+    "text": "Note Options"
   },
   {
     "client_id": "236012900179968",
@@ -8400,6 +9112,10 @@
     "text": "One facility left!"
   },
   {
+    "client_id": "236659264254044",
+    "text": "Perfect"
+  },
+  {
     "client_id": "236929697570053",
     "text": "Chart Info"
   },
@@ -8428,6 +9144,10 @@
     "text": "x"
   },
   {
+    "client_id": "238445384466984",
+    "text": "Display Layer"
+  },
+  {
     "client_id": "238514410711641",
     "text": "[For Andrioid users]\\nPlease enter your GPA number."
   },
@@ -8436,8 +9156,16 @@
     "text": "Original Chart published!"
   },
   {
+    "client_id": "239591748734805",
+    "text": "The number of Notes placed in a single bar exceeds the limit by {0}."
+  },
+  {
     "client_id": "239605525871475",
     "text": "th"
+  },
+  {
+    "client_id": "239671645462307",
+    "text": "Right Convergence"
   },
   {
     "client_id": "240007004250112",
@@ -8508,6 +9236,10 @@
     "text": "No Obstacles"
   },
   {
+    "client_id": "242487437118915",
+    "text": "Settings"
+  },
+  {
     "client_id": "242594053610408",
     "text": "Required Unit Score: {0}"
   },
@@ -8530,6 +9262,10 @@
   {
     "client_id": "243254070276837",
     "text": "Discard current changes and exit options.\\nProceed?"
+  },
+  {
+    "client_id": "243506432173149",
+    "text": "Everyone"
   },
   {
     "client_id": "243569932009487",
@@ -8562,6 +9298,10 @@
   {
     "client_id": "244483943030784",
     "text": "Save the current Chart and exit?"
+  },
+  {
+    "client_id": "244685077847255",
+    "text": "Life reached 0. Initiating Auto-Retry."
   },
   {
     "client_id": "244767353486544",
@@ -8612,6 +9352,14 @@
     "text": "To Multiplayer"
   },
   {
+    "client_id": "246685077847256",
+    "text": "Auto-Retry ON"
+  },
+  {
+    "client_id": "246685077847257",
+    "text": "Auto-Playing"
+  },
+  {
     "client_id": "246712804519391",
     "text": "HoloPassport updated."
   },
@@ -8646,6 +9394,10 @@
   {
     "client_id": "247178928037429",
     "text": "FAST/SLOW Scoring Position"
+  },
+  {
+    "client_id": "247391782904767",
+    "text": "Select Difficulty"
   },
   {
     "client_id": "247502740254085",
@@ -8694,6 +9446,10 @@
   {
     "client_id": "248908092650803",
     "text": "Song Level"
+  },
+  {
+    "client_id": "249014520473563",
+    "text": "Pause Button"
   },
   {
     "client_id": "249344955150446",
@@ -8824,6 +9580,10 @@
     "text": "Discard"
   },
   {
+    "client_id": "251537961111863",
+    "text": "Left Convergence"
+  },
+  {
     "client_id": "251563191747909",
     "text": "Check set Outfit\\neffects."
   },
@@ -8854,6 +9614,14 @@
   {
     "client_id": "252154870786592",
     "text": "Download has completed."
+  },
+  {
+    "client_id": "252249945407036",
+    "text": "Song/Park"
+  },
+  {
+    "client_id": "252260684155734",
+    "text": "Practice"
   },
   {
     "client_id": "252306265464832",
@@ -9078,6 +9846,18 @@
     "text": "Construct Facility"
   },
   {
+    "client_id": "258761584020244",
+    "text": "All Ready!"
+  },
+  {
+    "client_id": "258761584020245",
+    "text": "Has Chosen"
+  },
+  {
+    "client_id": "259176057402922",
+    "text": "Would you like to continue Practice Mode?"
+  },
+  {
     "client_id": "259574058558188",
     "text": "Live Boost is full!"
   },
@@ -9166,7 +9946,7 @@
   },
   {
     "client_id": "262333984965941",
-    "text": "* The above contents are subject to change in the future. The values shown are for when Level/Bloom Stage is at maximum."
+    "text": "* The above contents are subject to change in the future.\\nThe values shown are for when Level/Bloom Stage is at maximum."
   },
   {
     "client_id": "262530360242967",
@@ -9193,6 +9973,10 @@
     "text": "Unlock by progressing through Main Quests."
   },
   {
+    "client_id": "263253132358896",
+    "text": "Hide Player Info"
+  },
+  {
     "client_id": "263289128963483",
     "text": "A ton of balls has appeared!"
   },
@@ -9215,6 +9999,10 @@
   {
     "client_id": "264079956936260",
     "text": "Other"
+  },
+  {
+    "client_id": "264207336628335",
+    "text": "Tap"
   },
   {
     "client_id": "264251913561012",
@@ -9259,6 +10047,10 @@
   {
     "client_id": "265782540401848",
     "text": "{0}x{1}"
+  },
+  {
+    "client_id": "265794542151935",
+    "text": "Display Settings"
   },
   {
     "client_id": "265843682646413",
@@ -9313,6 +10105,10 @@
     "text": "Turtle"
   },
   {
+    "client_id": "267375285321236",
+    "text": "A Live Battle you can enjoy with any team."
+  },
+  {
     "client_id": "267571060367360",
     "text": "Not Enough Minigame Boosts"
   },
@@ -9339,6 +10135,14 @@
   {
     "client_id": "268226673330900",
     "text": "All Prank Gang members captured!"
+  },
+  {
+    "client_id": "268589932863603",
+    "text": "There is an area where the number of Notes placed in a single bar exceeds the limit by {0}. The Chart cannot be saved."
+  },
+  {
+    "client_id": "268650837950239",
+    "text": "Official"
   },
   {
     "client_id": "268935746052096",
@@ -9397,12 +10201,24 @@
     "text": "　"
   },
   {
+    "client_id": "270303707592066",
+    "text": "The Ultimate Live Battle. Everything up to PERFECT+ counts."
+  },
+  {
+    "client_id": "270308658449484",
+    "text": "Good"
+  },
+  {
     "client_id": "270691929960861",
     "text": "Rewards Earned"
   },
   {
     "client_id": "270696856641536",
     "text": "Details"
+  },
+  {
+    "client_id": "270756554632886",
+    "text": "PERFECT+ Display Settings"
   },
   {
     "client_id": "270790040880878",
@@ -9449,6 +10265,10 @@
     "text": "Deletion of basic effects"
   },
   {
+    "client_id": "272036891133336",
+    "text": "Technical Score"
+  },
+  {
     "client_id": "272113877891116",
     "text": "Last update {0}"
   },
@@ -9475,6 +10295,10 @@
   {
     "client_id": "273356968496714",
     "text": "Display Scoring"
+  },
+  {
+    "client_id": "273402580942587",
+    "text": "Variety Room Settings"
   },
   {
     "client_id": "273503382580827",
@@ -9544,12 +10368,20 @@
     "text": "* Sharing is not available on PC."
   },
   {
+    "client_id": "275425201188752",
+    "text": "Contact Us"
+  },
+  {
     "client_id": "276061788727443",
     "text": "Chart Creation Restriction"
   },
   {
     "client_id": "276154225334564",
     "text": "Quit\\nGame"
+  },
+  {
+    "client_id": "276174163863484",
+    "text": "Host"
   },
   {
     "client_id": "276269945305094",
@@ -9588,6 +10420,10 @@
     "text": "Required Materials"
   },
   {
+    "client_id": "276948658413809",
+    "text": "Three Colors"
+  },
+  {
     "client_id": "277256852272826",
     "text": "The following information will be hidden from other players in Multiplayer."
   },
@@ -9600,12 +10436,28 @@
     "text": "If a team has too many or too few members, members will be selected by lottery."
   },
   {
+    "client_id": "277686423646796",
+    "text": "Chart Chosen!"
+  },
+  {
     "client_id": "277763991298048",
     "text": "Quest"
   },
   {
     "client_id": "277810522906624",
     "text": "Explore Dream Park!"
+  },
+  {
+    "client_id": "277904781760419",
+    "text": "Display Ranking during Live"
+  },
+  {
+    "client_id": "278190129053622",
+    "text": "You cannot set the width to 0 repeatedly."
+  },
+  {
+    "client_id": "278393927045662",
+    "text": "Exchange {0} for the Member?"
   },
   {
     "client_id": "278491633657704",
@@ -9664,6 +10516,10 @@
     "text": "AP&FC"
   },
   {
+    "client_id": "280172384276769",
+    "text": "Create Chart"
+  },
+  {
     "client_id": "280248724805006",
     "text": "S"
   },
@@ -9678,6 +10534,10 @@
   {
     "client_id": "280590325374976",
     "text": "Cancel"
+  },
+  {
+    "client_id": "281307799042274",
+    "text": "Already Owned"
   },
   {
     "client_id": "281938455420928",
@@ -9698,6 +10558,74 @@
   {
     "client_id": "283397191360512",
     "text": "Set"
+  },
+  {
+    "client_id": "286610000000001",
+    "text": "{0} \"{1}\" Member Results"
+  },
+  {
+    "client_id": "286610000000003",
+    "text": "End Time"
+  },
+  {
+    "client_id": "286610000000004",
+    "text": "LIFE"
+  },
+  {
+    "client_id": "286610000100001",
+    "text": "Show Player List"
+  },
+  {
+    "client_id": "286610000100002",
+    "text": "Display Ranking"
+  },
+  {
+    "client_id": "286610000100003",
+    "text": "Header"
+  },
+  {
+    "client_id": "286610000100004",
+    "text": "Lane"
+  },
+  {
+    "client_id": "286610000100005",
+    "text": "Score Display (Lane)"
+  },
+  {
+    "client_id": "286610000100006",
+    "text": "Score"
+  },
+  {
+    "client_id": "286610000100007",
+    "text": "Technical"
+  },
+  {
+    "client_id": "286610000100008",
+    "text": "Casual Technical"
+  },
+  {
+    "client_id": "286610000100009",
+    "text": "Miss Count"
+  },
+  {
+    "client_id": "286610000100010",
+    "text": "Survival"
+  },
+  {
+    "client_id": "286610000100011",
+    "text": "Score Difference from Other Players"
+  },
+  {
+    "client_id": "286610000100012",
+    "text": "Above Judgment"
+  },
+  {
+    "client_id": "286610000100013",
+    "text": "Top Right"
+  },
+  {
+    "client_id": "286610000100014",
+    "text": "OFF"
   },
   {
     "client_id": "292814650018441",
@@ -13293,6 +14221,10 @@
     "text": "Parameters"
   },
   {
+    "client_id": "881642910900001",
+    "text": "Room Name"
+  },
+  {
     "client_id": "882821452324864",
     "text": "Type"
   },
@@ -14039,6 +14971,14 @@
   {
     "client_id": "998708527194112",
     "text": "Play"
+  },
+  {
+    "client_id": "1073028890669282",
+    "text": "Waiting for other players..."
+  },
+  {
+    "client_id": "3830214449930292",
+    "text": "Decoration Note Width"
   },
   {
     "client_id": "24256062688589825",

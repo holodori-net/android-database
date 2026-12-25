@@ -228,6 +228,18 @@
     "text": "Holo成員Rank"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+    "text": "彩色"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+    "text": "顯示"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+    "text": "設置"
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-title",
     "text": "培育成員吧！"
   },
@@ -246,6 +258,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-title",
     "text": "允許自動遊玩"
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-title",
+    "text": "自動重新挑戰"
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-title",
@@ -269,7 +285,7 @@
   },
   {
     "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
-    "text": "SLOW・FAST顯示"
+    "text": "FAST/SLOW顯示"
   },
   {
     "id": "la-tips-hint-live_option_detail_fever_effect_setting-title",
@@ -292,6 +308,14 @@
     "text": "顯示小節線"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-title",
+    "text": "暫停鍵"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+    "text": "PERFECT+顯示"
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-title",
     "text": "節奏輔助"
   },
@@ -310,6 +334,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title",
     "text": "判定文字上的技能效果"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+    "text": "重新挑戰時跳過動畫"
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-title",
@@ -338,6 +366,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-title",
     "text": "點擊時震動"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+    "text": "技術達成率顯示"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+    "text": "FAST/SLOW詳細顯示"
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_setting-title",
@@ -480,6 +516,38 @@
     "text": "解鎖Holo成員面板吧！"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-title",
+    "text": "選擇模式"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-title",
+    "text": "玩家一覽"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-title",
+    "text": "頂部"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+    "text": "軌道"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-title",
+    "text": "與其他玩家的分數差距"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-title",
+    "text": "顯示分數（軌道）"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-title",
+    "text": "歡樂大對決 房間設定"
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-title",
+    "text": "玩家設定"
+  },
+  {
     "id": "la-tips-hint-marathon_mission-title",
     "text": "分數挑戰活動"
   },
@@ -522,6 +590,10 @@
   {
     "id": "la-tips-live-title",
     "text": "隊伍"
+  },
+  {
+    "id": "la-tips-live_practice-title",
+    "text": "練習模式"
   },
   {
     "id": "la-tips-live_tower-title",

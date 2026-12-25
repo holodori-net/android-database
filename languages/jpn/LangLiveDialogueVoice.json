@@ -1,5 +1,9 @@
 [
   {
+    "id": "la-name_cv-live_dial_chr-00001_00001-5-uniq-0101-00_myself",
+    "text": "【一緒に夢へと駆け抜けて そら】SPスキル"
+  },
+  {
     "id": "la-name_cv-live_dial_chr-00002_00002-5-uniq-0104-00_myself",
     "text": "【高性能なボクと紅葉デート ロボ子さん】SPスキル"
   },
@@ -26,6 +30,10 @@
   {
     "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
     "text": "【回れ☆Ducky Merry-Go-Round スバル】SPスキル"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00013_00013-5-uniq-0102-00_myself",
+    "text": "【心溶かす安らぎの歌姫 AZKi】SPスキル"
   },
   {
     "id": "la-name_cv-live_dial_chr-00014_00014-5-uniq-0075-00_myself",
@@ -122,6 +130,10 @@
   {
     "id": "la-name_cv-live_dial_chr-00037_00037-5-uniq-0124-00_myself",
     "text": "【策士な博士とメロメロパーティー こより】SPスキル"
+  },
+  {
+    "id": "la-name_cv-live_dial_chr-00039_00039-5-uniq-0103-00_myself",
+    "text": "【笑顔届けるいろどりステップ いろは】SPスキル"
   },
   {
     "id": "la-name_cv-live_dial_chr-03001_03001-5-uniq-0114-00_myself",
@@ -246,6 +258,22 @@
   {
     "id": "la-name_live_dial_voice_card_00001-5-uniq-0000-00_myself",
     "text": "【ひたむきに描く虹のうた そら】SPスキル"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013",
+    "text": "【一緒に夢へと駆け抜けて そら】そら&AZKi"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039",
+    "text": "【一緒に夢へと駆け抜けて そら】そら&いろは"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00013-to-00001",
+    "text": "【一緒に夢へと駆け抜けて そら】AZKi&そら"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00001-5-uniq-0101-00_00039-to-00001",
+    "text": "【一緒に夢へと駆け抜けて そら】いろは&そら"
   },
   {
     "id": "la-name_live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00001",
@@ -614,6 +642,22 @@
   {
     "id": "la-name_live_dial_voice_card_00013-5-uniq-0002-00_myself",
     "text": "【咲き誇る一途な花 AZKi】SPスキル"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00001-to-00013",
+    "text": "【心溶かす安らぎの歌姫 AZKi】そら&AZKi"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001",
+    "text": "【心溶かす安らぎの歌姫 AZKi】AZKi&そら"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039",
+    "text": "【心溶かす安らぎの歌姫 AZKi】AZKi&いろは"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00013-5-uniq-0102-00_00039-to-00013",
+    "text": "【心溶かす安らぎの歌姫 AZKi】いろは&AZKi"
   },
   {
     "id": "la-name_live_dial_voice_card_00014-5-uniq-0013-00_00014-to-00006",
@@ -1610,6 +1654,22 @@
   {
     "id": "la-name_live_dial_voice_card_00039-5-uniq-0032-00_myself",
     "text": "【ちくりんジャキン！と一刀両断 いろは】SPスキル"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00001-to-00039",
+    "text": "【笑顔届けるいろどりステップ いろは】そら&いろは"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00013-to-00039",
+    "text": "【笑顔届けるいろどりステップ いろは】AZKi&いろは"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001",
+    "text": "【笑顔届けるいろどりステップ いろは】いろは&そら"
+  },
+  {
+    "id": "la-name_live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013",
+    "text": "【笑顔届けるいろどりステップ いろは】いろは&AZKi"
   },
   {
     "id": "la-name_live_dial_voice_card_03001-5-uniq-0033-00_03001-to-03002",

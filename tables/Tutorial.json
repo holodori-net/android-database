@@ -334,6 +334,18 @@
   },
   {
     "type": {
+      "name": "TUTORIAL_TYPE_LIVE_PRACTICE",
+      "number": 25
+    },
+    "step": 1,
+    "navigation_type": {
+      "name": "TUTORIAL_NAVIGATION_TYPE_TIPS",
+      "number": 2
+    },
+    "tips_id": "tips-live_practice"
+  },
+  {
+    "type": {
       "name": "TUTORIAL_TYPE_EXCHANGE_AREA01",
       "number": 501
     },

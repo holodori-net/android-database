@@ -152,6 +152,42 @@
       "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
       "number": 1
     },
+    "product_id": "hololive.dreams.jp.con.200008",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_01-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_APPLE_IAP",
+      "number": 1
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.200009",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_02-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_APPLE_IAP",
+      "number": 1
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.200010",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_03-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_APPLE_IAP",
+      "number": 1
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
     "product_id": "hololive.dreams.jp.con.300001",
     "shop_charge_item_id": "shop_charge_item_consumable-mission_pass-01-0001"
   },
@@ -202,6 +238,18 @@
     },
     "product_id": "hololive.dreams.jp.con.300005",
     "shop_charge_item_id": "shop_charge_item_consumable-missionpass-261201"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_APPLE_IAP",
+      "number": 1
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.300006",
+    "shop_charge_item_id": "shop_charge_item_consumable-missionpass-270101"
   },
   {
     "payment_method": {
@@ -1004,6 +1052,42 @@
       "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
       "number": 1
     },
+    "product_id": "hololive.dreams.jp.con.200008",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_01-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_GOOGLE_IAP",
+      "number": 2
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.200009",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_02-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_GOOGLE_IAP",
+      "number": 2
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.200010",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_03-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_GOOGLE_IAP",
+      "number": 2
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
     "product_id": "hololive.dreams.jp.con.300001",
     "shop_charge_item_id": "shop_charge_item_consumable-mission_pass-01-0001"
   },
@@ -1054,6 +1138,18 @@
     },
     "product_id": "hololive.dreams.jp.con.300005",
     "shop_charge_item_id": "shop_charge_item_consumable-missionpass-261201"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_GOOGLE_IAP",
+      "number": 2
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "hololive.dreams.jp.con.300006",
+    "shop_charge_item_id": "shop_charge_item_consumable-missionpass-270101"
   },
   {
     "payment_method": {
@@ -1856,6 +1952,42 @@
       "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
       "number": 1
     },
+    "product_id": "200008",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_01-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_STEAM_MTX",
+      "number": 3
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "200009",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_02-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_STEAM_MTX",
+      "number": 3
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "200010",
+    "shop_charge_item_id": "shop_charge_item_consumable-stone-cm_start_03-261226"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_STEAM_MTX",
+      "number": 3
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
     "product_id": "300001",
     "shop_charge_item_id": "shop_charge_item_consumable-mission_pass-01-0001"
   },
@@ -1906,5 +2038,17 @@
     },
     "product_id": "300005",
     "shop_charge_item_id": "shop_charge_item_consumable-missionpass-261201"
+  },
+  {
+    "payment_method": {
+      "name": "PAYMENT_METHOD_STEAM_MTX",
+      "number": 3
+    },
+    "shop_charge_item_type": {
+      "name": "SHOP_CHARGE_ITEM_TYPE_CONSUMABLE",
+      "number": 1
+    },
+    "product_id": "300006",
+    "shop_charge_item_id": "shop_charge_item_consumable-missionpass-270101"
   }
 ]

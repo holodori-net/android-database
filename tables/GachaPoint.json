@@ -21,6 +21,13 @@
     "order": 1
   },
   {
+    "id": "gacha_point-member-261226",
+    "name_lang_id": "la-gacha_point-member-261226",
+    "icon_asset_id": "gacha-point-common-001",
+    "exchange_booth_group_id": "exchange_booth_group-gacha-member-261226",
+    "order": 1
+  },
+  {
     "id": "gacha_point-pickup-260728",
     "name_lang_id": "la-gacha_point-pickup-260728",
     "icon_asset_id": "gacha-point-common-001",
@@ -123,6 +130,13 @@
     "name_lang_id": "la-gacha_point-pickup-261216",
     "icon_asset_id": "gacha-point-common-001",
     "exchange_booth_group_id": "exchange_booth_group-gacha-pickup-261216",
+    "order": 1
+  },
+  {
+    "id": "gacha_point-pickup-261226",
+    "name_lang_id": "la-gacha_point-pickup-261226",
+    "icon_asset_id": "gacha-point-common-001",
+    "exchange_booth_group_id": "exchange_booth_group-gacha-pickup-261226",
     "order": 1
   }
 ]

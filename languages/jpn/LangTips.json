@@ -228,6 +228,18 @@
     "text": "ホロメンランク"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+    "text": "カラー"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+    "text": "表示"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+    "text": "配置"
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-title",
     "text": "メンバーを育成しよう！"
   },
@@ -246,6 +258,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-title",
     "text": "オートプレイ許可"
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-title",
+    "text": "自動リトライ"
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-title",
@@ -269,7 +285,7 @@
   },
   {
     "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
-    "text": "SLOW・FAST表示"
+    "text": "FAST/SLOW表示"
   },
   {
     "id": "la-tips-hint-live_option_detail_fever_effect_setting-title",
@@ -292,6 +308,14 @@
     "text": "小節線表示"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-title",
+    "text": "一時停止ボタン"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+    "text": "PERFECT+表示"
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-title",
     "text": "リズムサポート"
   },
@@ -310,6 +334,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title",
     "text": "判定文字上のスキル効果"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+    "text": "リトライ時演出スキップ"
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-title",
@@ -338,6 +366,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-title",
     "text": "タップ時の振動"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+    "text": "テクニカル達成率表示"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+    "text": "FAST/SLOW詳細表示"
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_setting-title",
@@ -480,6 +516,38 @@
     "text": "ホロメンボードを解放しよう！"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-title",
+    "text": "モード選択"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-title",
+    "text": "プレイヤー一覧"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-title",
+    "text": "ヘッダー"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+    "text": "レーン"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-title",
+    "text": "他プレイヤーとのスコア差"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-title",
+    "text": "スコア表示（レーン）"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-title",
+    "text": "バラエティバトル ルーム設定"
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-title",
+    "text": "ユーザー設定"
+  },
+  {
     "id": "la-tips-hint-marathon_mission-title",
     "text": "スコアチャレンジイベント"
   },
@@ -522,6 +590,10 @@
   {
     "id": "la-tips-live-title",
     "text": "ユニット"
+  },
+  {
+    "id": "la-tips-live_practice-title",
+    "text": "練習モード"
   },
   {
     "id": "la-tips-live_tower-title",

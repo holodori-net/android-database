@@ -228,6 +228,18 @@
     "text": "Holomem Rank"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-title",
+    "text": "Color"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-title",
+    "text": "Show"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-title",
+    "text": "Position"
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-title",
     "text": "Train Members!"
   },
@@ -246,6 +258,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-title",
     "text": "Allow Auto-Play"
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-title",
+    "text": "Auto-Retry"
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-title",
@@ -269,7 +285,7 @@
   },
   {
     "id": "la-tips-hint-live_option_detail_fast_slow_display-title",
-    "text": "SLOW/FAST Display"
+    "text": "FAST/SLOW Display"
   },
   {
     "id": "la-tips-hint-live_option_detail_fever_effect_setting-title",
@@ -292,6 +308,14 @@
     "text": "Display Notes"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-title",
+    "text": "Pause Button"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-title",
+    "text": "Display PERFECT+"
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-title",
     "text": "Rhythm Support"
   },
@@ -310,6 +334,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title",
     "text": "Judgement Skill Effects Text"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-title",
+    "text": "Skip Animation on Retry"
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-title",
@@ -338,6 +366,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-title",
     "text": "Vibration on Tap"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-title",
+    "text": "Display Technical Success Rate"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title",
+    "text": "Display FAST/SLOW Details"
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_setting-title",
@@ -480,6 +516,38 @@
     "text": "Unlock the Holomem Board!"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-title",
+    "text": "Select Mode"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-title",
+    "text": "Show Player List"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-title",
+    "text": "Header"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-title",
+    "text": "Lane"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-title",
+    "text": "Score Difference from Other Players"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-title",
+    "text": "Score Display (Lane)"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-title",
+    "text": "Variety Room Settings"
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-title",
+    "text": "User Settings"
+  },
+  {
     "id": "la-tips-hint-marathon_mission-title",
     "text": "Score Challenge Event"
   },
@@ -522,6 +590,10 @@
   {
     "id": "la-tips-live-title",
     "text": "Unit"
+  },
+  {
+    "id": "la-tips-live_practice-title",
+    "text": "Practice Mode"
   },
   {
     "id": "la-tips-live_tower-title",

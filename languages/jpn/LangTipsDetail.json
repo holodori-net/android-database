@@ -301,10 +301,14 @@
   },
   {
     "id": "la-tips-game_screen-creative-chart-7",
-    "text": "<color=#ff3bc8>見た目専用でタップする必要のないデコレーションノーツ</color>は、ロングノーツのように配置することができるよ！\n\n配置前に色を選択することで、任意の色を配置することができるよ！"
+    "text": "3つのレイヤーの上にノーツ等を配置・設定できるよ！\n\nレイヤーの順番に合わせて、配置したノーツが前後に表示されるようになるよ！"
   },
   {
     "id": "la-tips-game_screen-creative-chart-8",
+    "text": "<color=#ff3bc8>見た目専用でタップする必要のないデコレーションノーツ</color>は、ロングノーツのように配置することができるよ！\n\n配置前に色を選択することで、好きな色を配置することができるよ！\nさらに、グラデーション設定より、2色のグラデーションを設定したり、透過度を設定することも出来るよ！"
+  },
+  {
+    "id": "la-tips-game_screen-creative-chart-9",
     "text": "<color=#ff3bc8>エディター画面全体の設定は歯車のアイコンから行うことができる</color>よ！\n\nその他エディター機能の詳細については、右上の「遊び方」を確認してね！"
   },
   {
@@ -580,6 +584,18 @@
     "text": "ホロメンランクは、ホロメンランクEXPがたまるとアップするよ！\n\n<color=#ff3bc8>ランクが上がると、ホロメンボードPtを獲得できる</color>よ！\n\nホロメンランクEXPは、対象ホロメンのアチーブメント達成で獲得できるよ！"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+    "text": "通信状況の表示色を「三色」「白」から選択できます。\n「三色」：通信状況に応じて表示色が変わります。\n「白」：通信状況に関わらず白色で表示します。"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+    "text": "通信状況の表示のON/OFFを設定できます。"
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+    "text": "通信状況の表示位置を「中央」「右上」から選択できます。"
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-description-1",
     "text": "<color=#ff3bc8>編成中のメンバーをレベルアップ</color>して、ユニットスコアを上げよう！"
   },
@@ -606,6 +622,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1",
     "text": "チェックボックスにチェックを入れると、オートプレイを許可しているプレイヤーともマッチングします。\nチェックを外すと、オートプレイを許可していないプレイヤー同士でのみマッチングします。\n\nこの設定は、各モードおよびプライベートルームを含むすべてのマッチングに適用されます。"
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-description",
+    "text": "ONにすると、設定された条件になった時点で、楽曲の途中でも自動でライブをリトライします。\n条件は「リトライ条件」で設定できます。\n\n【リトライ条件】\nライフ0：ライフが0になるとリトライされます。\nGOOD以下：GOOD以下の判定が行われるとリトライされます。\nGREAT以下：GREAT以下の判定が行われるとリトライされます。\nテクニカル達成率自己ベスト未満：テクニカル達成率が自己ベストを下回るとリトライされます。\n指定テクニカル達成率未満：テクニカル達成率が指定した数値を下回るとリトライされます。\n\n※自動リトライ設定をONにしている場合、「ライフ0」以外のリトライ条件を設定している場合でもライフが0になるとリトライされます。"
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-description-1",
@@ -652,6 +672,14 @@
     "text": "楽曲の小節線の表示を設定することができます。"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-description",
+    "text": "PAUSE画面を開く際、一時停止ボタンをタップで開くか長押しで開くかを設定できます。"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+    "text": "※上級者向けの設定です\n\nリズムゲーム中、及び通常のリザルト画面に表示されるPERFECT+の判定表示のON/OFFを設定することができます。\nPERFECT+はPERFECTよりもさらにシビアなタイミングが求められますが、通常スコアはPERFECTと同じになります。"
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
     "text": "8分音符のタイミングに合わないリズムのノーツ色の変更を設定できます。"
   },
@@ -670,6 +698,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1",
     "text": "PERFECTなどの判定文字の上に発動しているスキルのスコア上昇効果を表示することができます。"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+    "text": "リトライ時に表示される楽曲開始演出のON/OFFを設定することができます。"
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-description-1",
@@ -698,6 +730,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-description-1",
     "text": "タップ時の端末の振動の強弱を設定できます。"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+    "text": "※上級者向けの設定です\n\nPERFECT+の設定をONにしている場合、リズムゲーム中に表示されるテクニカル達成率表示のON/OFFを設定することができます。\nテクニカル達成率は、リズムゲームの判定のみによって算出されるテクニカルスコアの全体に対する割合で計算され、全てPERFECT+の場合100.000%となります。\nテクニカルスコアは、ユニット編成には依存せず、リズムゲームの判定でより上位の判定を取ることによってスコアが上がります。"
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+    "text": "※上級者向けの設定です\n\n正確なノーツタイミングとノーツをタップしたタイミングの時間差(ms)の表示を設定することができます。"
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_settingdescription-1",
@@ -840,6 +880,38 @@
     "text": "リーダーのホロメンボードを解放して、ユニットスコアを上げよう！\n\n<color=#ff3bc8>リーダータイプの赤いマス</color>から解放するのがオススメだよ！"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-description",
+    "text": "バラエティバトルでプレイするルールを選択することができます。\n選んだルールはマッチング後も変更することができます。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-description",
+    "text": "画面左上に表示される全プレイヤーの名前やスコアを表示するかどうかを設定できます。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-description",
+    "text": "画面上部に表示される自分の順位を表示するかどうかを設定できます。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+    "text": "個人順位をレーンに表示する形式を「常時」「変動時のみ」「OFF」から選択できます。\n\n「常時」：個人順位を常に表示します。\n「変動時のみ」：順位が変動したときのみ表示します。\n「OFF」：個人順位をレーンに表示しません。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-description",
+    "text": "自分のスコアと前後の順位のプレイヤーのスコア差を表示する形式を「判定上」「右上」「OFF」から選択できます。\n\n「判定上」：ノーツの判定表示の上に表示します。\n「右上」：画面右上に表示します。\n「OFF」：他プレイヤーとのスコア差を表示しません。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-description",
+    "text": "自分のスコアをレーンに表示するかどうかを設定できます。\n表示されるスコアはルールごとに異なります。\n\nスコア：「バトルスコア」\nカジュアルテクニカル：「カジュアルテクニカル達成率」\nテクニカル：「テクニカル達成率」\nミスカウント：「ミス数」\nサバイバル：「残りライフ」"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-description",
+    "text": "バラエティバトルルームの設定を変更することができます。\n設定はマッチング後も変更することができます。\n\n譜面モード\n「公式譜面」「クリエイト譜面」どちらで遊ぶかを選択することができます。\n\n楽曲選択\n「全員」「ホスト」「ランダム」から、楽曲を選択する形式を選択することができます。\n「全員」：全員が選択した楽曲の中から抽選されます。\n「ホスト」：ホストが楽曲を選択します。\n「ランダム」：楽曲がランダムで抽選されます。\n\n難易度選択\n「全員」「ホスト」から、楽曲の難易度を選択する形式を選択することができます。\n「全員」：全員が好きな難易度を選択することができます。\n「ホスト」：ホストが難易度を選択します。"
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-description",
+    "text": "バラエティバトルルームをプレイする際のオプション設定を変更することができます。\n設定はマッチング後も変更することができます。"
+  },
+  {
     "id": "la-tips-hint-marathon_area-description-1",
     "text": "<color=#ff3bc8>ポイントラリーイベント</color>では、期間中にライブやミニゲームをプレイするとイベントPtとイベントバッジを獲得できるよ！\n\nイベントバッジを集めると交換所でイベントメモリーなどのアイテムと交換できるよ！"
   },
@@ -978,6 +1050,18 @@
   {
     "id": "la-tips-live-description-1",
     "text": "ユニットは<color=#ff3bc8>リーダーと5人のメンバーの構成</color>になっているよ！\n\nユニットスコアはリーダーの衣装スキル、メンバーのパラメータ・スキルなどで決定されるよ！"
+  },
+  {
+    "id": "la-tips-live_practice--description-1",
+    "text": "練習モードは、<color=#ff3bc8>ライフが0になっても最後までライブで遊ぶことができる</color>よ！\n\n※練習モードはライブブーストは消費されず、練習モードの記録は保存・反映されません"
+  },
+  {
+    "id": "la-tips-live_practice--description-2",
+    "text": "一時停止ボタンを押すと、便利な機能が使えるよ！\n\n<color=#ff3bc8>AUTOのON/OFF設定や巻き戻し、スキップ</color>ができるほか、<color=#ff3bc8>フラグ（始点・終点）</color>を立てて特定のパートを繰り返し練習できるよ！"
+  },
+  {
+    "id": "la-tips-live_practice--description-3",
+    "text": "<color=#ff3bc8>倍速の設定</color>を行うことで、ゆっくり練習することもできるよ！\n\nさらに、<color=#ff3bc8>入力可視化</color>をONにすると、タップや長押しをした場所が画面で見えるようになるよ！"
   },
   {
     "id": "la-tips-live_tower-description-1",

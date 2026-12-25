@@ -584,6 +584,14 @@
     "text": "이벤트 배지"
   },
   {
+    "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+    "text": "이벤트 교환소의 아이템과 교환할 수 있는 배지.\n유효 기한 이후에는 holo골드로 변환."
+  },
+  {
+    "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+    "text": "이벤트 배지"
+  },
+  {
     "id": "la-item-event_badge-marathon_event-relay-001-all-description",
     "text": "이벤트 교환소(전체)의 아이템과 교환할 수 있는 배지.\n유효 기한 이후에는 holo골드로 변환."
   },
@@ -798,6 +806,14 @@
   {
     "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
     "text": "이벤트 배지(리리카)"
+  },
+  {
+    "id": "la-item-exchange-anniv_half_comingup-description",
+    "text": "「다가오는 하프 애니버서리 교환」에서 다양한 아이템으로 교환할 수 있는 아이템.\n유효 기한 이후에는 Holo골드로 변환."
+  },
+  {
+    "id": "la-item-exchange-anniv_half_comingup-name",
+    "text": "다가오는 하프 애니버서리 기념 케이크"
   },
   {
     "id": "la-item-exchange-holomedal-description",
@@ -1166,6 +1182,30 @@
   {
     "id": "la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name",
     "text": "크리스털 박스 L"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+    "text": "다가오는 하프 애니버서리 기념!\n좋아하는 멤버십 메달을 선택해 획득할 수 있는 상자."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+    "text": "멤버십 메달 박스 A"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+    "text": "다가오는 하프 애니버서리 기념!\n좋아하는 멤버십 메달을 선택해 획득할 수 있는 상자."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+    "text": "멤버십 메달 박스 B"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+    "text": "다가오는 하프 애니버서리 기념!\n좋아하는 멤버십 메달을 선택해 획득할 수 있는 상자."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+    "text": "멤버십 메달 박스 C"
   },
   {
     "id": "la-item-selectable_reward_membership_medal",

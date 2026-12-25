@@ -26191,6 +26191,155 @@
     "order": 80
   },
   {
+    "id": "mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-absolute_live_clear_music_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_LIVE_CLEAR_MUSIC_COUNT",
+      "number": 1014
+    },
+    "order": 6
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_EXCHANGE_PURCHASE_COUNT",
+      "number": 28
+    },
+    "target_ids1": [
+      "exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225"
+    ],
+    "order": 5
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 7
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 3
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mini_game_stamina_consumption",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_STAMINA_CONSUMPTION",
+      "number": 27
+    },
+    "order": 4
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_mission_clear_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MISSION_CLEAR_COUNT",
+      "number": 14
+    },
+    "order": 1
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_multi_live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 7
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_park_present_receive_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_PRESENT_RECEIVE_COUNT",
+      "number": 18
+    },
+    "order": 9
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_resource_get_count-item-item-exchange-anniv_half_comingup",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_RESOURCE_GET_COUNT",
+      "number": 12
+    },
+    "target_ids1": [
+      "ITEM"
+    ],
+    "target_ids2": [
+      "item-exchange-anniv_half_comingup"
+    ],
+    "order": 2
+  },
+  {
+    "id": "mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+    "mission_group_id": "mission_grp-anniv_half_comingup-261225",
+    "name_lang_id": "la-mission-event_mission-anniv_half_comingup-261225-increment_work_finish_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_FINISH_COUNT",
+      "number": 23
+    },
+    "order": 10
+  },
+  {
     "id": "mission-event_mission-area03-release-260929-absolute_park_fishing_fish_unique_count",
     "mission_group_id": "mission_grp-area03-release-260929",
     "name_lang_id": "la-mission-event_mission-area03-release-260929-absolute_park_fishing_fish_unique_count",
@@ -28319,6 +28468,112 @@
   {
     "id": "mission-marathon_event-normal-011-chapter-01-live_play_count",
     "mission_group_id": "mission_grp-marathon_event-normal-011-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 3
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-absolute_live_highest_score",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_highest_score",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_LIVE_HIGHEST_SCORE",
+      "number": 1001
+    },
+    "target_ids3": [
+      "m0379",
+      "m0380",
+      "m0381",
+      "m0382"
+    ],
+    "order": 1
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-daily-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_play_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 5
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-daily-live_stamina_consumption",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_stamina_consumption",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_DAILY",
+      "number": 7
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+      "number": 26
+    },
+    "order": 6
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-increment_resource_get_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-marathon_increment_resource_get_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_RESOURCE_GET_COUNT",
+      "number": 12
+    },
+    "target_ids1": [
+      "ITEM"
+    ],
+    "target_ids2": [
+      "item-event_badge-marathon_event-normal-012-chapter-01"
+    ],
+    "navigation_transition_type": {
+      "name": "TRANSITION_TYPE_EVENT_TOP",
+      "number": 2100
+    },
+    "order": 2
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-live_clear_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
+    "name_lang_id": "la-mission-marathon_event-live_clear_count",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
+      "number": 6
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_CLEAR_COUNT",
+      "number": 6
+    },
+    "target_ids3": [
+      "m0379",
+      "m0380",
+      "m0381",
+      "m0382"
+    ],
+    "order": 4
+  },
+  {
+    "id": "mission-marathon_event-normal-012-chapter-01-live_play_count",
+    "mission_group_id": "mission_grp-marathon_event-normal-012-chapter-01",
     "name_lang_id": "la-mission-marathon_event-live_play_count",
     "category_type": {
       "name": "MISSION_CATEGORY_TYPE_EVENT_NORMAL",
@@ -31214,6 +31469,389 @@
     "id": "mission-missionpass-261201-weekly-increment_work_start_count",
     "mission_group_id": "mission_grp-missionpass-261201-weekly",
     "name_lang_id": "la-mission-missionpass-261201-weekly-increment_work_start_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_START_COUNT",
+      "number": 22
+    },
+    "order": 90
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_card_level_up_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_card_level_up_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CARD_LEVEL_UP_COUNT",
+      "number": 1
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_drop_item_get_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_drop_item_get_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_DROP_ITEM_GET_COUNT",
+      "number": 17
+    },
+    "order": 80
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_mini_game_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_multi_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_park_present_receive_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_park_present_receive_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_PRESENT_RECEIVE_COUNT",
+      "number": 18
+    },
+    "order": 70
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_park_quest_clear_count-daily",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_park_quest_clear_count-daily-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_PARK_QUEST_CLEAR_COUNT",
+      "number": 63
+    },
+    "target_ids3": [
+      "DAILY"
+    ],
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-270101-daily-increment_work_start_count",
+    "mission_group_id": "mission_grp-missionpass-270101-daily",
+    "name_lang_id": "la-mission-missionpass-270101-daily-increment_work_start_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_DAILY",
+      "number": 2
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_WORK_START_COUNT",
+      "number": 22
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-270101-season-absolute_character_get_count",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-absolute_character_get_count-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_CHARACTER_GET_COUNT",
+      "number": 1011
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-270101-season-absolute_live_deck_evaluation_value",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-absolute_live_deck_evaluation_value-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_LIVE_DECK_EVALUATION_VALUE",
+      "number": 1022
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-270101-season-absolute_player_level",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-absolute_player_level-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_PLAYER_LEVEL",
+      "number": 1012
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-270101-season-absolute_skill_tree_release_count",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-absolute_skill_tree_release_count-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_ABSOLUTE_SKILL_TREE_RELEASE_COUNT",
+      "number": 1003
+    },
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-270101-season-increment_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-increment_live_play_count-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-270101-season-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-season",
+    "name_lang_id": "la-mission-missionpass-270101-season-increment_mini_game_play_count-name",
+    "progress_condition_group_id": "cd-missionpass-270101",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_SEASON",
+      "number": 1
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_card_level_limit_break_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_card_level_limit_break_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_CARD_LEVEL_LIMIT_BREAK_COUNT",
+      "number": 2
+    },
+    "order": 70
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_drop_item_get_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_drop_item_get_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_DROP_ITEM_GET_COUNT",
+      "number": 17
+    },
+    "order": 110
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_exchange_purchase_count-exchange_booth-facility-a01-exchangebooth-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_EXCHANGE_PURCHASE_COUNT",
+      "number": 28
+    },
+    "target_ids1": [
+      "exchange_booth-facility-a01-exchangebooth"
+    ],
+    "order": 100
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_PLAY_COUNT",
+      "number": 56
+    },
+    "order": 10
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_live_stamina_consumption",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_live_stamina_consumption-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_LIVE_STAMINA_CONSUMPTION",
+      "number": 26
+    },
+    "order": 50
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_mini_game_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_mini_game_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_PLAY_COUNT",
+      "number": 15
+    },
+    "order": 40
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_mini_game_stamina_consumption-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MINI_GAME_STAMINA_CONSUMPTION",
+      "number": 27
+    },
+    "order": 60
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_multi_live_play_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_multi_live_play_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MULTI_LIVE_PLAY_COUNT",
+      "number": 10
+    },
+    "order": 20
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_music_creative_chart_live_clear_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_MUSIC_CREATIVE_CHART_LIVE_CLEAR_COUNT",
+      "number": 20
+    },
+    "order": 30
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_skill_tree_release_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_skill_tree_release_count-name",
+    "progress_condition_group_id": "cd-always-open",
+    "category_type": {
+      "name": "MISSION_CATEGORY_TYPE_WEEKLY",
+      "number": 3
+    },
+    "type": {
+      "name": "MISSION_TYPE_INCREMENT_SKILL_TREE_RELEASE_COUNT",
+      "number": 62
+    },
+    "order": 80
+  },
+  {
+    "id": "mission-missionpass-270101-weekly-increment_work_start_count",
+    "mission_group_id": "mission_grp-missionpass-270101-weekly",
+    "name_lang_id": "la-mission-missionpass-270101-weekly-increment_work_start_count-name",
     "progress_condition_group_id": "cd-always-open",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-08",
     "category_type": {

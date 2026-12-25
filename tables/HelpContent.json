@@ -399,6 +399,12 @@
     "text_lang_id": "la-help_category-help-creative-chart-15-text"
   },
   {
+    "help_category_id": "help_category-help-creative-chart",
+    "number": 16,
+    "title_lang_id": "la-help_category-help-creative-chart-16-title",
+    "text_lang_id": "la-help_category-help-creative-chart-16-text"
+  },
+  {
     "help_category_id": "help_category-help-exchange",
     "number": 1,
     "title_lang_id": "la-help_category-help-exchange-1-title",
@@ -411,6 +417,13 @@
     "title_lang_id": "la-help_category-help-exchange-2-title",
     "text_lang_id": "la-help_category-help-exchange-2-text",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-02"
+  },
+  {
+    "help_category_id": "help_category-help-exchange",
+    "number": 3,
+    "title_lang_id": "la-help_category-help-exchange-3-title",
+    "text_lang_id": "la-help_category-help-exchange-3-text",
+    "view_condition_group_id": "cd-quest_clear-quest-main-w1-03-04-2"
   },
   {
     "help_category_id": "help_category-help-friend",
@@ -448,50 +461,49 @@
     "help_category_id": "help_category-help-game",
     "number": 3,
     "title_lang_id": "la-help_category-help-game-3-title",
-    "text_lang_id": "la-help_category-help-game-3-text",
-    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-03"
+    "text_lang_id": "la-help_category-help-game-3-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 4,
     "title_lang_id": "la-help_category-help-game-4-title",
-    "text_lang_id": "la-help_category-help-game-4-text",
-    "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-11"
+    "text_lang_id": "la-help_category-help-game-4-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 5,
     "title_lang_id": "la-help_category-help-game-5-title",
-    "text_lang_id": "la-help_category-help-game-5-text",
-    "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-02-1-2"
+    "text_lang_id": "la-help_category-help-game-5-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 6,
     "title_lang_id": "la-help_category-help-game-6-title",
-    "text_lang_id": "la-help_category-help-game-6-text",
-    "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-08-1-5"
+    "text_lang_id": "la-help_category-help-game-6-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 7,
     "title_lang_id": "la-help_category-help-game-7-title",
-    "text_lang_id": "la-help_category-help-game-7-text",
-    "view_condition_group_id": "cd-perm-a01-chase"
+    "text_lang_id": "la-help_category-help-game-7-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 8,
     "title_lang_id": "la-help_category-help-game-8-title",
-    "text_lang_id": "la-help_category-help-game-8-text",
-    "view_condition_group_id": "cd-quest_clear-quest-main-w1-03-08"
+    "text_lang_id": "la-help_category-help-game-8-text"
   },
   {
     "help_category_id": "help_category-help-game",
     "number": 9,
     "title_lang_id": "la-help_category-help-game-9-title",
-    "text_lang_id": "la-help_category-help-game-9-text",
-    "view_condition_group_id": "cd-perm-a03-shogi"
+    "text_lang_id": "la-help_category-help-game-9-text"
+  },
+  {
+    "help_category_id": "help_category-help-game",
+    "number": 10,
+    "title_lang_id": "la-help_category-help-game-10-title",
+    "text_lang_id": "la-help_category-help-game-10-text"
   },
   {
     "help_category_id": "help_category-help-item",
@@ -777,8 +789,26 @@
     "help_category_id": "help_category-help-rhythm",
     "number": 13,
     "title_lang_id": "la-help_category-help-rhythm-13-title",
-    "text_lang_id": "la-help_category-help-rhythm-13-text",
+    "text_lang_id": "la-help_category-help-rhythm-13-text"
+  },
+  {
+    "help_category_id": "help_category-help-rhythm",
+    "number": 14,
+    "title_lang_id": "la-help_category-help-rhythm-14-title",
+    "text_lang_id": "la-help_category-help-rhythm-14-text"
+  },
+  {
+    "help_category_id": "help_category-help-rhythm",
+    "number": 15,
+    "title_lang_id": "la-help_category-help-rhythm-15-title",
+    "text_lang_id": "la-help_category-help-rhythm-15-text",
     "view_condition_group_id": "cd-live_tower-default-unlock"
+  },
+  {
+    "help_category_id": "help_category-help-rhythm",
+    "number": 16,
+    "title_lang_id": "la-help_category-help-rhythm-16-title",
+    "text_lang_id": "la-help_category-help-rhythm-16-text"
   },
   {
     "help_category_id": "help_category-help-shop",

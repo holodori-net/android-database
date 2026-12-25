@@ -301,10 +301,14 @@
   },
   {
     "id": "la-tips-game_screen-creative-chart-7",
-    "text": "<color=#ff3bc8>보기 전용으로 탭할 필요가 없는 데코레이션 노트</color>는 롱 노트처럼 배치할 수 있어!\n\n배치 전에 색을 선택하면 원하는 색을 배치할 수 있어!"
+    "text": "3개의 레이어 위에 노트 등을 배치 및 설정할 수 있어!\n\n배치한 노트가 레이어 순서에 맞춰서 앞뒤로 표시돼!"
   },
   {
     "id": "la-tips-game_screen-creative-chart-8",
+    "text": "<color=#ff3bc8>보기 전용으로 탭할 필요가 없는 데코레이션 노트</color>는 롱 노트처럼 배치할 수 있어!\n\n배치 전에 색을 선택하면 원하는 색을 배치할 수 있어!\n또한, 그러데이션 설정에서 두 가지 색으로 그러데이션을 설정하거나 투명도를 설정할 수도 있어!"
+  },
+  {
+    "id": "la-tips-game_screen-creative-chart-9",
     "text": "<color=#ff3bc8>에디터 화면 전체의 설정은 톱니바퀴 아이콘에서 진행</color>할 수 있어!\n\n그 외 에디터 기능에 대한 자세한 내용은 오른쪽 상단의 '플레이 방법'을 확인해 줘!"
   },
   {
@@ -580,6 +584,18 @@
     "text": "Holo멤버 랭크는 Holo멤버 랭크 Exp가 쌓이면 상승해!\n\n<color=#ff3bc8>랭크가 상승하면 Holo멤버 보드 Pt를 획득</color>할 수 있어!\n\nHolo멤버 랭크 Exp는 대상 holo멤버의 업적을 달성하면 획득할 수 있어!"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+    "text": "통신 상태 표시 색상을 「3색」과 「흰색」 중에서 선택할 수 있습니다.\n「3색」: 통신 상태에 따라 표시 색상이 변경됩니다.\n「흰색」: 통신 상태와 관계없이 흰색으로 표시됩니다."
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+    "text": "통신 상태 표시의 ON/OFF를 설정할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+    "text": "통신 상태 표시 위치를 「중앙」과 「오른쪽 위」 중에서 선택할 수 있습니다."
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-description-1",
     "text": "<color=#ff3bc8>편성 중인 멤버를 레벨 업</color>해서 유닛 스코어를 올리자!"
   },
@@ -606,6 +622,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1",
     "text": "체크박스에 체크하면 자동 플레이를 허가한 플레이어와도 매칭됩니다.\n체크를 해제하면 자동 플레이를 허가하지 않은 플레이어만 매칭됩니다.\n\n이 설정은 각 모드 및 프라이빗 룸을 포함한 모든 매칭에 적용됩니다."
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-description",
+    "text": "ON으로 설정하면 설정한 조건이 충족되는 시점에 악곡 플레이 도중이라도 자동으로 라이브에 재도전합니다.\n조건은「재도전 조건」에서 설정할 수 있습니다.\n\n【재도전 조건】\n라이프 0: 라이프가 0이 되면 재도전합니다.\nGOOD 이하: GOOD 이하 판정이 나오면 재도전합니다.\nGREAT 이하: GREAT 이하 판정이 나오면 재도전합니다.\n테크니컬 달성률 개인 최고 기록 미만: 테크니컬 달성률이 개인 최고 기록보다 낮아지면 재도전합니다.\n지정 테크니컬 달성률 미만: 테크니컬 달성률이 지정한 수치보다 낮아지면 재도전합니다.\n\n※자동 재도전 설정을 ON으로 설정하면 '라이프 0' 이외의 재도전 조건을 설정해도, 라이프가 0이 되면 재도전합니다."
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-description-1",
@@ -652,6 +672,14 @@
     "text": "악곡의 소절 선 표시를 설정할 수 있습니다"
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-description",
+    "text": "PAUSE 화면을 열 때 일시 정지 버튼을 탭해서 열지, 길게 눌러서 열지 설정할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+    "text": "※상급자용 설정입니다\n\n리듬 게임 중, 또는 일반 결과 화면에 표시되는 PERFECT+ 판정 표시의 ON/OFF를 설정할 수 있습니다.\nPERFECT+는 PERFECT보다 더 엄격한 타이밍이 요구되지만, 일반 스코어는 PERFECT와 동일합니다."
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
     "text": "8분음표의 타이밍에 맞지 않는 리듬의 노트 색깔 변경을 설정할 수 있습니다."
   },
@@ -670,6 +698,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1",
     "text": "PERFECT 등의 판정 문자 위에 발동하는 스킬의 스코어 상승 효과를 표시할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+    "text": "재도전 시 표시되는 악곡 개시 연출의 ON/OFF를 설정할 수 있습니다."
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-description-1",
@@ -698,6 +730,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-description-1",
     "text": "터치 시 기기 진동의 강약을 설정할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+    "text": "※상급자용 설정입니다\n\nPERFECT+ 설정을 ON으로 하면 리듬 게임 중 표시되는 테크니컬 달성률 표시의 ON/OFF를 설정할 수 있습니다.\n테크니컬 달성률은 리듬 게임 판정만으로 산출되는 테크니컬 스코어 전체에 대한 비율로 계산되며, 모두 PERFECT+일 경우 100.000%입니다.\n테크니컬 스코어는 유닛 편성에는 의존하지 않고 리듬 게임의 판정으로 더 상위 판정을 받으면 스코어가 올라갑니다."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+    "text": "※상급자용 설정입니다\n\n정확한 노트 타이밍과 노트를 터치한 타이밍의 시간 차(ms) 표시를 설정할 수 있습니다."
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_settingdescription-1",
@@ -840,6 +880,38 @@
     "text": "리더의 Holo멤버 보드를 개방하고 유닛 스코어를 올리자!\n\n<color=#ff3bc8>리더 타입의 빨간 칸</color>부터 개방하길 추천해!"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-description",
+    "text": "버라이어티 배틀에서 플레이할 규칙을 선택할 수 있습니다.\n선택한 규칙은 매칭 후에도 변경할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-description",
+    "text": "화면 왼쪽 위에 표시되는 모든 플레이어의 이름과 스코어 표시 여부를 설정할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-description",
+    "text": "화면 상부에 표시되는 자신의 순위 표시 여부를 설정할 수 있습니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+    "text": "개인 순위를 레인에 표시하는 형식을 「상시」, 「변동 시」, 「OFF」 중 선택할 수 있습니다.\n\n「상시」: 개인 순위를 항상 표시합니다.\n「변동 시」: 순위가 변동했을 때에만 표시합니다.\n「OFF」: 개인 순위를 레인에 표시하지 않습니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-description",
+    "text": "자신의 스코어와 앞뒤 순위 플레이어의 스코어 차이를 표시하는 형식을 「판정 위」, 「오른쪽 위」, 「OFF」 중 선택할 수 있습니다.\n\n「판정 위」: 노트의 판정 표시 위에 표시합니다.\n「오른쪽 위」: 화면 오른쪽 위에 표시합니다.\n「OFF」: 다른 플레이어와 스코어 차이를 표시하지 않습니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-description",
+    "text": "레인에 자신의 스코어 표시 여부를 설정할 수 있습니다.\n표시되는 스코어는 규칙마다 다릅니다.\n\n스코어: 「배틀 스코어」\n캐주얼 테크니컬: 「캐주얼 테크니컬 달성률」\n테크니컬: 「테크니컬 달성률」\n미스카운트: 「미스 수」\n서바이벌: 「잔여 라이프」"
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-description",
+    "text": "버라이어티 배틀 룸 설정을 변경할 수 있습니다.\n설정은 매칭 후에도 변경할 수 있습니다.\n\n악보 모드\n「공식 악보」, 「창작 악보」 중 무엇을 플레이할지 선택할 수 있습니다.\n\n악곡 선택\n「전원」, 「호스트」, 「랜덤」 중 악곡을 선택하는 형식을 선택할 수 있습니다.\n「전원」: 전원이 선택한 악곡 중에서 추첨합니다.\n「호스트」: 호스트가 악곡을 선택합니다.\n「랜덤」: 악곡이 랜덤으로 선택됩니다.\n\n난이도 선택\n「전원」, 「호스트」 중 악곡 난이도를 선택하는 형식을 선택할 수 있습니다.\n「전원」: 전원이 선호하는 난이도를 선택할 수 있습니다.\n「호스트」: 호스트가 난이도를 선택합니다."
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-description",
+    "text": "버라이어티 배틀 룸을 플레이할 때 옵션 설정을 변경할 수 있습니다.\n설정은 매칭 후에도 변경할 수 있습니다."
+  },
+  {
     "id": "la-tips-hint-marathon_area-description-1",
     "text": "<color=#ff3bc8>포인트 랠리 이벤트</color>에서는 기간 내에 라이브와 미니 게임을 플레이하면 이벤트 Pt와 이벤트 배지를 획득할 수 있어!\n\n이벤트 배지를 모으면 교환소에서 이벤트 메모리 등의 아이템과 교환할 수 있어!"
   },
@@ -978,6 +1050,18 @@
   {
     "id": "la-tips-live-description-1",
     "text": "유닛은 <color=#ff3bc8>리더와 멤버 5명으로 구성</color>돼!\n\n유닛 스코어는 리더의 의상 스킬, 멤버의 파라미터, 스킬 등으로 결정돼!"
+  },
+  {
+    "id": "la-tips-live_practice--description-1",
+    "text": "연습 모드는 <color=#ff3bc8>라이프가 0이 되어도 끝까지 라이브 플레이가 가능</color>해!\n\n※연습 모드는 라이브 부스트가 소비되지 않고 연습 모드 기록도 저장 및 반영되지 않습니다"
+  },
+  {
+    "id": "la-tips-live_practice--description-2",
+    "text": "일시 정지 버튼을 누르면 편리한 기능을 쓸 수 있어!\n\n<color=#ff3bc8>AUTO ON/OFF 설정과 되돌리기, 스킵</color>이 가능한 것 외에도 <color=#ff3bc8>플래그(시작 및 종료 지점)</color>를 세워서 특정 파트를 반복 연습할 수 있어!"
+  },
+  {
+    "id": "la-tips-live_practice--description-3",
+    "text": "<color=#ff3bc8>배속 설정</color>을 하면 천천히 연습할 수도 있어!\n\n또한, <color=#ff3bc8>입력 가시화</color>를 ON으로 설정하면 탭과 길게 누르기 한 위치를 화면에서 볼 수 있어!"
   },
   {
     "id": "la-tips-live_tower-description-1",

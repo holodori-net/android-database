@@ -171,6 +171,14 @@
   },
   {
     "tutorial_type": {
+      "name": "TUTORIAL_TYPE_LIVE_NEGATIVE_SCROLL_SPEED",
+      "number": 24
+    },
+    "title_lang_id": "la-feature_lock-live-negative-scroll-speed",
+    "unlock_condition_group_id": "cd-feature_lock-live_negative_scroll_speed"
+  },
+  {
+    "tutorial_type": {
       "name": "TUTORIAL_TYPE_EXCHANGE_AREA01",
       "number": 501
     },
@@ -191,6 +199,7 @@
       "number": 1001
     },
     "title_lang_id": "la-feature_lock-cooking_puzzle-title",
+    "description_lang_id": "la-feature_lock_desc-cooking_puzzle",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-01-11"
   },
   {
@@ -207,6 +216,7 @@
       "number": 1003
     },
     "title_lang_id": "la-feature_lock-circuit-title",
+    "description_lang_id": "la-feature_lock_desc-circuit",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-02"
   },
   {
@@ -215,6 +225,7 @@
       "number": 1004
     },
     "title_lang_id": "la-feature_lock-combo_card_game-title",
+    "description_lang_id": "la-feature_lock_desc-combo_card_game",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-08"
   },
   {
@@ -223,6 +234,7 @@
       "number": 1005
     },
     "title_lang_id": "la-feature_lock-chase",
+    "description_lang_id": "la-feature_lock_desc-chase",
     "view_condition_group_id": "cd-perm-a01-chase"
   },
   {
@@ -231,6 +243,7 @@
       "number": 1006
     },
     "title_lang_id": "la-feature_lock-splash_ball",
+    "description_lang_id": "la-feature_lock_desc-splash_ball",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-03-08"
   },
   {
@@ -239,6 +252,7 @@
       "number": 1008
     },
     "title_lang_id": "la-feature_lock-shogi",
+    "description_lang_id": "la-feature_lock_desc-shogi",
     "view_condition_group_id": "cd-perm-a03-shogi"
   },
   {
@@ -248,6 +262,14 @@
     },
     "title_lang_id": "la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title",
     "view_condition_group_id": "cd-quest_clear-quest-main-w1-02-02"
+  },
+  {
+    "tutorial_type": {
+      "name": "TUTORIAL_TYPE_MINI_GAME_TRIAL_PLAY",
+      "number": 1102
+    },
+    "title_lang_id": "la-feature_lock-mini-game-trial-play",
+    "unlock_condition_group_id": "cd-feature_lock-mini-game-trial-play"
   },
   {
     "tutorial_type": {

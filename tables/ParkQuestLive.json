@@ -853,11 +853,11 @@
       "name": "PARK_QUEST_LIVE_DECK_TYPE_FREE",
       "number": 1
     },
-    "clear_score": "700000",
+    "clear_score": "600000",
     "live_skin_group_id": "live_skin_group-area-a02",
-    "live_deck_evaluation_value_benchmark_threshold_s": "720000",
-    "live_deck_evaluation_value_benchmark_threshold_a": "635000",
-    "live_deck_evaluation_value_benchmark_threshold_b": "490000"
+    "live_deck_evaluation_value_benchmark_threshold_s": "615000",
+    "live_deck_evaluation_value_benchmark_threshold_a": "545000",
+    "live_deck_evaluation_value_benchmark_threshold_b": "420000"
   },
   {
     "id": "quest_live-main-w1-03-02-1-1",
@@ -866,10 +866,10 @@
       "name": "PARK_QUEST_LIVE_DECK_TYPE_FREE",
       "number": 1
     },
-    "clear_score": "720000",
-    "live_deck_evaluation_value_benchmark_threshold_s": "740000",
-    "live_deck_evaluation_value_benchmark_threshold_a": "655000",
-    "live_deck_evaluation_value_benchmark_threshold_b": "500000"
+    "clear_score": "670000",
+    "live_deck_evaluation_value_benchmark_threshold_s": "690000",
+    "live_deck_evaluation_value_benchmark_threshold_a": "605000",
+    "live_deck_evaluation_value_benchmark_threshold_b": "465000"
   },
   {
     "id": "quest_live-main-w1-03-06-1-4",
@@ -878,11 +878,11 @@
       "name": "PARK_QUEST_LIVE_DECK_TYPE_FREE",
       "number": 1
     },
-    "clear_score": "840000",
+    "clear_score": "750000",
     "live_skin_group_id": "live_skin_group-area-a03",
-    "live_deck_evaluation_value_benchmark_threshold_s": "865000",
-    "live_deck_evaluation_value_benchmark_threshold_a": "760000",
-    "live_deck_evaluation_value_benchmark_threshold_b": "585000"
+    "live_deck_evaluation_value_benchmark_threshold_s": "770000",
+    "live_deck_evaluation_value_benchmark_threshold_a": "680000",
+    "live_deck_evaluation_value_benchmark_threshold_b": "525000"
   },
   {
     "id": "quest_live-main-w1-03-10-1-7",
@@ -891,11 +891,11 @@
       "name": "PARK_QUEST_LIVE_DECK_TYPE_FREE",
       "number": 1
     },
-    "clear_score": "1030000",
+    "clear_score": "830000",
     "live_skin_group_id": "live_skin_group-area-a03",
-    "live_deck_evaluation_value_benchmark_threshold_s": "1060000",
-    "live_deck_evaluation_value_benchmark_threshold_a": "935000",
-    "live_deck_evaluation_value_benchmark_threshold_b": "720000"
+    "live_deck_evaluation_value_benchmark_threshold_s": "850000",
+    "live_deck_evaluation_value_benchmark_threshold_a": "755000",
+    "live_deck_evaluation_value_benchmark_threshold_b": "580000"
   },
   {
     "id": "quest_live-main-w1-03-15-1-4",
@@ -904,11 +904,11 @@
       "name": "PARK_QUEST_LIVE_DECK_TYPE_FREE",
       "number": 1
     },
-    "clear_score": "1200000",
+    "clear_score": "950000",
     "live_skin_group_id": "live_skin_group-area-a03",
-    "live_deck_evaluation_value_benchmark_threshold_s": "1235000",
-    "live_deck_evaluation_value_benchmark_threshold_a": "1090000",
-    "live_deck_evaluation_value_benchmark_threshold_b": "840000"
+    "live_deck_evaluation_value_benchmark_threshold_s": "975000",
+    "live_deck_evaluation_value_benchmark_threshold_a": "860000",
+    "live_deck_evaluation_value_benchmark_threshold_b": "665000"
   },
   {
     "id": "quest_live-quest-chr-00001-1-3",

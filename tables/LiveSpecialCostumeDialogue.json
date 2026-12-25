@@ -25,6 +25,21 @@
     "live_dialogue_voice_id": "live_dial_voice_card_00001-5-uniq-0000-00_00001-to-00018"
   },
   {
+    "costume_id": "cos-00001-uniq-0101-00",
+    "card_character_id": "chr-00001",
+    "live_dialogue_voice_id": "live_dial_voice_card_00001-5-uniq-0101-00_myself"
+  },
+  {
+    "costume_id": "cos-00001-uniq-0101-00",
+    "card_character_id": "chr-00013",
+    "live_dialogue_voice_id": "live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00013"
+  },
+  {
+    "costume_id": "cos-00001-uniq-0101-00",
+    "card_character_id": "chr-00039",
+    "live_dialogue_voice_id": "live_dial_voice_card_00001-5-uniq-0101-00_00001-to-00039"
+  },
+  {
     "costume_id": "cos-00002-uniq-0001-00",
     "card_character_id": "chr-00001",
     "live_dialogue_voice_id": "live_dial_voice_card_00002-5-uniq-0001-00_00002-to-00001"
@@ -383,6 +398,21 @@
     "costume_id": "cos-00013-uniq-0002-00",
     "card_character_id": "chr-00018",
     "live_dialogue_voice_id": "live_dial_voice_card_00013-5-uniq-0002-00_00013-to-00018"
+  },
+  {
+    "costume_id": "cos-00013-uniq-0102-00",
+    "card_character_id": "chr-00001",
+    "live_dialogue_voice_id": "live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00001"
+  },
+  {
+    "costume_id": "cos-00013-uniq-0102-00",
+    "card_character_id": "chr-00013",
+    "live_dialogue_voice_id": "live_dial_voice_card_00013-5-uniq-0102-00_myself"
+  },
+  {
+    "costume_id": "cos-00013-uniq-0102-00",
+    "card_character_id": "chr-00039",
+    "live_dialogue_voice_id": "live_dial_voice_card_00013-5-uniq-0102-00_00013-to-00039"
   },
   {
     "costume_id": "cos-00014-uniq-0013-00",
@@ -1323,6 +1353,21 @@
     "costume_id": "cos-00039-uniq-0032-00",
     "card_character_id": "chr-00039",
     "live_dialogue_voice_id": "live_dial_voice_card_00039-5-uniq-0032-00_myself"
+  },
+  {
+    "costume_id": "cos-00039-uniq-0103-00",
+    "card_character_id": "chr-00001",
+    "live_dialogue_voice_id": "live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00001"
+  },
+  {
+    "costume_id": "cos-00039-uniq-0103-00",
+    "card_character_id": "chr-00013",
+    "live_dialogue_voice_id": "live_dial_voice_card_00039-5-uniq-0103-00_00039-to-00013"
+  },
+  {
+    "costume_id": "cos-00039-uniq-0103-00",
+    "card_character_id": "chr-00039",
+    "live_dialogue_voice_id": "live_dial_voice_card_00039-5-uniq-0103-00_myself"
   },
   {
     "costume_id": "cos-03001-uniq-0033-00",

@@ -81,7 +81,7 @@
   },
   {
     "id": "la-help_category-faq-game-2-text",
-    "text": "Dengan membuat ruangan, Anda dapat memainkan Mini-game bersama pemain lain.\n\n▼Prosedur Pembuatan Ruangan\nDream Park →  Game → Masuk ke Multiplayer → Main Game Bersama (Bicara dengan holomem di Fortune Network) → Buat Ruangan\n\nSetelah membuat ruangan, ID Ruangan akan muncul saat memilih Mini-game.\nID Ruangan diperlukan untuk bergabung, silahkan sampaikan ke pemain lain.\n※Pemain yang bergabung harus membuka akses Mini-game yang akan dimainkan. Jika belum membuka akses, pemain tidak dapat bergabung.\n\n▼Prosedur Bergabung ke Ruangan\nDream Park →  Game → Masuk ke Multiplayer → Main Game Bersama (Bicara dengan holomem di Fortune Network) → Gabung ke Ruangan"
+    "text": "Dengan membuat ruangan, Anda dapat memainkan Mini-game bersama pemain lain.\n\n▼Prosedur Pembuatan Ruangan\nDream Park →  Game → Masuk ke Multiplayer → Main Game Bersama (Bicara dengan holomem di Fortune Network) → Buat Ruangan\n\nSetelah membuat ruangan, ID Room akan muncul saat memilih Mini-game.\nID Room diperlukan untuk bergabung, silahkan sampaikan ke pemain lain.\n\n\n▼Prosedur Bergabung ke Ruangan\nDream Park →  Game → Masuk ke Multiplayer → Main Game Bersama (Bicara dengan holomem di Fortune Network) → Gabung ke Ruangan"
   },
   {
     "id": "la-help_category-faq-game-2-title",
@@ -113,7 +113,7 @@
   },
   {
     "id": "la-help_category-faq-live-4-text",
-    "text": "Jika fitur tampilan SLOW/FAST diaktifkan, saat terjadi keterlambatan atau percepatan pada ketukan notes, indikator \"SLOW (Lambat)\" atau \"FAST (Cepat)\" akan ditampilkan pada hasil penilaian.\n\nJumlah total SLOW/FAST akan ditampilkan pada layar hasil.\n\nTampilan SLOW/FAST dapat dinyalakan atau dimatikan melalui [Menu]→[Lainnya]→[Opsi Live]→[Pengaturan Detail]→[Tampilan Panduan]→[Tampilan SLOW/FAST]."
+    "text": "Jika fitur tampilan FAST/SLOW diatur ke \"PERFECT ke bawah\" atau \"GREAT ke bawah\", indikator \"FAST\" atau \"SLOW\" akan muncul apabila ketukanmu meleset dari waktu yang tepat saat penilaian tersebut terjadi.\n\nJumlah total FAST/SLOW akan ditampilkan pada layar hasil.\n\nTampilan FAST/SLOW dapat diubah antara PERFECT ke bawah, GREAT ke bawah, atau OFF melalui [Menu]→[Lainnya]→[Opsi Live]→[Pengaturan Detail]→[Tampilan Panduan]→[Tampilan FAST/SLOW]."
   },
   {
     "id": "la-help_category-faq-live-4-title",
@@ -145,7 +145,7 @@
   },
   {
     "id": "la-help_category-faq-others-2-text",
-    "text": "Agar dapat menikmati layanan ini dengan nyaman, kami menyarankan Anda bermain pada lingkungan yang direkomendasikan.\nSelain itu, kami juga menyediakan informasi mengenai lingkungan minimum yang diperlukan. Namun, jika tidak memenuhi lingkungan yang direkomendasikan, beberapa fitur atau efek mungkin tidak berjalan dengan stabil atau permainan mungkin tidak dapat dimainkan dengan nyaman.\nPerhatikan bahwa jika sistem tidak memenuhi persyaratan sistem yang direkomendasikan, Anda tidak dapat menginstal aplikasi atau aplikasi tidak berfungsi dengan benar.\n\n■Sistem yang Direkomendasikan\n▼iOS\nOS yang Direkomendasikan: iOS 16 atau lebih baru\nPerangkat yang Direkomendasikan: Memori (RAM) 6 GB atau lebih (iPhone 14 atau lebih baru)\n\n▼ iPadOS\nOS yang Direkomendasikan: iPadOS 16 atau lebih baru\nPerangkat yang Direkomendasikan: Memori (RAM) 6 GB atau lebih\n\n▼Android\nOS yang Direkomendasikan: Android 11 atau lebih baru\nPerangkat yang Direkomendasikan: Perangkat dengan memori (RAM) 6 GB atau lebih dan CPU Snapdragon 8 Gen 1 atau lebih tinggi\n\n▼Steam\nOS: Windows®  11 64-bit\nProsesor: AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\nMemori: 8 GB\nGrafis: Radeon™  RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n[Lingkungan Minimum yang Diperlukan]\n▼iOS\nOS: iOS 16 atau lebih baru\nPerangkat: RAM 4 GB atau lebih (iPhone 11 atau lebih baru)\n\n▼ iPadOS\nOS: iPadOS 16 atau lebih baru\nPerangkat: RAM 4 GB atau lebih\n\n▼Android\nOS: Android 11 atau lebih baru\nPerangkat: RAM 4 GB atau lebih, Snapdragon 855 atau lebih tinggi\n\n▼Steam\nOS: Windows® 10 64-bit\nProsesor: AMD Ryzen™ 3 1200 / Intel® Core™ i5-4430\nMemori: 8 GB\nGrafis: Radeon™ R7 370 Graphics / NVIDIA® GeForce® GTX 950\n\n※Lingkungan Minimum yang Diperlukan adalah lingkungan yang diperuntukkan untuk menjalankan game dan memainkan permainan dasar.\n※Lingkungan ini tidak menjamin pengalaman bermain yang nyaman.\n※Merupakan lingkungan operasional per Juli 2026. Lingkungan yang direkomendasikan dan lingkungan minimum yang diperlukan dapat berubah seiring dengan pembaruan mendatang."
+    "text": "Untuk dapat menikmati layanan ini dengan nyaman, kami menyarankan Anda untuk bermain menggunakan spesifikasi perangkat yang direkomendasikan.\nKami juga mencantumkan spesifikasi minimum, namun jika perangkat Anda tidak memenuhi spesifikasi yang direkomendasikan, sebagian fitur atau efek visual mungkin berjalan kurang stabil dan mengurangi kenyamanan bermain.\nPerlu diperhatikan bahwa layanan ini tetap berpotensi mengalami kendala teknis meskipun spesifikasi perangkat sudah sesuai, bergantung pada kondisi perangkat dan koneksi internet Anda.\n\n■Sistem yang Direkomendasikan\n▼iOS\nOS yang Direkomendasikan: iOS 16 ke atas\nPerangkat yang Direkomendasikan: Memori (RAM) 6 GB atau lebih (iPhone 14 ke atas)\n\n▼ iPadOS\nOS yang Direkomendasikan: iPadOS 16 ke atas\nPerangkat yang Direkomendasikan: Memori (RAM) 6 GB atau lebih\n\n▼Android\nOS yang Direkomendasikan: Android 11 ke atas\nPerangkat yang Direkomendasikan: Perangkat dengan memori (RAM) 6 GB atau lebih dan CPU Snapdragon 8 Gen 1 atau lebih tinggi\n\n▼Steam\nOS: Windows®  11 64-bit\nProsesor: AMD Ryzen™ 5 3500 / Intel® Core™ i5-9400\nMemori: 8 GB\nGrafis: Radeon™  RX 580 Graphics / NVIDIA® GeForce® GTX 1060\n\n[Lingkungan Minimum yang Diperlukan]\n▼iOS\nOS: iOS 16 ke atas\nPerangkat: Memori (RAM) 4 GB atau lebih (iPhone 11 ke atas)\n\n▼ iPadOS\nOS: iPadOS 16 ke atas\nPerangkat: Memori (RAM) 4 GB atau lebih\n\n▼Android\nOS: Android 11 ke atas\nPerangkat: Memori (RAM) 4 GB atau lebih, Snapdragon 855 atau lebih tinggi\n\n▼Steam\nOS: Windows® 10 64-bit\nProsesor: AMD Ryzen 3 22000G atau lebih/Intel Core i3-8100 atau lebih\nMemori: 8 GB\nGrafis: Radeon RX 470/GTX 970\n\n*Spesifikasi minimum ditujukan sekadar untuk menjalankan game dan melakukan permainan dasar.\n*Hal ini tidak menjamin kenyamanan pengalaman bermain.\n*Spesifikasi sistem ini merupakan data per Juli 2026. Seiring dengan pembaruan di masa mendatang, spesifikasi yang direkomendasikan dan spesifikasi minimum dapat mengalami perubahan."
   },
   {
     "id": "la-help_category-faq-others-2-title",
@@ -425,50 +425,58 @@
   },
   {
     "id": "la-help_category-help-creative-chart-10-text",
-    "text": "Dengan mengetuk [▶], dapat memutar Partitur Musik yang sedang dibuat.\nMetode pemutaran dapat dipilih dari [Progress Bar], [Nada yang bergerak], atau [No Scroll].\n\nSelain itu, dapat mengetuk [l◀] untuk memutar dari awal, atau mengetuk ikon bendera kuning untuk memutar dari bagian tertentu (Cue) pada Partitur.\nCue dapat diatur dengan mengetuk dua kali pada bagian di sisi kanan editor tempat nomor garis birama ditampilkan."
+    "text": "▼Estimasi Tingkat Kesulitan\nLv dari Estimasi Tingkat Kesulitan akan ditampilkan berdasarkan kepadatan Not.\nSemua Estimasi Tingkat Kesulitan di atas 30 akan direpresentasikan sebagai Lv30+.\nKarena ini cuma referensi Lv, pembuat dapat mengatur sendiri Lv Partitur saat menyimpannya.\n\n▼Informasi Statistik\nJika menekan tombol [i] pada Estimasi Tingkat Kesulitan, Informasi Statistik dari partitur yang sedang dibuat akan ditampilkan.\nDapat memeriksa jumlah Not yang ditempatkan serta total Combo dari Partitur yang sedang dibuat.\nSelain itu, melalui Tampilan Layar Penuh, dapat juga memeriksa informasi penempatan Not di seluruh bagian Partitur."
   },
   {
     "id": "la-help_category-help-creative-chart-10-title",
-    "text": "Mengenai \"Pengaturan Pemutaran\" Pembuatan Partitur"
+    "text": "Mengenai \"Estimasi Tingkat Kesulitan dan Informasi Statistik\" Pembuatan Partitur"
   },
   {
     "id": "la-help_category-help-creative-chart-11-text",
-    "text": "Kamu bisa menempelkan templat notasi resmi atau templat buatanmu sendiri.\n\nMaksimal 30 notasi buatan sendiri bisa didaftarkan sebagai Templat Khusus.\nPilih not menggunakan alat seleksi, lalu pilih opsi [Jadikan Templat].\n\nKamu juga bisa menempelkan templat atau menghapus templat khusus dengan cara menekan lama pada layar editor."
+    "text": "Dengan mengetuk [▶], dapat memutar Partitur Musik yang sedang dibuat.\nMetode pemutaran dapat dipilih dari [Progress Bar], [Nada yang bergerak], atau [No Scroll].\n\nSelain itu, dapat mengetuk [l◀] untuk memutar dari awal, atau mengetuk ikon bendera kuning untuk memutar dari bagian tertentu (Cue) pada Partitur.\nCue dapat diatur dengan mengetuk dua kali pada bagian di sisi kanan editor tempat nomor garis birama ditampilkan."
   },
   {
     "id": "la-help_category-help-creative-chart-11-title",
-    "text": "Mengenai \"Preset\" Pembuatan Partitur"
+    "text": "Mengenai \"Pengaturan Pemutaran\" Pembuatan Partitur"
   },
   {
     "id": "la-help_category-help-creative-chart-12-text",
-    "text": "Dengan menekan lama layar editor dan mengatur pengali kecepatan not , kamu bisa mengganti kecepatan not di rentang tertentu dalam partitur.\n\nContohnya Anda bisa memperlambat musiknya atau menciptakan ilusi seolah-olah partitur musik sedang berhenti."
+    "text": "Kamu bisa menempelkan templat notasi resmi atau templat buatanmu sendiri.\n\nMaksimal 30 notasi buatan sendiri bisa didaftarkan sebagai Templat Khusus.\nPilih not menggunakan alat seleksi, lalu pilih opsi [Jadikan Templat].\n\nKamu juga bisa menempelkan templat atau menghapus templat khusus dengan cara menekan lama pada layar editor."
   },
   {
     "id": "la-help_category-help-creative-chart-12-title",
-    "text": "Mengenai \"Pengali Kecepatan Not\" dalam Pembuatan Partitur."
+    "text": "Mengenai \"Preset\" Pembuatan Partitur"
   },
   {
     "id": "la-help_category-help-creative-chart-13-text",
-    "text": "Dengan memilih ikon gir, Anda dapat mengakses pengaturan yang lebih detail ketika menciptakan partitur musik.\n\n▼Volume musik\nAnda bisa mengatur volume ketika memainkan musik pada layar produksi.\n\n▼Volume SE Not\nAnda bisa mengatur volume dari sound effect ketika menempatkan not.\n\n▼Tinggi not.\nAnda bisa mengatur tinggi not ketika pada layar produksi.\n\n▼Bingkai pajangan untuk catatan dekoratif.\nAnda bisa mengatur tampilan bingkai untuk dekorasi not pada layar produksi.\n\n▼Tampilkan referensi partitur musik.\nJika Anda menggunakan partitur musik sebagai refrensi, Anda bisa mengubah tampilan kutipan ON atau OFF.\nKetika dalam posisi ON, sumber partitur akan muncul secara samar di tengah area pembuatan partitur.\n\n▼Auto Save\nAnda bisa mengaktifkan atau menonaktifkan Auto Save pada layar pembuatan.\n*Perhatikan bahwa auto save tidak akan dilakukan jika partitur tidak dapat disimpan atau dipublikasikan, seperti saat tidak ada not yang diletakkan.\n\n▼BGM\nAnda bisa mengatur background music dalam posisi ON atau OFF pada layar produksi."
+    "text": "Dengan menekan lama layar editor dan mengatur pengali kecepatan not , kamu bisa mengganti kecepatan not di rentang tertentu dalam partitur.\n\nContohnya Anda bisa memperlambat musiknya atau menciptakan ilusi seolah-olah partitur musik sedang berhenti."
   },
   {
     "id": "la-help_category-help-creative-chart-13-title",
-    "text": "Mengenai \"Pengaturan Lainnya\" Pembuatan Partitur"
+    "text": "Mengenai \"Pengali Kecepatan Not\" dalam Pembuatan Partitur."
   },
   {
     "id": "la-help_category-help-creative-chart-14-text",
-    "text": "Dapat melakukan tes bermain melalui [▶ PLAY].\nSelain Manual Play, bisa juga menggunakan Auto-Play untuk tes bermain.\nSelain itu, dapat bermain dari awal Lagu atau dari posisi Cue yang telah diatur."
+    "text": "Dengan memilih ikon gir, pemain dapat mengakses pengaturan yang lebih detail ketika membuat Notasi.\n\n▼Volume musik\nPemain bisa mengatur volume ketika memainkan musik pada layar pembuatan.\n\n▼Volume Efek Suara Not\nPemain bisa mengatur volume efek suara ketika menempatkan Not.\n\n▼Tinggi Not\nPemain bisa mengatur tinggi Not pada layar pembuatan.\n\n▼Edit Lebar Jalur\nBisa mengatur lebar jalur.\n*Tergantung pada ukuran layar dan rasio aspek perangkat yang digunakan, pengaturan ini mungkin tidak tersedia. Selain itu, rentang pengaturan yang tersedia juga akan berbeda.\n\n▼Pembagian 24 jalur\nPemain kini bisa meletakkan Not di 24 jalur yang sudah dibagi.\n*Hanya Not Dekorasi dan Not Damage yang bisa diletakkan pada jalur dengan ukuran 1/24 not.\n\n▼Tampilan bingkat Not Dekorasi\nPemain bisa mengatur tampilan bingkai untuk Not Dekorasi pada layar produksi.\n\n▼Tampilkan referensi Notasi\nJika pemain menggunakan Notasi lain sebagai referensi, pemain bisa mengubah tampilan kutipan ON atau OFF.\nKetika dalam posisi ON, sumber Notasi akan muncul secara samar di tengah area pembuatan Notasi.\n\n▼Auto Save\nPemain bisa mengaktifkan atau menonaktifkan Auto Save pada layar produksi.\n*Fitur Auto Save tidak berfungsi jika Notasi belum bisa disimpan atau dipublikasikan (Contoh: belum ada Not yang ditempatkan, dan lainnya).\n\n▼BGM\nPemain bisa mengatur BGM dalam posisi ON atau OFF pada layar produksi."
   },
   {
     "id": "la-help_category-help-creative-chart-14-title",
-    "text": "Mengenai \"Tes Bermain\" Pembuatan Partitur"
+    "text": "Mengenai \"Pengaturan Lainnya\" Pembuatan Partitur"
   },
   {
     "id": "la-help_category-help-creative-chart-15-text",
-    "text": "Partitur musik yang telah dibuat dapat disimpan atau dipublikasikan melalui [File].\nHarap diperhatikan bahwa Partitur tidak akan dipublikasikan hanya dengan menyimpannya saja.\nSaat mempublikasikan, dapat melakukan berbagai pengaturan konfigurasi seperti Judul, Thumbnail, tingkat kesulitan Lagu, dan lain sebagainya.\nSelain itu, mungkin diperlukan beberapa saat untuk partitur yang diterbitkan akan muncul di daftar [Pendatang Baru] dan [Populer].\n\n▼Judul\nDapat memberikan Judul pada Partitur Musik yang telah dibuat.\n\n▼Lv Tingkat Kesulitan\nTingkat kesulitan dari Partitur dapat diatur.\n\n▼Thumbnail\nThumbnail dapat diatur dengan mengambil Screenshot dari bagian tertentu pada partitur.\n\n▼Label\nLabel dapat diatur hingga 2 label dari pilihan: [Beginner], [Advanced], [Standard], [Meme], [Art], dan [Challengers Wanted].\n\n▼Tipe\nTipe akan diatur secara otomatis jika terdapat Nada Fals yang ditempatkan, atau jika terdapat Nada dengan 3 tekanan bersamaan atau lebih.\n\n▼Jangkauan Publikasi Permainan\nDapat mengatur jangkauan siapa saja yang bisa memainkan Partitur Musik yang telah dibuat, dengan pilihan: [Publik], [Teman], [Dengan ID Partitur], dan [Privat].\n\n▼Jangkauan Kutipan Partitur Musik\nDapat mengatur jangkauan siapa yang menggunakan Partitur Musik yang telah dibuat, dengan pilihan: [Publik], [Teman], [Dengan ID Partitur], dan [Privat]."
+    "text": "Dapat melakukan tes bermain melalui [▶ PLAY].\nSelain Manual Play, bisa juga menggunakan Auto-Play untuk tes bermain.\nSelain itu, dapat bermain dari awal Lagu atau dari posisi Cue yang telah diatur."
   },
   {
     "id": "la-help_category-help-creative-chart-15-title",
+    "text": "Mengenai \"Tes Bermain\" Pembuatan Partitur"
+  },
+  {
+    "id": "la-help_category-help-creative-chart-16-text",
+    "text": "Notasi yang telah dibuat dapat disimpan atau dipublikasikan melalui [File].\nHarap diperhatikan bahwa Notasi tidak akan dipublikasikan hanya dengan menyimpannya saja.\nSaat mempublikasikan, pemain dapat melakukan berbagai pengaturan konfigurasi seperti Judul, Thumbnail, tingkat kesulitan Lagu, dan lain sebagainya.\nSelain itu, mungkin diperlukan beberapa saat untuk Notasi yang diterbitkan akan muncul di daftar [Terbaru] dan [Populer].\n\n▼Judul\nJudul pada Notasi yang telah dibuat.\n\n▼Komentar\nKomentar pada Notasi yang telah dibuat.\n\n▼Lv Tingkat Kesulitan\nMengatur tingkat kesulitan pada Notasi.\n\n▼Thumbnail\nThumbnail dapat diatur dengan mengambil screenshot dari bagian tertentu pada Notasi.\n\n▼Label\nLabel dapat diatur hingga 2 label dari pilihan: [Beginner], [Advanced], [Standard], [Meme], [Art], dan [Challengers Wanted].\n\n▼Tipe\nTipe akan diatur secara otomatis jika terdapat Not Damage yang ditempatkan, atau jika terdapat Not dengan 3 tekanan bersamaan atau lebih.\n\n▼Privasi\nDapat mengatur siapa saja yang bisa memainkan Notasi yang telah dibuat, dengan pilihan: [Publik], [Teman], [Dengan ID Partitur], dan [Privat].\n\n▼Referensi\nDapat mengatur siapa yang menggunakan Notasi yang telah dibuat, dengan pilihan: [Publik], [Teman], [Dengan ID Partitur], dan [Privat]."
+  },
+  {
+    "id": "la-help_category-help-creative-chart-16-title",
     "text": "Mengenai \"Cara Publikasi\" Pembuatan Partitur"
   },
   {
@@ -505,7 +513,7 @@
   },
   {
     "id": "la-help_category-help-creative-chart-6-text",
-    "text": "▼Not Biasa\nNot Biasa dapat diletakkan.\n\n▼Not Aksen\nDapat menempatkan Not Aksen Kuning yang memiliki suara ketukan berbeda untuk mempermudah akurasi PERFECT.\n\nKetika not aksen dipilih, not biasa akan berubah menjadi not aksen ketika diketuk, dan not aksen akan berubah menjadi not biasa ketika diketuk.\nSelain itu, ketika not panjang diketuk, layar akan berubah menjadi not aksen panjang dan ketika not aksen panjang diketuk, itu akan berubah menjadi not panjang.\nTerlebih lagi, ketika not flick diketuk, layar akan berubah menjadi not aksen flick dan ketika not aksen flick diketuk, layar akan berubah menjadi not flick.\n\n▼Not Flick\nNot Flick dapat diletakkan.\n\nKetika not flick dipilih, not biasa akan berubah menjadi not flick ketika diketuk, dan not flick akan berubah menjadi not biasa ketika diketuk.\nSelain itu, ketika not panjang diketuk, ujung dari not panjang tersebut akan menjadi not flick. Ketika not panjang dengan ujung not flick diketuk, maka titik akhir akan kembali menjadi seperti not panjang biasa.\nTerlebih lagi, ketika not aksen diketuk, layar akan berubah menjadi not aksen flick dan ketika not aksen flick diketuk, layar akan berubah menjadi not aksen.\n\n▼Not Panjang\nNot Panjang dapat diletakkan.\n*Untuk lebih detailnya, silakan periksa [Mengenai \"Not Panjang dan Not tengah\" Pembuatan Partitur].\n\n▼Not Tengah\nDapat menempatkan Not tengah di antara titik awal dan titik akhir dari Not Panjang.\n*Untuk lebih detailnya, silakan periksa [Mengenai \"Not Panjang dan Not tengah\" Pembuatan Partitur].\n\n▼Not Dekorasi\nDapat menempatkan Not Dekorasi, yang hanya berfungsi sebagai pemanis visual dan tidak perlu diketuk.\nDapat ditempatkan dengan cara yang sama seperti Not Panjang.\nSelain itu, dapat mengubah warna dari Not Dekorasi.\n\n▼Not Fals\nDapat menempatkan Not Fals, yang jika disentuh akan memutuskan Combo dan mengurangi LIFE."
+    "text": "▼Not Biasa\nNot Biasa dapat diletakkan.\n\n▼Not Aksen\nDapat menempatkan Not Aksen Kuning yang memiliki suara ketukan berbeda untuk mempermudah akurasi PERFECT.\n\nKetika Not Aksen dipilih, Not Biasa akan berubah menjadi Not Aksen ketika diketuk, dan Not Aksen akan berubah menjadi Not Biasa ketika diketuk.\nSelain itu, ketika Not panjang diketuk, layar akan berubah menjadi Not Aksen panjang dan ketika Not Aksen panjang diketuk, itu akan berubah menjadi Not panjang.\nTerlebih lagi, ketika Not Flick diketuk, layar akan berubah menjadi Not Aksen Flick dan ketika Not Aksen Flick diketuk, layar akan berubah menjadi Not Flick.\n\n▼Not Flick\nNot Flick dapat diletakkan.\n\nKetika Not Flick dipilih, Not Biasa akan berubah menjadi Not Flick ketika diketuk, dan Not Flick akan berubah menjadi Not Biasa ketika diketuk.\nSelain itu, ketika Not Panjang diketuk, ujung dari Not Panjang tersebut akan menjadi Not Flick. Ketika Not Panjang dengan ujung Not Flick diketuk, maka titik akhir akan kembali menjadi seperti Not Panjang biasa.\nTerlebih lagi, ketika not aksen diketuk, layar akan berubah menjadi Not Aksen Flick dan ketika Not Aksen Flick diketuk, layar akan berubah menjadi Not Aksen.\n　　\n▼Not Panjang\nNot Panjang dapat diletakkan.\n*Untuk lebih detailnya, silakan periksa [Mengenai \"Not Panjang dan Not Tengah\" Pembuatan Notasi].\n\n▼Not Tengah\nDapat menempatkan Not tengah di antara titik awal dan titik akhir dari Not Panjang.\n*Untuk lebih detailnya, silakan periksa [Mengenai \"Not Panjang dan Not Tengah\" Pembuatan Notasi].\n\n▼Not Dekorasi\nDapat menempatkan Not Dekorasi, yang hanya berfungsi sebagai pemanis visual dan tidak perlu diketuk.\nDapat ditempatkan dengan cara yang sama seperti Not Panjang.\nSelain itu, warna Not Dekorasi bisa diubah dan gradasi warna juga bisa ditampikan.\nTiga pola Not Dekorasi yaitu \"Konvergen Kiri\", \"Konvergen Tengah\", dan \"Kovergen Kanan\" bisa diatur melalui menu opsi.\n\n▼Not Damage\nDapat menempatkan Not Damage, LIFE pemain akan berkurang ketika menyentuh Not tersebut."
   },
   {
     "id": "la-help_category-help-creative-chart-6-title",
@@ -521,19 +529,19 @@
   },
   {
     "id": "la-help_category-help-creative-chart-8-text",
-    "text": "Opsi Not dapat dibuka dengan memilih Not menggunakan Alat Seleksi.\nDi dalam option, kamu bisa copy dan paste not yang ada.\nSelain itu, kamu bisa menyimpan not yang sudah dipilih sebagai template dan kamu bisa membalik not tersebut secara vertikal maupun horizontal.\n\nNot yang telah Disalin atau Dipotong dapat ditempelkan secara terbalik dengan menekan lama pada layar editor."
+    "text": "Pemain bisa meletakkan dan mengatur not dan elemen lainnya di atas 3 layer.\nNot yang diletakkan akan muncul sesuai dengan posisi layer, bisa di depan atau di belakang satu sama lain. Pemain juga bisa mengatur kecepatan scroll dari tiap layer."
   },
   {
     "id": "la-help_category-help-creative-chart-8-title",
-    "text": "Mengenai \"Opsi\" Pembuatan Partitur"
+    "text": "Mengenai \"Layer\" pada pembuatan partitur"
   },
   {
     "id": "la-help_category-help-creative-chart-9-text",
-    "text": "▼Estimasi Tingkat Kesulitan\nLv dari Estimasi Tingkat Kesulitan akan ditampilkan berdasarkan kepadatan Not.\nSemua Estimasi Tingkat Kesulitan di atas 30 akan direpresentasikan sebagai Lv30+.\nKarena ini cuma referensi Lv, pembuat dapat mengatur sendiri Lv Partitur saat menyimpannya.\n\n▼Informasi Statistik\nJika menekan tombol [i] pada Estimasi Tingkat Kesulitan, Informasi Statistik dari partitur yang sedang dibuat akan ditampilkan.\nDapat memeriksa jumlah Not yang ditempatkan serta total Combo dari Partitur yang sedang dibuat.\nSelain itu, melalui Tampilan Layar Penuh, dapat juga memeriksa informasi penempatan Not di seluruh bagian Partitur."
+    "text": "Opsi Not dapat dibuka dengan memilih Not menggunakan Alat Seleksi.\nDi dalam option, kamu bisa copy dan paste not yang ada.\nSelain itu, kamu bisa menyimpan not yang sudah dipilih sebagai template dan kamu bisa membalik not tersebut secara vertikal maupun horizontal.\n\nNot yang telah Disalin atau Dipotong dapat ditempelkan secara terbalik dengan menekan lama pada layar editor."
   },
   {
     "id": "la-help_category-help-creative-chart-9-title",
-    "text": "Mengenai \"Estimasi Tingkat Kesulitan dan Informasi Statistik\" Pembuatan Partitur"
+    "text": "Mengenai \"Opsi\" Pembuatan Partitur"
   },
   {
     "id": "la-help_category-help-exchange-1-text",
@@ -550,6 +558,14 @@
   {
     "id": "la-help_category-help-exchange-2-title",
     "text": "Tentang Tempat Penukaran Koin Mega Sphere"
+  },
+  {
+    "id": "la-help_category-help-exchange-3-text",
+    "text": "Di Ichijou VIP Lounge, pemain dapat menukarkan Soda Pop Koin dengan berbagai item.\nPemain juga bisa menukarkan Minigame Boost menjadi Soda Pop Koin.\n\nSelain itu, Soda Pop Koin dapat digunakan untuk konversi item Latihan SP yang dimiliki ke warna yang lain."
+  },
+  {
+    "id": "la-help_category-help-exchange-3-title",
+    "text": "Tentang Ichijou VIP Lounge"
   },
   {
     "id": "la-help_category-help-friend-1-text",
@@ -584,6 +600,14 @@
     "text": "Tentang Mini-game"
   },
   {
+    "id": "la-help_category-help-game-10-text",
+    "text": "Puka Puka Fight adalah Mini-game di mana pemain mengendalikan holomem dengan peran yang berbeda, dengan tujuan menjatuhkan Leader Lawan ke dalam air.\nPemain bisa menang dengan cara menjatuhkan Leader Lawan atau memenangkan dengan cara \"TRY\".\nHadiah yang didapatkan tergantung apakah pemain menang atau kalah.\n\nAda dua mode permainan: \"Solo Play\" dan \"Multiplayer\".\nMultiplayer dapat dimainkan hingga maksimal 2 pemain.\n\nUntuk lebih lengkapnya, tekan [?] yang ada di bagian atas layar Puka Puka Fight dan lihat cara bermain Mini-game ini.\n\n▼Supervisi\nPuka Puka Fight menggunakan aturan permainan \"Dobutsu Shogi\". \nSupervisor dan Desainer Game \"Dobutsu Shogi\": Madoka Kitao"
+  },
+  {
+    "id": "la-help_category-help-game-10-title",
+    "text": "Tentang Puka Puka Fight"
+  },
+  {
     "id": "la-help_category-help-game-2-text",
     "text": "Pada beberapa Mini-game, Mini-game Boost dapat diatur sebelum memulai permainan.\nSemakin banyak Mini-game Boost yang dikonsumsi, semakin besar hadiah yang bisa didapatkan pada hasil akhir.\n※ Mini-game Boost akan dikonsumsi pada saat hasil akhir.\n\nMini-game Boost akan pulih sebanyak 1 buah setiap 7 menit, dan dapat pulih hingga maksimal 100 buah.\nJeli Stamina bisa ditukar menjadi Mini-game Boost.\nPenukaran maksimal Jeli Stamina adalah sampai 999 buah.\n*Tidak dapat ditukar jika jumlah setelah penukaran melebihi 999."
   },
@@ -593,59 +617,59 @@
   },
   {
     "id": "la-help_category-help-game-3-text",
-    "text": "Hoppin' Rope adalah Mini-game di mana Kamu harus melompat agar tidak terkena tali besar yang berputar, dan berusaha untuk melompat sebanyak mungkin.\nDi mode Multiplayer dapat bermain hingga maksimal 5 orang.\n\nUntuk rincian lebih lanjut, pilih tombol [？] pada layar utama Hoppin' Rope dan silakan periksa cara bermainnya."
+    "text": "Meski syarat untuk membuka Mini-game belum terpenuhi, Mode Trial setiap Mini-game tetap bisa dimainkan.\n\nMode Trial dapat dimainkan tanpa memakai Mini-game Boost.\nMODE yang telah dibuka di Mode Trial akan diteruskan ke versi penuh.\n\n▼Catatan\n・Tidak ada hadiah yang diperoleh.\n・Tidak ada skor yang tercatat.\n・Tidak masuk hitungan Peringkat.\n・Achievs terkait peringkat atau hasil tidak dihitung.\nContoh:\nJuara 1 Mega Circuit\nJuara 1 Pokajan!\nPerhitungan total jumlah 3 kartu berwarna sama di Pokajan!\nJumlah terkena Pokajan"
   },
   {
     "id": "la-help_category-help-game-3-title",
-    "text": "Tentang Hoppin' Rope"
+    "text": "Tentang Mode Trial"
   },
   {
     "id": "la-help_category-help-game-4-text",
-    "text": "Collect Cooking adalah game puzzle dengan mengumpulkan bahan-bahan yang ditentukan dalam batas waktu tertentu untuk menyelesaikan masakan.\nGame ini hanya dapat dimainkan dalam mode Solo.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Collect Cooking untuk periksa cara bermainnya."
+    "text": "Hoppin' Rope adalah Mini-game di mana Kamu harus melompat agar tidak terkena tali besar yang berputar, dan berusaha untuk melompat sebanyak mungkin.\nDi mode Multiplayer dapat bermain hingga maksimal 5 orang.\n\nUntuk rincian lebih lanjut, pilih tombol [？] pada layar utama Hoppin' Rope dan silakan periksa cara bermainnya."
   },
   {
     "id": "la-help_category-help-game-4-title",
-    "text": "Tentang Collect Cooking"
+    "text": "Tentang Hoppin' Rope"
   },
   {
     "id": "la-help_category-help-game-5-text",
-    "text": "Mega Circuit adalah game balap rintangan yang dapat diikuti hingga 16 pemain.\nGame ini hanya dapat dimainkan dalam mode Multiplayer.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Mega Circuit untuk periksa cara bermainnya."
+    "text": "Collect Cooking adalah game puzzle dengan mengumpulkan bahan-bahan yang ditentukan dalam batas waktu tertentu untuk menyelesaikan masakan.\nGame ini hanya dapat dimainkan dalam mode Solo.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Collect Cooking untuk periksa cara bermainnya."
   },
   {
     "id": "la-help_category-help-game-5-title",
-    "text": "Tentang Mega Circuit"
+    "text": "Tentang Collect Cooking"
   },
   {
     "id": "la-help_category-help-game-6-text",
-    "text": "Pokajan! adalah permainan kartu yang dimainkan oleh 4 orang.\nSusunlah kombinasi dari kartu yang ada di tangan untuk mendapatkan koin sesuai dengan kombinasi yang berhasil diselesaikan.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Pokajan! untuk periksa cara bermainnya."
+    "text": "Mega Circuit adalah game balap rintangan yang dapat diikuti hingga 16 pemain.\nGame ini hanya dapat dimainkan dalam mode Multiplayer.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Mega Circuit untuk periksa cara bermainnya."
   },
   {
     "id": "la-help_category-help-game-6-title",
-    "text": "Tentang Pokajan!"
+    "text": "Tentang Mega Circuit"
   },
   {
     "id": "la-help_category-help-game-7-text",
-    "text": "Shadowbound Chase adalah minigame bertema kejar-kejaran di mana pemain akan dibagi menjadi 2 tim, yaitu Tim Patroli dan Tim Jahil. \nTim Jahil akan menang jika berhasil membuka sejumlah fasilitas tanpa tertangkap oleh Tim Patroli. Tim Patroli akan menang jika mereka bisa mencegah fasilitas tersebut dibuka selama durasi tertentu atau jika menangkap semua anggota Tim Jahil. \nHadiah bisa didapatkan berdasarkan skor, terlepas pemain menang atau kalah. \n\nMinigame ini hanya bisa dimainkan secara \"Multiplayer\", dan bisa dimainkan hingga 10 orang. \n\nUntuk detail lebih lanjut, silakan pilih [?] pada layar Shadowbound Chase untuk melihat cara bermain."
+    "text": "Pokajan! adalah permainan kartu yang dimainkan oleh 4 orang.\nSusunlah kombinasi dari kartu yang ada di tangan untuk mendapatkan koin sesuai dengan kombinasi yang berhasil diselesaikan.\n\nUntuk detail lebih lanjut, silakan pilih \"?\" pada layar utama Pokajan! untuk periksa cara bermainnya."
   },
   {
     "id": "la-help_category-help-game-7-title",
-    "text": "Mengenai Shadowbound Chase"
+    "text": "Tentang Pokajan!"
   },
   {
     "id": "la-help_category-help-game-8-text",
-    "text": "Splash Ball adalah mini-game atas air di mana 3 tim dengan 3 pemain mengemudikan boat dan memasukan bola ke gawang lawan.\nPermainan selesai jika ada tim yang mencapai target skor atau skor mejadi 0, atau waktu habis.\nHadiah diberikan berdasarkan peringkat tim dan hasil individu.\nHanya tersedia mode \"Multiplayer\", dan dapat dimainkan hingga 9 orang.\n\nDetail selengkapnya, silakan pilih [?] di layar utama Splash Ball untuk cek cara bermain."
+    "text": "Shadowbound Chase adalah minigame bertema kejar-kejaran di mana pemain akan dibagi menjadi 2 tim, yaitu Tim Patroli dan Tim Jahil. \nTim Jahil akan menang jika berhasil membuka sejumlah fasilitas tanpa tertangkap oleh Tim Patroli. Tim Patroli akan menang jika mereka bisa mencegah fasilitas tersebut dibuka selama durasi tertentu atau jika menangkap semua anggota Tim Jahil. \nHadiah bisa didapatkan berdasarkan skor, terlepas pemain menang atau kalah. \n\nMinigame ini hanya bisa dimainkan secara \"Multiplayer\", dan bisa dimainkan hingga 10 orang. \n\nUntuk detail lebih lanjut, silakan pilih [?] pada layar Shadowbound Chase untuk melihat cara bermain."
   },
   {
     "id": "la-help_category-help-game-8-title",
-    "text": "Tentang Splash Ball"
+    "text": "Mengenai Shadowbound Chase"
   },
   {
     "id": "la-help_category-help-game-9-text",
-    "text": "Puka Puka Fight adalah Mini-game di mana pemain mengendalikan holomem dengan peran yang berbeda, dengan tujuan menjatuhkan Leader Lawan ke dalam air.\nPemain bisa menang dengan cara menjatuhkan Leader Lawan atau memenangkan dengan cara \"TRY\".\nHadiah yang didapatkan tergantung apakah pemain menang atau kalah.\n\nAda dua mode permainan: \"Solo Play\" dan \"Multiplayer\".\nMultiplayer dapat dimainkan hingga maksimal 2 pemain.\n\nUntuk lebih lengkapnya, tekan [?] yang ada di bagian atas layar Puka Puka Fight dan lihat cara bermain Mini-game ini.\n\n▼Supervisi\nPuka Puka Fight menggunakan aturan permainan \"Dobutsu Shogi\". \nSupervisor dan Desainer Game \"Dobutsu Shogi\": Madoka Kitao"
+    "text": "Splash Ball adalah mini-game atas air di mana 3 tim dengan 3 pemain mengemudikan boat dan memasukan bola ke gawang lawan.\nPermainan selesai jika ada tim yang mencapai target skor atau skor mejadi 0, atau waktu habis.\nHadiah diberikan berdasarkan peringkat tim dan hasil individu.\nHanya tersedia mode \"Multiplayer\", dan dapat dimainkan hingga 9 orang.\n\nDetail selengkapnya, silakan pilih [?] di layar utama Splash Ball untuk cek cara bermain."
   },
   {
     "id": "la-help_category-help-game-9-title",
-    "text": "Tentang Puka Puka Fight"
+    "text": "Tentang Splash Ball"
   },
   {
     "id": "la-help_category-help-item-1-text",
@@ -921,35 +945,59 @@
   },
   {
     "id": "la-help_category-help-rhythm-10-text",
-    "text": "Live Boost bisa diatur sebelum memulai Live.\nSemakin banyak Mini-game Boost yang dikonsumsi, semakin besar hadiah dan member EXP yang bisa didapatkan ketika Live Clear.\n※ Live Boost akan dikonsumsi pada saat Live Clear. Jika Live dihentikan di tengah jalan, maka item tidak akan dikonsumsi.\n\nLive Boost akan pulih sebanyak 1 buah setiap 45 menit, dan dapat pulih hingga maksimal 10 buah.\nMinuman Energi Live dan Diamond bisa dikonversi menjadi Live Boost.\nMaksimal konversi dengan Minuman Energi Live dan Diamond adalah sampai 99."
+    "text": "Di Toko Lagu, pemain dapat menukarkan Disk Lagu dengan lagu yang diinginkan.\nLagu yang telah ditukarkan dapat dimainkan di Live.\n\nDisk Lagu dapat diperoleh melalui Misi Utama dan misi lainnya."
   },
   {
     "id": "la-help_category-help-rhythm-10-title",
-    "text": "Tentang Live Boost"
+    "text": "Tentang Toko Lagu"
   },
   {
     "id": "la-help_category-help-rhythm-11-text",
-    "text": "Multi Live memungkinkan kamu bermain bersama hingga 5 pemain lain.\nBerikut adalah menu yang tersedia di Multi Live:\n\n▼Menu Multi Live\nFree Mode: Mode yang dapat diikuti oleh siapa saja dengan sistem pencarian acak.\nGrade Mode: Mode yang dapat diikuti setelah mencapai Skor Unit tertentu, mempertemukan pemain dengan Skor Unit yang setara.\nBuat Ruangan: Membuat Ruangan yang hanya bisa diikuti oleh pemain yang diundang atau yang memasukkan ID Ruangan.\n\nLagu untuk Multi Live akan dipilih secara acak dari lagu-lagu yang telah dipilih oleh setiap pemain.\n\nMulti Live juga menyediakan Mode Anonim. Jika diaktifkan, nama pemain dan profilmu akan disembunyikan dari pemain lain.\n*Tidak berlaku untuk Ruangan Privat."
+    "text": "Live Boost bisa diatur sebelum memulai Live.\nSemakin banyak Mini-game Boost yang dikonsumsi, semakin besar hadiah dan member EXP yang bisa didapatkan ketika Live Clear.\n※ Live Boost akan dikonsumsi pada saat Live Clear. Jika Live dihentikan di tengah jalan, maka item tidak akan dikonsumsi.\n\nLive Boost akan pulih sebanyak 1 buah setiap 45 menit, dan dapat pulih hingga maksimal 10 buah.\nMinuman Energi Live dan Diamond bisa dikonversi menjadi Live Boost.\nMaksimal konversi dengan Minuman Energi Live dan Diamond adalah sampai 99."
   },
   {
     "id": "la-help_category-help-rhythm-11-title",
-    "text": "Tentang Multi Live"
+    "text": "Tentang Live Boost"
   },
   {
     "id": "la-help_category-help-rhythm-12-text",
-    "text": "Auto Live adalah fitur yang memungkinkan untuk memainkan Live secara otomatis dengan mengonsumsi Tiket Auto-play.\nDapat digunakan dengan menyetel pengaturan \"AUTO\" ke ON pada layar Formasi Unit sebelum Live.\n\nDalam Auto Live, penilaian hanya akan menjadi \"AUTO\" khusus, dan tidak akan ada Bonus Skor dari jumlah Combo.\nSelain itu, Penilaian dan sejenisnya tidak akan ditampilkan pada layar Hasil.\n\n※ Beberapa Pencapaian tidak dapat dicapai di dalam Auto Live."
+    "text": "Mode Latihan adalah mode yang hanya ada di mode \"Live Solo\". Mode ini mengizinkan pemain untuk memainkan Live hingga usai meskipun LIFE mencapai 0.\nPemain bisa memainkan mode ini dengan menekan tombol \"Mode Latihan\" pada layar awal lagu.\n\nLive Boost tidak akan dikonsumsi pada Mode Latihan. Rekor pemain juga tidak disimpan ataupun diterapkan.\n\nFitur berikut tersedia dalam Mode Latihan.\nMeskipun hanya beberapa fitur yang bisa dilakukan selama Live, semua fitur berikut ini bisa dilakukan ketika game dipause.\n\n▼Mode AUTO\nMode AUTO bisa ON/OFF.\n\n▼Mundur/Skip\nPemain bisa memajukan atau memundurkan lagu dengan kelipatan 1 atau 5 detik.\nSelain itu, pemain juga bisa kembali ke awal lagu.\n\n▼Mengatur titik awal dan akhir\nDengan mengatur flag untuk titik awal dan akhir, pemain bisa mengulang bagian yang sudah dipilih secara terus menerus.\nSelama bermain, pemain bisa mengetuk ikon flag untuk menentukan titik awal dan menekan ikon tersebut sekali lagi untuk menentukan titik akhir.\nPemain juga bisa mengatur letak flag secara langsung di jalur bar ketika pause.\n\n▼Visualisasi input\nDengan mengaktifkan visualisasi input, tampilan lokasi untuk menekan dan tekan dan tahan akan ditampilkan di layar.\n\n▼Ubah kecepatan pemutaran\nMengubah kecepatan pemutaran. Ketika kecepatan diubah selain 1.0x, suara metronom akan muncul sebagai pengganti musik.\n*Suara metronom terhubung dengan \"Volume SE\" yang ada di pengaturan Live."
   },
   {
     "id": "la-help_category-help-rhythm-12-title",
-    "text": "Tentang Auto Live"
+    "text": "Tentang Mode Latihan"
   },
   {
     "id": "la-help_category-help-rhythm-13-text",
-    "text": "Challenge Live adalah mode permainan di Live di mana pemain akan menantang dirinya sendiri untuk memainkan lagu yang sudah ditentukan dan menyelesaikan tantangan skor di tiap stage.\nDengan mencapai target skor, pemain akan menyelesaikan stage, mendapatkan hadiah, dan dapat lanjut ke stage berikutnya.\n*Stage yang sudah diselesaikan tidak dapat dimainkan kembali.\n\nDengan menggunakan bonus member yang sudah ditentukan pada tiap stage di unit, pemain akan mendapatkan efek bonus dan meningkatkan skor unit.\nJika Efek Bonus diterapkan, (+nilai Efek Bonus) akan ditampilkan di bagian bawah Skor Unit.\n*Nilai Efek Bonus tidak ditambahkan ke tampilan total Skor Unit.\n*Nilai Skor Unit yang telah ditambahkan nilai Efek Bonus tidak dihitung dalam syarat Achievement.\n*Skor yang tidak termasuk efek bonus dari member bonus akan disimpan sebagai sebagai skor tertinggi pada setiap lagu.\n\nUntuk rincian lebih lanjut, pilih tombol [?] di bagian atas layar Live. dan periksa instruksi dan cara bermain minigame ini."
+    "text": "Multi Live dapat dimainkan bersama dengan pemain lain hingga maksimal 5 orang.\nDalam Multi Live, terdapat menu-menu berikut.\n\n▼Menu Multi Live\n・Mode Free: Dapat diikuti oleh siapa saja dengan Random Matching.\n・Mode Grade: Dapat diikuti setelah mencapai Skor Unit tertentu, dengan sistem Matching antar pemain yang memiliki Skor Unit setara.\n・Normal: Membuat ruang khusus yang hanya bisa diakses oleh pemain yang diundang atau memiliki ID Ruang.\n・Variety Battle: Bertanding dalam 5 mode dan pengaturan yang berbeda. Membuat ruang khusus yang hanya bisa diakses oleh pemain yang diundang atau memiliki ID Ruang.\n\nLagu yang akan dimainkan dalam Multi Live ditentukan secara acak dari lagu-lagu yang telah dipilih setiap pemain.\n\nMode Privat juga tersedia di Multi Live. Jika diaktifkan (ON), Nama Pemain serta Profil akan tersembunyi.\n※ Tidak berlaku di Private Room."
   },
   {
     "id": "la-help_category-help-rhythm-13-title",
-    "text": "Tentang Challenge Live"
+    "text": "Tentang Multi Live"
+  },
+  {
+    "id": "la-help_category-help-rhythm-14-text",
+    "text": "Auto Live adalah fitur yang memungkinkan untuk memainkan Live secara otomatis dengan mengonsumsi Tiket Auto-play.\nDapat digunakan dengan menyetel pengaturan \"AUTO\" ke ON pada layar Formasi Unit sebelum Live.\n\nDalam Auto Live, penilaian hanya akan menjadi \"AUTO\" khusus, dan tidak akan ada Bonus Skor dari jumlah Combo.\nSelain itu, Penilaian dan sejenisnya tidak akan ditampilkan pada layar Hasil.\n\n※ Beberapa Pencapaian tidak dapat dicapai di dalam Auto Live."
+  },
+  {
+    "id": "la-help_category-help-rhythm-14-title",
+    "text": "Tentang Auto Live"
+  },
+  {
+    "id": "la-help_category-help-rhythm-15-text",
+    "text": "Challenge Live adalah mode permainan di Live di mana pemain akan menantang dirinya sendiri untuk memainkan lagu yang sudah ditentukan dan menyelesaikan tantangan skor di tiap stage.\nDengan mencapai target skor, pemain akan menyelesaikan stage, mendapatkan hadiah, dan dapat lanjut ke stage berikutnya.\n*Stage yang sudah diselesaikan tidak dapat dimainkan kembali.\n\nDengan menggunakan bonus member yang sudah ditentukan pada tiap stage di unit, pemain akan mendapatkan efek bonus dan meningkatkan skor unit.\nJika Efek Bonus diterapkan, (+nilai Efek Bonus) akan ditampilkan di bagian bawah Skor Unit.\n*Nilai Efek Bonus tidak ditambahkan ke tampilan total Skor Unit.\n*Nilai Skor Unit yang telah ditambahkan nilai Efek Bonus tidak dihitung dalam syarat Achievement.\n*Skor yang tidak termasuk efek bonus dari member bonus akan disimpan sebagai sebagai skor tertinggi pada setiap lagu.\n\nUntuk rincian lebih lanjut, pilih tombol [?] di bagian atas layar Live. dan periksa instruksi dan cara bermain minigame ini."
+  },
+  {
+    "id": "la-help_category-help-rhythm-15-title",
+    "text": "Mengenai Challenge Live"
+  },
+  {
+    "id": "la-help_category-help-rhythm-16-text",
+    "text": "Variety Battle adalah fitur Private Room untuk bertanding dalam 5 mode dan pengaturan yang berbeda.\nDapat memainkan Partitur Musik Resmi maupun Partitur Buatan.\n\n▼ 5 Mode yang bisa dimainkan\n\"Score Battle\"\nBertanding tanpa pengaruh formasi tim maupun efek skill.\n\n\"Casual Technical Battle\"\nPemain dengan akurasi tertinggi hingga penilaian PERFECT yang menang.\n\n\"Technical Battle\"\nPemain dengan akurasi yang lebih tinggi dari PERFECT (PERFECT+) yang menang.\n\n\"Minim Miss Battle\"\nPemain dengan MISS paling sedikit menang.\nHanya penilaian MISS yang dihitung.\n\n\"Survival Battle\"\nPemain dengan sisa LIFE terbanyak menang.\nJika LIFE mencapai 0, maka pemain yang bertahan paling lama yang menang."
+  },
+  {
+    "id": "la-help_category-help-rhythm-16-title",
+    "text": "Variety Battle"
   },
   {
     "id": "la-help_category-help-rhythm-2-text",
@@ -961,7 +1009,7 @@
   },
   {
     "id": "la-help_category-help-rhythm-3-text",
-    "text": "Not adalah ikon yang muncul dan mengalir di Jalur selama Live.\nPenilaian dilakukan dengan melakukan gerakan yang sesuai untuk setiap Not, tepat saat Not yang mengalir di Jalur bertumpuk dengan garis penilaian.\n\nJenis penilaian terdiri dari PERFECT, GREAT, GOOD, BAD, dan MISS, di mana penilaian tersebut akan memengaruhi Skor dan Combo.\nUntuk penilaian ketukan GREAT atau di atasnya, Combo akan terus berlanjut, namun pada penilaian GOOD, BAD, dan MISS, Combo akan terputus.\nUntuk BAD dan MISS, LIFE juga akan berkurang.\n\nSelain itu, terdapat beberapa jenis Not sebagai berikut.\n\n▼Not Biasa Biru\nKetuk tepat saat Not bertumpuk dengan jalur.\n\n▼Not Geser Pink\nGeser saat Not tiba.\n*Jika Not geser muncul berurutan, bisa melakukan geser berturut-turut dengan tetap menahan jari di layar.\n\n▼Not Panjang Hijau\nTekan dan tahan sambil mengikuti jalur Not.\n*Tidak melepaskan jari tepat di akhir Not Panjang tidak akan mempengaruhi penilaian.\n*Not Panjang tidak akan terputus walau jari terlepas sesaat, memungkinkan untuk berganti jari saat menghadapi pola Not Geser.\n\n▼Not Aksen Kuning\nNot dengan efek suara ketukan berbeda yang memudahkan untuk mendapatkan penilaian PERFECT.\n\n▼Not Abu-abu\nJika opsi “Rhythm Support” diaktifkan di pengaturan Live, Not biasa pada ritme seperti ketukan balik akan berubah menjadi abu-abu, sehingga memudahkan Anda untuk memeriksa ketidaksesuaian ritme."
+    "text": "Not adalah icon yang muncul di jalur pada saat Live.\nPenilaian dilakukan melalui melakukan aksi yang tepat untuk tiap not ketika not tersebut sejajar dengan garis penilaian saat mengalir sepanjang jalur tersebut.\n\n Ada 5 jenis kriteria penilaian, yaitu PERFECT, GREAT, GOOD, BAD, dan MISS. Kriteria tersebut akan memengaruhi skor dan combo.\n\nSelain itu, dengan mengaktifkan \"Tampilan PERFECT+\" melalui \"Pengaturan Live\" → \"Pengaturan Lanjutan\" → \"Pengaturan Tampilan PERFECT+\", penilaian PERFECT+ akan ditampilkan saat Live dan di layar hasil.\nMeskipun tidak melakukan langkah di atas, pemain bisa memeriksa tingkat PERFECT+ melalui layar hasil detail yang bisa diakses dengan cara mengetuk icon kaca pembesar di layar hasil.\n\nKetika hasil dari ketukan menunjukkan GREAT, maka combo akan berlanjut. Akan tetapi, ketika hasil menunjukkan GOOD, BAD, atau MISS, combo tidak berlanjut.\nKetika pemain mendapatkan BAD atau MISS, Life pemain juga akan berkurang.\n\n Ada beberapa jenis not yang tersedia.\n\n▼Not Normal Biru\nKetuk not sesuai dengan irama ketika not sejajar dengan garis.\n\n▼Not Flick Pink\nFlick not ketika datang.\n*Jika ada beberapa not flick muncul secara terus menerus, pemain bisa melakukan flick secara terus menerus dengan cara menekan jari pada layar.\n\n▼Not Panjang Hijau\nTekan dan tahan not sambil mengikuti pergerakan not tersebut.\n*Tidak melepas not pada saat not panjang berakhir tidak memengaruhi penilaian.\n*Selama not panjang, pemain bisa sedikit mengangkat jarinya dan terus bermain, sehingga memungkinkan pemain untuk mengganti jari ketika bermain not slide atau sesuatu dengan pola serupa.\n\n▼Not Aksen Kuning\nNot yang memiliki kemungkinan lebih besar untuk menghasilkan PERFECT dan memiliki suara ketukan yang berbeda.\n\n▼Not Abu-abu\nKetika pemain mengaktifkan opsi Rhythm Support pada pengaturan Live, not regular dengan ketukan yang tidak sesuai irama akan berubah menjadi abu-abu, sehingga pemain lebih mudah untuk melihat ketidaksesuaian ritme."
   },
   {
     "id": "la-help_category-help-rhythm-3-title",
@@ -1001,19 +1049,19 @@
   },
   {
     "id": "la-help_category-help-rhythm-8-text",
-    "text": "Setiap lagu memiliki Hadiah Pencapaian dengan syarat pemenuhan berdasarkan: Skor Rank, Jumlah Max Combo, Tingkat Kesulitan Full Combo, dan Jumlah Clear."
+    "text": "Tingkat Pencapaian Technical dan Technical Score adalah indikasi level kemampuan pemain di game ritme.\n\nTechnical Score dihitung hanya berdasarkan penilaian game ritme, terlepas dari komposisi unit dan faktor lainnya.\nTingkat Pencapaian Technical dihitung dalam bentuk persentase dengan nilai maksimal 100,000%.\n\nDengan mengaktifkan pengaturan \"Tampilkan Tingkat Pencapaian Technical\" di \"Pengaturan Live\" → \"Pengaturan Lanjutan\" → \"Pengaturan Tampilan PERFECT+\", tingkat pencapaian technical akan ditampilkan selama Live.\nMeskipun tidak melakukan langkah di atas, pemain bisa memeriksa tingkat pencapaian technical melalui layar hasil detail yang bisa diakses dengan cara mengetuk icon kaca pembesar di layar hasil."
   },
   {
     "id": "la-help_category-help-rhythm-8-title",
-    "text": "Tentang Hadiah Pencapaian"
+    "text": "Tentang Tingkat Peningkatan Technical dan Technical Score"
   },
   {
     "id": "la-help_category-help-rhythm-9-text",
-    "text": "Di Toko Lagu, pemain dapat menukarkan Disk Lagu dengan lagu yang diinginkan.\nLagu yang telah ditukarkan dapat dimainkan di Live.\n\nDisk Lagu dapat diperoleh melalui Misi Utama dan misi lainnya."
+    "text": "Setiap lagu memiliki Hadiah Pencapaian dengan syarat pemenuhan berdasarkan: Skor Rank, Jumlah Max Combo, Tingkat Kesulitan Full Combo, dan Jumlah Clear."
   },
   {
     "id": "la-help_category-help-rhythm-9-title",
-    "text": "Tentang Toko Lagu"
+    "text": "Tentang Hadiah Pencapaian"
   },
   {
     "id": "la-help_category-help-shop-1-text",

@@ -301,10 +301,14 @@
   },
   {
     "id": "la-tips-game_screen-creative-chart-7",
-    "text": "<color=#ff3bc8>Not dekorasi untuk desain tidak perlu diketuk,</color> bisa ditempatkan seperti halnya Not panjang.\n\nPilih warna terlebih dahulu untuk memasang warna yang diinginkan."
+    "text": "Pemain bisa meletakkan dan mengatur not dan elemen lainnya di atas 3 layer!\n\nNot yang diletakkan sekarang akan muncul berdasar peletakan layernya!"
   },
   {
     "id": "la-tips-game_screen-creative-chart-8",
+    "text": "<color=#ff3bc8>Not dekorasi untuk tampilan dan tidak perlu diketuk,</color> bisa ditempatkan seperti biasa seperti not panjang.\n\nBisa memilih warna favorit sebelum meletakkan notnya!\nSelain itu, pemain bisa mengatur gradasi dua warna atau mengatur tingkat transparansi melalui pengaturan gradasi!"
+  },
+  {
+    "id": "la-tips-game_screen-creative-chart-9",
     "text": "<color=#ff3bc8>Pengaturan layar editor bisa diakses melalui ikon roda gerigi</color>.\n\nCek \"Cara Bermain\" di kanan atas untuk detail fungsi editor lainnya!"
   },
   {
@@ -580,6 +584,18 @@
     "text": "Holomem Rank akan naik jika Holomem Rank EXP sudah terkumpul!\n\n<color=#ff3bc8>Jika Rank naik, bisa mendapatkan Holomem Board Pt</color>!\n\nHolomem Rank EXP bisa didapatkan dengan menyelesaikan Pencapaian dari holomem yang bersangkutan!"
   },
   {
+    "id": "la-tips-hint-live-option-detail-connection-status-color-description",
+    "text": "Pilih warna indikator status koneksi: \"3 Warna\" atau \"Putih\".\n\"3 Warna\": Warna berubah menyesuaikan kondisi koneksi.\n\"Putih\": Selalu ditampilkan berwarna putih tanpa terpengaruh kondisi koneksi."
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-display-description",
+    "text": "Mengatur tampilan status koneksi (ON/OFF)."
+  },
+  {
+    "id": "la-tips-hint-live-option-detail-connection-status-position-description",
+    "text": "Posisi tampilan koneksi bisa diatur dari \"Tengah\" atau \"Kanan Atas\"."
+  },
+  {
     "id": "la-tips-hint-live_card_leveling-description-1",
     "text": "<color=#ff3bc8>Tingkatkan level member yang ada di dalam tim</color> untuk menaikkan Skor Unit!"
   },
@@ -606,6 +622,10 @@
   {
     "id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1",
     "text": "Dengan mencentang kotak, pemain akan dipasangkan dengan pemain yang mengaktifkan Auto-Play.\nMenghapus centang pada kotak, pemain akan dipasangkan dengan pemain yang tidak mengaktifkan Auto-Play.\n\nPengaturan ini berlaku untuk semua Live dan semua mode termasuk ruang pribadi."
+  },
+  {
+    "id": "la-tips-hint-live_option_auto_retry-description",
+    "text": "Ketika ON, Live akan dicoba ulang secara otomatis walaupun lagu sedang berlangsung ketika kondisi sudah terpenuhi.\nKondisi tersebut bisa diatur di \"Kondisi Coba Lagi\".\n\n[Kondisi Coba Lagi]\nLife 0: Ketika Life pemain mencapai 0, pemain akan coba lagi secara otomatis.\nGOOD atau kurang: Ketika pemain mendapatkan penilaian GOOD atau kurang, game akan diulang kembali.\nGREAT atau kurang: Ketika pemain mendapatkan penilaian GREAT atau kurang, game akan diulang kembali.\nTingkat Pencapaian Technical di bawah rekor pribadi: Jika Tingkat Pencapaian Technical berada di bawah rekor pribadi, game akan diulang kembali.\nDi bawah Tingkat Pencapaian Technical yang ditentukan: Jika Tingkat Pencapaian Technical berada di bawah nilai tertentu, game akan diulang kembali.\n\n*Jika Coba Lagi Otomatis aktif, game akan diulang kembali ketika Life habis, walaupun pemain sudah menentukan kondisi ulang lagi selain \"Life 0\"."
   },
   {
     "id": "la-tips-hint-live_option_brightness_setting-description-1",
@@ -652,6 +672,14 @@
     "text": "Konfigurasi tampilan garis bar dalam lagu."
   },
   {
+    "id": "la-tips-hint-live_option_detail_pause_button-description",
+    "text": "Pemain bisa mengatur apakah layar PAUSE dibuka atau tidak dengan cara mengetuk atau mengetuk panjang tombol jeda."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_perfect_plus_display-description",
+    "text": "*Pengaturan untuk pemain tingkat lanjut.\n\nAtur tampilan penilaian PERFECT+ (ON/OFF) saat bermain game ritme dan di layar hasil.\nPERFECT+ butuh ketepatan waktu yang jauh lebih presisi daripada PERFECT, tetapi skor normalnya tetap sama dengan PERFECT."
+  },
+  {
     "id": "la-tips-hint-live_option_detail_rhythm_support-description-1",
     "text": "Pengaturan perubahan warna not jika ritme tidak sesuai dengan tempo not."
   },
@@ -670,6 +698,10 @@
   {
     "id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1",
     "text": "Pengaturan tampilan Teks Penilaian pada efek peningkatan skor dari skill aktif, misalnya PERFECT."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_skip_retry_performance-description",
+    "text": "Pemain bisa mengatur ON/OFF animasi awal musik akan ditampilkan ketika mencoba lagi."
   },
   {
     "id": "la-tips-hint-live_option_detail_slideshow_switch_time-description-1",
@@ -698,6 +730,14 @@
   {
     "id": "la-tips-hint-live_option_detail_tap_vibration-description-1",
     "text": "Mengatur kekuatan getaran perangkat saat mengetuk."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description",
+    "text": "※ Pengaturan ini untuk pemain tingkat lanjut.\n\nJika PERFECT+ ON, tampilan ON/OFF Tingkat Pencapaian Technical yang muncul saat Game Ritme dapat diatur.\nTingkat Pencapaian Technical dihitung dari rasio Technical Score murni dari penilaian Game Ritme dibanding totalnya, dan mencapai 100.000% kalau semuanya PERFECT+.\nTechnical Score tidak bergantung pada susunan unit, dan skor naik bila mendapatkan penilaian yang lebih tinggi pada Game Ritme."
+  },
+  {
+    "id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description",
+    "text": "*Pengaturan tingkat lanjut\n\nPemain bisa mengatur tampilan timing Not yang tepat dan perbadaan waktu (ms) antara mengetuk Not dan timing Not yang sesungguhnya."
   },
   {
     "id": "la-tips-hint-live_option_judgement_display_settingdescription-1",
@@ -840,6 +880,38 @@
     "text": "Buka Holomem Board milik Leader untuk menaikkan Skor Unit!\n\nDisarankan untuk membuka dari <color=#ff3bc8>Node Merah Tipe Leader</color>!"
   },
   {
+    "id": "la-tips-hint-live_versus_mode_select-description",
+    "text": "Pilih aturan bermain untuk Variety Battle.\nAturan yang dipilih masih bisa diubah setelah matchmaking."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_player_list-description",
+    "text": "Tampilan nama dan skor semua pemain dapat diatur di kiri atas layar."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_header-description",
+    "text": "Tampilan peringkat pemain dapat diatur di bagian atas layar."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_ranking_lane-description",
+    "text": "Pilih format tampilan peringkat di jalur dari opsi \"Selalu\", \"Hanya Saat Perubahan\" atau \"OFF\".\n\n\"Selalu\": Peringkat selalu ditampilkan.\n\"Hanya Saat Perubahan\": Peringkat hanya ditampilkan saat ada perubahan.\n\"OFF\": Peringkat tidak ditampilkan di jalur."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_difference-description",
+    "text": "Pilih posisi tampilan selisih skor dengan pemain di peringkat sebelum dan sesudahmu: \"Di Atas Penilaian\", \"Kanan Atas\", atau \"OFF\".\n\n\"Di Atas Penilaian\": Ditampilkan di atas indikator penilaian Not.\n\"Kanan Atas\": Ditampilkan di kanan atas layar.\n\"OFF\": Selisih skor dengan pemain lain tidak ditampilkan."
+  },
+  {
+    "id": "la-tips-hint-live_versus_option_score_lane-description",
+    "text": "Tampilan skor pemain di jalur dapat diatur.\nTampilan skor berbeda di setiap aturan.\n\nSkor: \"Battle Score\"\nCasual Technical: \"Tingkat Pencapaian Casual Technical\"\nTechnical: \"Tingkat Pencapaian Technical\"\nMinim Miss: \"Jumlah MISS\"\nSurvival: \"Sisa LIFE\""
+  },
+  {
+    "id": "la-tips-hint-live_versus_room_setting-description",
+    "text": "Pengaturan Variety Battle Room dapat diubah.\nPengaturan dapat diubah meskipun setelah pencocokan pemain.\n\nMode Partitur Musik\nDapat memilih memainkan \"Partitur Musik Resmi\" atau \"Partitur Buatan\".\n\nPemilihan Lagu\nCara pemilihan lagu dapat dipilih dari opsi \"Semua\", \"Host\", atau \"Random\".\n\"Semua\": Lagu diundi dari lagu-lagu pilihan semua pemain.\n\"Host\": Lagu dipilih oleh Host.\n\"Random\": Lagu dipilih secara acak.\n\nPemilihan Tingkat Kesulitan\nTingkat kesulitan lagu dapat dipilih untuk opsi \"Semua Pemain\" dan \"Host\".\n\"Semua\": Setiap pemain bebas memilih tingkat kesulitannya.\n\"Host\": Tingkat kesulitan ditentukan oleh Host."
+  },
+  {
+    "id": "la-tips-hint-live_versus_user_setting-description",
+    "text": "Pengaturan Variety Battle Room dapat diubah.\nPengaturan juga dapat diubah setelah matching selesai."
+  },
+  {
     "id": "la-tips-hint-marathon_area-description-1",
     "text": "Selama <color=#ff3bc8>Di Event Poin Rally ini,</color> daptkan Event Pt dan Lencana Event dengan cara memainkan Live dan Minigame selama periode event!\n\nKumpulkan Lencana Event dan tukarkan dengan item sepeti Event Memory di Tempat Penukaran!"
   },
@@ -978,6 +1050,18 @@
   {
     "id": "la-tips-live-description-1",
     "text": "Unit <color=#ff3bc8> bisa dibentuk dari 5 orang anggota dan satu orang leader </color> lho!\n\nSkor Unit berdasarkan Skill leader dan skill anggota, serta parameter lainnya!"
+  },
+  {
+    "id": "la-tips-live_practice--description-1",
+    "text": "Pada Mode Latihan, <color=#ff3bc8>pemain tetap bisa memainkan Live hingga akhir walaupun LIFE sudah mencapai 0</color> loh!\n\n*Live Boost tidak akan dikonsumsi pada Mode Latihan. Rekor pemain juga tidak disimpan ataupun diterapkan."
+  },
+  {
+    "id": "la-tips-live_practice--description-2",
+    "text": "Tekan tombol Jeda untuk menggunakan berbagai fitur praktis!\n\nSelain bisa <color=#ff3bc8>mengatur ON/OFF AUTO, memundurkan lagu, dan skip</color>, pemain juga bisa memasang <color=#ff3bc8> Flag (Titik Awal & Akhir)</color> untuk melatih bagian tertentu secara berulang!"
+  },
+  {
+    "id": "la-tips-live_practice--description-3",
+    "text": "Dengan mengatur <color=#ff3bc8>Pengaturan Kecepatan</color>, kamu juga bisa berlatih dengan tempo lambat!\n\nSelain itu, jika menyalakan <color=#ff3bc8>Visualisasi Input</color>, titik tempat ketukan atau tekan lama akan terlihat di layar!"
   },
   {
     "id": "la-tips-live_tower-description-1",

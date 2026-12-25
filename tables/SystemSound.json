@@ -1282,10 +1282,150 @@
   },
   {
     "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_MUSIC_CREATIVE_CHART_BEFORE_STARTING_UI_IN",
+      "number": 299
+    },
+    "sound_asset_id": "se_sys_anim_430_live_create_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_MUSIC_CREATIVE_CHART_BEFORE_STARTING_UI_OUT",
+      "number": 300
+    },
+    "sound_asset_id": "se_sys_anim_430_live_create_out"
+  },
+  {
+    "type": {
       "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_COMMON_STAGE_RELEASE",
       "number": 301
     },
     "sound_asset_id": "se_sys_cmn_pkg-stage-open"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_IN_GAME_TRANSITION",
+      "number": 302
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_transition_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_MUSIC_CREATIVE_CHART_LOTTERY",
+      "number": 303
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_create_lottery"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_MUSIC_CREATIVE_CHART_LOTTERY_RANDOM",
+      "number": 304
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_create_lottery_random"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_MODE_SELECT_IN",
+      "number": 305
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_mode_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_MODE_CHANGE",
+      "number": 306
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_mode_change"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_MODE_TAP",
+      "number": 307
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_mode_tap_animation"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_THUMBNAIL_IN",
+      "number": 308
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_thumbnail_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_PLAYER_ICON_IN",
+      "number": 309
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_player_icon_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_PLAYER_ICON_OUT",
+      "number": 310
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_player_icon_out"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_IN",
+      "number": 311
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_in"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_RANKING",
+      "number": 312
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_ranking"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_IN_GAME_TRANSITION_OUT",
+      "number": 313
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_transition_out"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_MEDAL_1_2",
+      "number": 314
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_medal_1-2"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_MEDAL_3",
+      "number": 315
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_medal_3"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_MEDAL_4",
+      "number": 316
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_medal_4"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_VERSUS_RESULT_MEDAL_5",
+      "number": 317
+    },
+    "sound_asset_id": "se_sys_anim_600_live_customroom_result_medal_5"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_TOWER_EXTRA_STAGE_RELEASE",
+      "number": 318
+    },
+    "sound_asset_id": "se_sys_anim_400_live_tower_extra_stage_release"
+  },
+  {
+    "type": {
+      "name": "SYSTEM_SOUND_TYPE_SE_SYSTEM_ANIMATION_LIVE_TOWER_EXTRA_STAGE_LEVEL_UP",
+      "number": 319
+    },
+    "sound_asset_id": "se_sys_anim_400_live_tower_extra_stage_level_up"
   },
   {
     "type": {

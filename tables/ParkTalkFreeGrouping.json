@@ -1063,7 +1063,6 @@
     "group_id": "park_talk_free_grp-a03-seaarea3-1-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
@@ -1082,7 +1081,6 @@
     "group_id": "park_talk_free_grp-a03-seaarea3-12-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
@@ -1095,14 +1093,12 @@
     "group_id": "park_talk_free_grp-a03-seaarea3-14-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
     "group_id": "park_talk_free_grp-a03-seaarea3-15-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
@@ -1133,7 +1129,6 @@
     "group_id": "park_talk_free_grp-a03-seaarea3-4-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
@@ -1164,7 +1159,6 @@
     "group_id": "park_talk_free_grp-a03-seaarea3-9-day-chat-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-seaarea3"
   },
   {
@@ -1183,7 +1177,6 @@
     "group_id": "park_talk_free_grp-a03-stadium-day-step_1-1",
     "area_id": "area-a03",
     "ratio": 100,
-    "is_force_pick": true,
     "condition_group_id": "cd-facility-a03-stadium-prg-talk_free"
   },
   {

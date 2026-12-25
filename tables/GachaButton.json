@@ -40,6 +40,46 @@
     "gacha_id": "gacha-common-ticket_r4-001"
   },
   {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_01",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_02",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_03",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_04",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_05",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_06",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_07",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_08",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_09",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
+    "id": "gacha_button-gacha-daily-free10-261226-btn_10-free_10",
+    "gacha_id": "gacha-daily-free10-261226"
+  },
+  {
     "id": "gacha_button-gacha-fixed-260807-btn_10-paid_stone",
     "gacha_id": "gacha-fixed-260807"
   },
@@ -54,6 +94,18 @@
   {
     "id": "gacha_button-gacha-fixed-261126-btn_10-paid_stone",
     "gacha_id": "gacha-fixed-261126"
+  },
+  {
+    "id": "gacha_button-gacha-fixed-261226-btn_10-paid_stone",
+    "gacha_id": "gacha-fixed-261226"
+  },
+  {
+    "id": "gacha_button-gacha-member-select-261226-btn_01-stone",
+    "gacha_id": "gacha-member-select-261226"
+  },
+  {
+    "id": "gacha_button-gacha-member-select-261226-btn_10-stone",
+    "gacha_id": "gacha-member-select-261226"
   },
   {
     "id": "gacha_button-gacha-pickup-normal-260728-btn_01-paid_stone-daily",
@@ -304,6 +356,22 @@
     "gacha_id": "gacha-pickup-normal-261216"
   },
   {
+    "id": "gacha_button-gacha-pickup-normal-261226-btn_01-paid_stone-daily",
+    "gacha_id": "gacha-pickup-normal-261226",
+    "reset_interval_type": {
+      "name": "RESET_INTERVAL_TYPE_DAILY",
+      "number": 1
+    }
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-261226-btn_01-stone",
+    "gacha_id": "gacha-pickup-normal-261226"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-normal-261226-btn_10-stone",
+    "gacha_id": "gacha-pickup-normal-261226"
+  },
+  {
     "id": "gacha_button-gacha-pickup-select-260728-btn_01-stone",
     "gacha_id": "gacha-pickup-select-260728"
   },
@@ -406,6 +474,14 @@
   {
     "id": "gacha_button-gacha-pickup-select-261216-btn_10-stone",
     "gacha_id": "gacha-pickup-select-261216"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-select-261226-btn_01-stone",
+    "gacha_id": "gacha-pickup-select-261226"
+  },
+  {
+    "id": "gacha_button-gacha-pickup-select-261226-btn_10-stone",
+    "gacha_id": "gacha-pickup-select-261226"
   },
   {
     "id": "gacha_button-gacha_common-ticket_r5-001-btn_01-gacha-ticket",

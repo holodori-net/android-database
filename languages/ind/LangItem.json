@@ -584,6 +584,14 @@
     "text": "Lencana Event"
   },
   {
+    "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-description",
+    "text": "Lencana dapat ditukar dengan item di tempat Penukaran Event.\nAkan dikonversi menjadi Hologold setelah periode selesai."
+  },
+  {
+    "id": "la-item-event_badge-marathon_event-normal-012-chapter-01-name",
+    "text": "Lencana Event"
+  },
+  {
     "id": "la-item-event_badge-marathon_event-relay-001-all-description",
     "text": "Lencana event dapat ditukar di tempat Penukaran Event (Semua).\nAkan dikonversi ke hologold setelah periode selesai."
   },
@@ -798,6 +806,14 @@
   {
     "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
     "text": "Lencana Event (Ririka)"
+  },
+  {
+    "id": "la-item-exchange-anniv_half_comingup-description",
+    "text": "Item untuk ditukarkan di Half Anniversary Sebentar Lagi!\nAkan dikonversi menjadi Hologold setelah kedaluwarsa."
+  },
+  {
+    "id": "la-item-exchange-anniv_half_comingup-name",
+    "text": "Cake Perayaan Menjelang Half-Anniversary Hadir"
   },
   {
     "id": "la-item-exchange-holomedal-description",
@@ -1166,6 +1182,30 @@
   {
     "id": "la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name",
     "text": "Toples Isi Kristal L"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description",
+    "text": "Perayaan Menjelang Half-Anniversary Hadir!\nKotak yang memungkinkan pemain memilih dan mendapatkan Medal Membership favorit."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name",
+    "text": "Kotak Medal Membership A"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description",
+    "text": "Perayaan Menjelang Half-Anniversary Hadir!\nKotak yang memungkinkan pemain memilih dan mendapatkan Medal Membership favorit."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name",
+    "text": "Kotak Medal Membership B"
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description",
+    "text": "Perayaan Menjelang Half-Anniversary Hadir!\nKotak yang memungkinkan pemain memilih dan mendapatkan Medal Membership favorit."
+  },
+  {
+    "id": "la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name",
+    "text": "Kotak Medal Membership C"
   },
   {
     "id": "la-item-selectable_reward_membership_medal",

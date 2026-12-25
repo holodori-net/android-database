@@ -827,7 +827,7 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips_creative-chart-007",
+    "asset_id": "img_ui_tips_creative-chart-009",
     "description_lang_id": "la-tips-game_screen-creative-chart-7"
   },
   {
@@ -837,8 +837,18 @@
       "name": "TIPS_ASSET_TYPE_IMAGE",
       "number": 1
     },
-    "asset_id": "img_ui_tips_creative-chart-008",
+    "asset_id": "img_ui_tips_creative-chart-007",
     "description_lang_id": "la-tips-game_screen-creative-chart-8"
+  },
+  {
+    "tips_id": "tips-game_screen-creative-chart",
+    "number": 9,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips_creative-chart-008",
+    "description_lang_id": "la-tips-game_screen-creative-chart-9"
   },
   {
     "tips_id": "tips-game_screen-friend_top",
@@ -1722,6 +1732,33 @@
     "description_lang_id": "la-tips-hint-character_level_exp-description-1"
   },
   {
+    "tips_id": "tips-hint-live-option-detail-connection-status-color",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live-option-detail-connection-status-color-description"
+  },
+  {
+    "tips_id": "tips-hint-live-option-detail-connection-status-display",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live-option-detail-connection-status-display-description"
+  },
+  {
+    "tips_id": "tips-hint-live-option-detail-connection-status-position",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live-option-detail-connection-status-position-description"
+  },
+  {
     "tips_id": "tips-hint-live_card_leveling",
     "number": 1,
     "asset_type": {
@@ -1789,6 +1826,15 @@
       "number": 3
     },
     "description_lang_id": "la-tips-hint-live_multi_live_cooperation_auto_play_allow-description-1"
+  },
+  {
+    "tips_id": "tips-hint-live_option_auto_retry",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_auto_retry-description"
   },
   {
     "tips_id": "tips-hint-live_option_brightness_setting",
@@ -1899,6 +1945,24 @@
     "description_lang_id": "la-tips-hint-live_option_detail_measure_line_display-description-1"
   },
   {
+    "tips_id": "tips-hint-live_option_detail_pause_button",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_detail_pause_button-description"
+  },
+  {
+    "tips_id": "tips-hint-live_option_detail_perfect_plus_display",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_detail_perfect_plus_display-description"
+  },
+  {
     "tips_id": "tips-hint-live_option_detail_rhythm_support",
     "number": 1,
     "asset_type": {
@@ -1945,6 +2009,15 @@
     },
     "asset_id": "img_ui_tips-hint-live_option_detail_skill_effect_above_judgement_text-001",
     "description_lang_id": "la-tips-hint-live_option_detail_skill_effect_above_judgement_text-description-1"
+  },
+  {
+    "tips_id": "tips-hint-live_option_detail_skip_retry_performance",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_detail_skip_retry_performance-description"
   },
   {
     "tips_id": "tips-hint-live_option_detail_slideshow_switch_time",
@@ -2011,6 +2084,24 @@
       "number": 3
     },
     "description_lang_id": "la-tips-hint-live_option_detail_tap_vibration-description-1"
+  },
+  {
+    "tips_id": "tips-hint-live_option_detail_technical_achievement_rate_display",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_detail_technical_achievement_rate_display-description"
+  },
+  {
+    "tips_id": "tips-hint-live_option_detail_timing_judgement_live_option_auto_retry",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-description"
   },
   {
     "tips_id": "tips-hint-live_option_judgement_display_setting",
@@ -2335,6 +2426,78 @@
     },
     "asset_id": "img_ui_tips-hint-live_skill_tree_released-001",
     "description_lang_id": "la-tips-hint-live_skill_tree_released-description-1"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_mode_select",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_mode_select-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_option_player_list",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_option_player_list-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_option_ranking_header",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_option_ranking_header-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_option_ranking_lane",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_option_ranking_lane-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_option_score_difference",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_option_score_difference-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_option_score_lane",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_option_score_lane-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_room_setting",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_room_setting-description"
+  },
+  {
+    "tips_id": "tips-hint-live_versus_user_setting",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_NONE",
+      "number": 3
+    },
+    "description_lang_id": "la-tips-hint-live_versus_user_setting-description"
   },
   {
     "tips_id": "tips-hint-marathon_area",
@@ -2734,6 +2897,36 @@
     },
     "asset_id": "img_ui_tips_live-start-001",
     "description_lang_id": "la-tips-live-description-1"
+  },
+  {
+    "tips_id": "tips-live_practice",
+    "number": 1,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-live_practice-001",
+    "description_lang_id": "la-tips-live_practice--description-1"
+  },
+  {
+    "tips_id": "tips-live_practice",
+    "number": 2,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-live_practice-002",
+    "description_lang_id": "la-tips-live_practice--description-2"
+  },
+  {
+    "tips_id": "tips-live_practice",
+    "number": 3,
+    "asset_type": {
+      "name": "TIPS_ASSET_TYPE_IMAGE",
+      "number": 1
+    },
+    "asset_id": "img_ui_tips-live_practice-003",
+    "description_lang_id": "la-tips-live_practice--description-3"
   },
   {
     "tips_id": "tips-live_tower",

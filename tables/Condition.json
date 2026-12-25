@@ -1944,6 +1944,76 @@
     "min": "5"
   },
   {
+    "group_id": "cd-cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00001_00001-5-uniq-0101-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
     "group_id": "cd-cv-cmn_chr-00002_00002-5-uniq-0001-00_card-potential-01",
     "number": 1,
     "type": {
@@ -3057,6 +3127,76 @@
       "number": 302
     },
     "resource_id1": "card-00013-5-uniq-0002-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00013_00013-5-uniq-0102-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00",
     "min_max_type": {
       "name": "CONDITION_MIN_MAX_TYPE_MIN",
       "number": 2
@@ -6137,6 +6277,76 @@
       "number": 302
     },
     "resource_id1": "card-00039-5-uniq-0032-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "5"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-01",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "1"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-02",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-03",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "3"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-04",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
+    "group_id": "cd-cv-cmn_chr-00039_00039-5-uniq-0103-00_card-potential-05",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_UPGRADE_POTENTIAL_COUNT",
+      "number": 302
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00",
     "min_max_type": {
       "name": "CONDITION_MIN_MAX_TYPE_MIN",
       "number": 2
@@ -20694,6 +20904,24 @@
     "resource_id1": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth2-marathon_event-normal-011-item_count"
   },
   {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth2-marathon_event-normal-012-item_count",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_POSTER_GET",
+      "number": 600
+    },
+    "resource_id1": "poster-marathon_event-normal-012-chapter-01"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth2-marathon_event-normal-012-negative_set",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_NEGATIVE_SET",
+      "number": 99999
+    },
+    "resource_id1": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth2-marathon_event-normal-012-item_count"
+  },
+  {
     "group_id": "cd-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth2-marathon_event-relay-001-chapter-01-item_count",
     "number": 1,
     "type": {
@@ -22062,6 +22290,51 @@
     "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-011-chapter-01-item-gold-002"
   },
   {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_level_up-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_level_up-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_level_up-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_level_up-002"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_limit_break-cmn-sr-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-card_limit_break-cmn-sr-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-gold-001",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-gold-001"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-gold-002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-normal-012-chapter-01-item-gold-002"
+  },
+  {
     "group_id": "cd-exchange_booth_fixed_item-exchange_booth-marathon_event-relay-001-chapter-01-item-card_level_up-001",
     "number": 1,
     "type": {
@@ -22278,6 +22551,36 @@
     "resource_id1": "exchange_booth_fixed_item-exchange_booth-marathon_event-relay-005-chapter-01-item-gold-002"
   },
   {
+    "group_id": "cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-02-12",
+    "description_lang_id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032-description"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-area-a01-29",
+    "description_lang_id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034-description"
+  },
+  {
+    "group_id": "cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-03-15",
+    "description_lang_id": "la-cd-exchange_booth_fixed_item-unlock-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036-description"
+  },
+  {
     "group_id": "cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin",
     "number": 1,
     "type": {
@@ -22286,6 +22589,215 @@
     },
     "resource_id1": "quest-area-a01-29",
     "description_lang_id": "la-cd-exchange_booth_fixed_item_unlock-item-mini-game-chase-coin"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0002",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0002",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0008",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0008",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0009",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0009",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0010",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0010",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0012",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0012",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0014",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0014",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0016",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0016",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0018",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0018",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0020",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0020",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0022",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0022",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0024",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0024",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0026",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0026",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0028",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0028",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0029",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0029",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0030",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0030",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0031",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0031",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0032",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0034",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
+  },
+  {
+    "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_EXCHANGE_FIXED_ITEM_PURCHASE_ALL",
+      "number": 1400
+    },
+    "resource_id1": "exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-anniv_half_comingup-261225-0036",
+    "description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001",
+    "detail_description_lang_id": "la-cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a02-exchangebooth3-item-card_limit_break-cmn-sr-001-description"
   },
   {
     "group_id": "cd-exchange_fixed_item_purchase_all-exchange_booth_fixed_item-exchange_booth-facility-a01-exchangebooth-facility_item-first_time-item-card_level_up-001",
@@ -27968,6 +28480,30 @@
     "resource_id1": "quest-main-w1-03-10"
   },
   {
+    "group_id": "cd-feature_lock-live_negative_scroll_speed",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1799290800000"
+  },
+  {
+    "group_id": "cd-feature_lock-mini-game-trial-play",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-01-04",
+    "resource_id2": "1",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "4"
+  },
+  {
     "group_id": "cd-gacha-beginner-select-001",
     "number": 1,
     "type": {
@@ -28017,6 +28553,24 @@
       "number": 2
     },
     "min": "1"
+  },
+  {
+    "group_id": "cd-gacha-daily-free10-261226-banner",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_10"
+  },
+  {
+    "group_id": "cd-gacha-daily-free10-261226-banner-end",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_NEGATIVE_SET",
+      "number": 99999
+    },
+    "resource_id1": "cd-gacha-daily-free10-261226-banner"
   },
   {
     "group_id": "cd-gacha-fixed-260807-banner",
@@ -28089,6 +28643,24 @@
       "number": 99999
     },
     "resource_id1": "cd-gacha-fixed-261126-banner"
+  },
+  {
+    "group_id": "cd-gacha-fixed-261226-banner",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_DRAW",
+      "number": 1700
+    },
+    "resource_id1": "gacha-fixed-261226"
+  },
+  {
+    "group_id": "cd-gacha-fixed-261226-banner-end",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_NEGATIVE_SET",
+      "number": 99999
+    },
+    "resource_id1": "cd-gacha-fixed-261226-banner"
   },
   {
     "group_id": "cd-gacha-fixed-beginner-001",
@@ -28181,6 +28753,204 @@
     "resource_id1": "gacha-pickup-normal-261126-free"
   },
   {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_02",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_01"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_02",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798315200000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_03",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_02"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_03",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798401600000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_04",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_03"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_04",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798488000000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_05",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_04"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_05",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798574400000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_06",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_05"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_06",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798660800000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_07",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_06"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_07",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798747200000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_08",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_07"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_08",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798833600000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_09",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_08"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_09",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798920000000"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_10",
+    "number": 1,
+    "operator_type": {
+      "name": "CONDITION_OPERATOR_TYPE_AND",
+      "number": 1
+    },
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_BUTTON_DRAW",
+      "number": 1702
+    },
+    "resource_id1": "gacha_button-gacha-daily-free10-261226-btn_10-free_09"
+  },
+  {
+    "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_10",
+    "number": 2,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1799006400000"
+  },
+  {
     "group_id": "cd-hidden-mission",
     "number": 1,
     "type": {
@@ -28253,6 +29023,16 @@
     },
     "resource_id1": "quest-main-w1-02-12",
     "description_lang_id": "la-music_lock_description-m0301"
+  },
+  {
+    "group_id": "cd-marathon_event-area_03_clear",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-03-15",
+    "description_lang_id": "la-music_lock_description-m0354"
   },
   {
     "group_id": "cd-mini_game-stadium_added",
@@ -28414,6 +29194,15 @@
     "start_time": "1796068800000"
   },
   {
+    "group_id": "cd-missionpass-270101",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798747200000"
+  },
+  {
     "group_id": "cd-music_mv-release-261105",
     "number": 1,
     "type": {
@@ -28421,6 +29210,15 @@
       "number": 1
     },
     "start_time": "1793872800000"
+  },
+  {
+    "group_id": "cd-music_mv-release-261225",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_TERM_DATETIME",
+      "number": 1
+    },
+    "start_time": "1798164000000"
   },
   {
     "group_id": "cd-obtain-card-00001-4-cmmn-0000-00",
@@ -28439,6 +29237,15 @@
       "number": 300
     },
     "resource_id1": "card-00001-5-uniq-0000-00"
+  },
+  {
+    "group_id": "cd-obtain-card-00001-5-uniq-0101-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00001-5-uniq-0101-00"
   },
   {
     "group_id": "cd-obtain-card-00002-4-cmmn-0000-00",
@@ -28664,6 +29471,15 @@
       "number": 300
     },
     "resource_id1": "card-00013-5-uniq-0002-00"
+  },
+  {
+    "group_id": "cd-obtain-card-00013-5-uniq-0102-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00013-5-uniq-0102-00"
   },
   {
     "group_id": "cd-obtain-card-00014-4-cmmn-0000-00",
@@ -29240,6 +30056,15 @@
       "number": 300
     },
     "resource_id1": "card-00039-5-uniq-0032-00"
+  },
+  {
+    "group_id": "cd-obtain-card-00039-5-uniq-0103-00",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_CARD_GET",
+      "number": 300
+    },
+    "resource_id1": "card-00039-5-uniq-0103-00"
   },
   {
     "group_id": "cd-obtain-card-03001-4-cmmn-0000-00",
@@ -37043,6 +37868,21 @@
       "number": 902
     },
     "resource_id1": "quest-main-w1-03-04"
+  },
+  {
+    "group_id": "cd-quest_clear-quest-main-w1-03-04-2",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_PARK_QUEST_CLEAR",
+      "number": 902
+    },
+    "resource_id1": "quest-main-w1-03-04",
+    "resource_id2": "1",
+    "min_max_type": {
+      "name": "CONDITION_MIN_MAX_TYPE_MIN",
+      "number": 2
+    },
+    "min": "2"
   },
   {
     "group_id": "cd-quest_clear-quest-main-w1-03-04-3",

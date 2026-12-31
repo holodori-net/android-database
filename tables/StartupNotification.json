@@ -761,5 +761,21 @@
       "name": "STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER",
       "number": 2
     }
+  },
+  {
+    "id": "startup_notification-gacha-rockon-270101",
+    "type": {
+      "name": "STARTUP_NOTIFICATION_TYPE_CONTENT",
+      "number": 3
+    },
+    "condition_group_id": "cd-gacha-rockon-270101-banner-end",
+    "priority": 261226030,
+    "start_time": "1798729200000",
+    "end_time": "1799287199000",
+    "asset_id": "img_banner_full_gacha-rockon-270101",
+    "content_startup_notification_image_type": {
+      "name": "STARTUP_NOTIFICATION_IMAGE_TYPE_BANNER",
+      "number": 2
+    }
   }
 ]

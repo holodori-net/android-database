@@ -28753,6 +28753,24 @@
     "resource_id1": "gacha-pickup-normal-261126-free"
   },
   {
+    "group_id": "cd-gacha-rockon-270101-banner",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_GACHA_DRAW",
+      "number": 1700
+    },
+    "resource_id1": "gacha-rockon-270101"
+  },
+  {
+    "group_id": "cd-gacha-rockon-270101-banner-end",
+    "number": 1,
+    "type": {
+      "name": "CONDITION_TYPE_NEGATIVE_SET",
+      "number": 99999
+    },
+    "resource_id1": "cd-gacha-rockon-270101-banner"
+  },
+  {
     "group_id": "cd-gacha_button-gacha-daily-free10-261226-btn_10-free_02",
     "number": 1,
     "operator_type": {
